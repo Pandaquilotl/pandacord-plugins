@@ -27,7 +27,7 @@ for path in sorted((ROOT / "plugins").iterdir()):
             if found:
                 header.setdefault(found[1], found[2].strip())
     entry = {"name": path.stem, "description": header.get("description", "")}
-    for key in ("version", "author", "platform"):
+    for key in ("version", "author", "platform", "warning"):
         if header.get(key):
             entry[key] = header[key]
     if header.get("tags"):

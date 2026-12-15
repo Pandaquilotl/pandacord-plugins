@@ -1,15 +1,161 @@
 [
   {
-    "name": "silent-typing",
-    "description": "Port of Vencord/Equicord SilentTyping: stops Discord from telling others you are typing. Toggle it in the plugin's settings.",
+    "name": "client-side-block",
+    "description": "Hides every message from the people you list, on this device only, without blocking them on Discord",
     "version": "0.1.0",
-    "author": "ported from Vencord's SilentTyping (Vendicated, Nuckyz, Sqaaakoi) for Pandacord",
+    "author": "ported from ClientSideBlock (Vencord/Equicord contributors) for Pandacord",
     "platform": "desktop",
     "tags": [
       "privacy",
       "chat"
     ],
     "format": "js",
-    "sha256": "b83cbdc9b5eb60ed11a46f21f07d83e10232947602252f66aed72a4202d9269e"
+    "sha256": "390a813b0d45fdbea793facad79a6763600f41f8cc4ebbd55b0f1c9056b550b0"
+  },
+  {
+    "name": "friend-codes",
+    "description": "/friendcode makes, lists and revokes friend invite links, so people can add you without knowing your username",
+    "version": "0.1.0",
+    "author": "ported from FriendCodes (Vencord/Equicord contributors) for Pandacord",
+    "platform": "desktop",
+    "warning": "Experimental. It uses Discord's friend invite endpoints, which are tested against a mock, not live Discord.",
+    "tags": [
+      "friends",
+      "commands"
+    ],
+    "format": "js",
+    "sha256": "2d45cb35817466648bdb1112adefed6bbdd184477c26fb5415b7177cedd3d0f6"
+  },
+  {
+    "name": "google-that",
+    "description": "/google searches Google for you and sends the link",
+    "version": "0.1.0",
+    "author": "ported from GoogleThat (Vencord/Equicord contributors) for Pandacord",
+    "platform": "desktop",
+    "tags": [
+      "chat",
+      "commands"
+    ],
+    "format": "js",
+    "sha256": "250606c29b16914db1056ccbd191e7cf13cf0876cf1f3319fc5892d32d562e6d"
+  },
+  {
+    "name": "keyword-notify",
+    "description": "Shows a notification when someone's message contains a word you listed",
+    "version": "0.1.0",
+    "author": "ported from KeywordNotify (Vencord/Equicord contributors) for Pandacord",
+    "platform": "desktop",
+    "tags": [
+      "notifications"
+    ],
+    "format": "js",
+    "sha256": "99bef528e9e860a6d5e2d68a4dc31b50402fe69ef7c5a619d1e941af1da9c18d"
+  },
+  {
+    "name": "message-logger",
+    "description": "Keeps messages other people delete, marked as deleted, and shows what an edited message said before. It only knows messages seen while Discord was open.",
+    "version": "0.1.0",
+    "author": "ported from MessageLoggerEnhanced (Vencord/Equicord contributors) for Pandacord",
+    "platform": "desktop",
+    "warning": "Experimental. It stops Discord from removing messages other people delete, which is only tested against a mock of the plugin API, not live Discord.",
+    "tags": [
+      "chat",
+      "privacy"
+    ],
+    "format": "js",
+    "sha256": "dd01a30dc84c89f3d028c747699305fc20435fee4ff8f78807e14178b16a0210"
+  },
+  {
+    "name": "more-commands",
+    "description": "Slash commands that add a kaomoji to your message: /lenny, /smug, /happy, /sad, /bear, /angry and /dissatisfaction",
+    "version": "0.1.0",
+    "author": "ported from MoreCommands (Vencord/Equicord contributors) for Pandacord",
+    "platform": "desktop",
+    "tags": [
+      "chat",
+      "commands",
+      "fun"
+    ],
+    "format": "js",
+    "sha256": "0e2dc885f77609c46d6e01c8ba8b50346f3e09f956d0e2d850eaea39aa041c02"
+  },
+  {
+    "name": "normalize-message-links",
+    "description": "Turns links to Discord messages from the PTB, Canary and discordapp.com sites into plain discord.com links when you send them",
+    "version": "0.1.0",
+    "author": "ported from NormalizeMessageLinks (Vencord/Equicord contributors) for Pandacord",
+    "platform": "desktop",
+    "tags": [
+      "chat",
+      "links"
+    ],
+    "format": "js",
+    "sha256": "8ef36e68cf3874fde1e56a23c50ab12a0032204c24757d3fa1597072b643b98f"
+  },
+  {
+    "name": "sed-enhanced",
+    "description": "Fixes your last message with s/find/replace/: send it and your message is edited in place",
+    "version": "0.1.0",
+    "author": "ported from SedEnhanced (Vencord/Equicord contributors) for Pandacord",
+    "platform": "desktop",
+    "warning": "Experimental. It edits your last message through Discord's API, which is tested against a mock, not live Discord.",
+    "tags": [
+      "chat",
+      "edit"
+    ],
+    "format": "js",
+    "sha256": "3cf58736ea7ffba7e0de4244a54a3946061b18aab21744998cffae055d6b3652"
+  },
+  {
+    "name": "signature",
+    "description": "Adds a signature of your choice to the end of every message you send",
+    "version": "0.1.0",
+    "author": "ported from Signature (Vencord/Equicord contributors) for Pandacord",
+    "platform": "desktop",
+    "tags": [
+      "chat",
+      "text"
+    ],
+    "format": "js",
+    "sha256": "c497b5e3c559f7d011eb58cbd096bc380b9cbeea8369bd97c79e61db333739c6"
+  },
+  {
+    "name": "talk-in-reverse",
+    "description": "Sends your messages written backwards. Off until you turn it on.",
+    "version": "0.1.0",
+    "author": "ported from TalkInReverse (Vencord/Equicord contributors) for Pandacord",
+    "platform": "desktop",
+    "tags": [
+      "chat",
+      "fun"
+    ],
+    "format": "js",
+    "sha256": "8b056a16a9bbece3e806f22cea9724f1de432a992bf6fbdd79ed4ac0e22cc456"
+  },
+  {
+    "name": "unindent",
+    "description": "Removes the extra indentation from code blocks when you send them, so pasted code lines up",
+    "version": "0.1.0",
+    "author": "ported from Unindent (Vencord/Equicord contributors) for Pandacord",
+    "platform": "desktop",
+    "tags": [
+      "chat",
+      "code"
+    ],
+    "format": "js",
+    "sha256": "3203ec2392fa4dbe1e25204c7392f9cf667299f49c02b5810c4bdc7ae8dd254c"
+  },
+  {
+    "name": "write-upper-case",
+    "description": "Starts your messages with a capital letter, and optionally each sentence",
+    "version": "0.1.0",
+    "author": "ported from WriteUpperCase (Vencord/Equicord contributors) for Pandacord",
+    "platform": "desktop",
+    "tags": [
+      "chat",
+      "text"
+    ],
+    "format": "js",
+    "sha256": "3a90226a9cce826e7b90bc1115ff19f619d4441bb1d37e20b5593b34120fa9f2"
   }
 ]
