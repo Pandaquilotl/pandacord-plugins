@@ -1,6 +1,6 @@
-// @description Adds a signature of your choice to the end of every message you send
-// @version 0.1.0
-// @author ported from Signature (Vencord/Equicord contributors) for Pandacord
+// @description Adds a signature of your choice to the end of your messages.
+// @version 0.1.1
+// @author Vencord and Equicord contributors
 // @platform desktop
 // @tags chat, text
 // @permissions messages

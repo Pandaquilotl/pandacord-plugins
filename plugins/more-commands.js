@@ -1,6 +1,6 @@
-// @description Slash commands that add a kaomoji to your message: /lenny, /smug, /happy, /sad, /bear, /angry and /dissatisfaction
-// @version 0.1.0
-// @author ported from MoreCommands (Vencord/Equicord contributors) for Pandacord
+// @description Adds kaomoji commands such as /lenny, /smug and /happy.
+// @version 0.1.1
+// @author Vencord and Equicord contributors
 // @platform desktop
 // @tags chat, commands, fun
 // @permissions messages

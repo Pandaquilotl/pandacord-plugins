@@ -1,6 +1,6 @@
-// @description Shows a notification when someone's message contains a word you listed
-// @version 0.1.0
-// @author ported from KeywordNotify (Vencord/Equicord contributors) for Pandacord
+// @description Notifies you when a message contains one of your keywords.
+// @version 0.1.1
+// @author Vencord and Equicord contributors
 // @platform desktop
 // @tags notifications
 // @permissions gateway, discord

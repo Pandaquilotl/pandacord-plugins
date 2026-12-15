@@ -1,6 +1,6 @@
-// @description Hides every message from the people you list, on this device only, without blocking them on Discord
-// @version 0.1.0
-// @author ported from ClientSideBlock (Vencord/Equicord contributors) for Pandacord
+// @description Hides messages from people you choose, on this device only, without blocking them on Discord.
+// @version 0.1.1
+// @author Vencord and Equicord contributors
 // @platform desktop
 // @tags privacy, chat
 // @permissions gateway

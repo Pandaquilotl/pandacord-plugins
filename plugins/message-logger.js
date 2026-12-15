@@ -1,7 +1,7 @@
-// @description Keeps messages other people delete, marked as deleted, and shows what an edited message said before. It only knows messages seen while Discord was open.
-// @warning Experimental. It stops Discord from removing messages other people delete, which is only tested against a mock of the plugin API, not live Discord.
-// @version 0.1.0
-// @author ported from MessageLoggerEnhanced (Vencord/Equicord contributors) for Pandacord
+// @description Keeps deleted messages visible and shows what edited messages said before. It only covers messages seen while Discord was open.
+// @warning Experimental, not tested on live Discord yet.
+// @version 0.1.1
+// @author Vencord and Equicord contributors
 // @platform desktop
 // @tags chat, privacy
 // @permissions gateway, messages

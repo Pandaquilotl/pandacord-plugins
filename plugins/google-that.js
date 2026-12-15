@@ -1,6 +1,6 @@
-// @description /google searches Google for you and sends the link
-// @version 0.1.0
-// @author ported from GoogleThat (Vencord/Equicord contributors) for Pandacord
+// @description Adds /google, which sends a Google search link for whatever you type.
+// @version 0.1.1
+// @author Vencord and Equicord contributors
 // @platform desktop
 // @tags chat, commands
 // @permissions messages

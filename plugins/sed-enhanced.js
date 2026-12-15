@@ -1,7 +1,7 @@
-// @description Fixes your last message with s/find/replace/: send it and your message is edited in place
-// @warning Experimental. It edits your last message through Discord's API, which is tested against a mock, not live Discord.
-// @version 0.1.0
-// @author ported from SedEnhanced (Vencord/Equicord contributors) for Pandacord
+// @description Fixes a typo in your last message: send s/old/new/ and the message is edited in place.
+// @warning Experimental, not tested on live Discord yet.
+// @version 0.1.1
+// @author Vencord and Equicord contributors
 // @platform desktop
 // @tags chat, edit
 // @permissions messages, gateway, discord

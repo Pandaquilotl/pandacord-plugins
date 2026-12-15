@@ -1,6 +1,6 @@
-// @description Removes the extra indentation from code blocks when you send them, so pasted code lines up
-// @version 0.1.0
-// @author ported from Unindent (Vencord/Equicord contributors) for Pandacord
+// @description Removes extra indentation from code blocks you send.
+// @version 0.1.1
+// @author Vencord and Equicord contributors
 // @platform desktop
 // @tags chat, code
 // @permissions messages

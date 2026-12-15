@@ -1,6 +1,6 @@
-// @description Turns links to Discord messages from the PTB, Canary and discordapp.com sites into plain discord.com links when you send them
-// @version 0.1.0
-// @author ported from NormalizeMessageLinks (Vencord/Equicord contributors) for Pandacord
+// @description Turns PTB, Canary and discordapp.com message links into normal discord.com links when you send them.
+// @version 0.1.1
+// @author Vencord and Equicord contributors
 // @platform desktop
 // @tags chat, links
 // @permissions messages

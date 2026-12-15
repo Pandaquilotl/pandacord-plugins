@@ -1,6 +1,6 @@
-// @description Starts your messages with a capital letter, and optionally each sentence
-// @version 0.1.0
-// @author ported from WriteUpperCase (Vencord/Equicord contributors) for Pandacord
+// @description Starts your messages, and optionally every sentence, with a capital letter.
+// @version 0.1.1
+// @author Vencord and Equicord contributors
 // @platform desktop
 // @tags chat, text
 // @permissions messages

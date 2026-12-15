@@ -1,75 +1,75 @@
 [
   {
     "name": "client-side-block",
-    "description": "Hides every message from the people you list, on this device only, without blocking them on Discord",
-    "version": "0.1.0",
-    "author": "ported from ClientSideBlock (Vencord/Equicord contributors) for Pandacord",
+    "description": "Hides messages from people you choose, on this device only, without blocking them on Discord.",
+    "version": "0.1.1",
+    "author": "Vencord and Equicord contributors",
     "platform": "desktop",
     "tags": [
       "privacy",
       "chat"
     ],
     "format": "js",
-    "sha256": "390a813b0d45fdbea793facad79a6763600f41f8cc4ebbd55b0f1c9056b550b0"
+    "sha256": "648f55b1cfb3089c8e5efb3e6ba71deca59290aaca6e3bf5f7f4b2522989b859"
   },
   {
     "name": "friend-codes",
-    "description": "/friendcode makes, lists and revokes friend invite links, so people can add you without knowing your username",
-    "version": "0.1.0",
-    "author": "ported from FriendCodes (Vencord/Equicord contributors) for Pandacord",
+    "description": "Adds /friendcode to create, list and revoke friend invite links, so people can add you without your username.",
+    "version": "0.1.1",
+    "author": "Vencord and Equicord contributors",
     "platform": "desktop",
-    "warning": "Experimental. It uses Discord's friend invite endpoints, which are tested against a mock, not live Discord.",
+    "warning": "Experimental, not tested on live Discord yet.",
     "tags": [
       "friends",
       "commands"
     ],
     "format": "js",
-    "sha256": "2d45cb35817466648bdb1112adefed6bbdd184477c26fb5415b7177cedd3d0f6"
+    "sha256": "c4bf3ba708675421a850bd8a3475cc61ac337823c482726e6cf551461bdba9a7"
   },
   {
     "name": "google-that",
-    "description": "/google searches Google for you and sends the link",
-    "version": "0.1.0",
-    "author": "ported from GoogleThat (Vencord/Equicord contributors) for Pandacord",
+    "description": "Adds /google, which sends a Google search link for whatever you type.",
+    "version": "0.1.1",
+    "author": "Vencord and Equicord contributors",
     "platform": "desktop",
     "tags": [
       "chat",
       "commands"
     ],
     "format": "js",
-    "sha256": "250606c29b16914db1056ccbd191e7cf13cf0876cf1f3319fc5892d32d562e6d"
+    "sha256": "3d33562302d307cc6f27005b7d38e0a572e4777e3cba4c6afcd601f322a814e5"
   },
   {
     "name": "keyword-notify",
-    "description": "Shows a notification when someone's message contains a word you listed",
-    "version": "0.1.0",
-    "author": "ported from KeywordNotify (Vencord/Equicord contributors) for Pandacord",
+    "description": "Notifies you when a message contains one of your keywords.",
+    "version": "0.1.1",
+    "author": "Vencord and Equicord contributors",
     "platform": "desktop",
     "tags": [
       "notifications"
     ],
     "format": "js",
-    "sha256": "99bef528e9e860a6d5e2d68a4dc31b50402fe69ef7c5a619d1e941af1da9c18d"
+    "sha256": "6688c2cda799341271283171bc7cdccf609d8d55cc6f549b4572714c8472da84"
   },
   {
     "name": "message-logger",
-    "description": "Keeps messages other people delete, marked as deleted, and shows what an edited message said before. It only knows messages seen while Discord was open.",
-    "version": "0.1.0",
-    "author": "ported from MessageLoggerEnhanced (Vencord/Equicord contributors) for Pandacord",
+    "description": "Keeps deleted messages visible and shows what edited messages said before. It only covers messages seen while Discord was open.",
+    "version": "0.1.1",
+    "author": "Vencord and Equicord contributors",
     "platform": "desktop",
-    "warning": "Experimental. It stops Discord from removing messages other people delete, which is only tested against a mock of the plugin API, not live Discord.",
+    "warning": "Experimental, not tested on live Discord yet.",
     "tags": [
       "chat",
       "privacy"
     ],
     "format": "js",
-    "sha256": "dd01a30dc84c89f3d028c747699305fc20435fee4ff8f78807e14178b16a0210"
+    "sha256": "0b181f785bcb41b25a4c3c7417d5f892620f4d44ed1b77b70c6d35a67ce5ce29"
   },
   {
     "name": "more-commands",
-    "description": "Slash commands that add a kaomoji to your message: /lenny, /smug, /happy, /sad, /bear, /angry and /dissatisfaction",
-    "version": "0.1.0",
-    "author": "ported from MoreCommands (Vencord/Equicord contributors) for Pandacord",
+    "description": "Adds kaomoji commands such as /lenny, /smug and /happy.",
+    "version": "0.1.1",
+    "author": "Vencord and Equicord contributors",
     "platform": "desktop",
     "tags": [
       "chat",
@@ -77,85 +77,85 @@
       "fun"
     ],
     "format": "js",
-    "sha256": "0e2dc885f77609c46d6e01c8ba8b50346f3e09f956d0e2d850eaea39aa041c02"
+    "sha256": "d9fb9b8ba8b168c204c807e96bf6f5654a2a1347e7991040505f69cfceeb0890"
   },
   {
     "name": "normalize-message-links",
-    "description": "Turns links to Discord messages from the PTB, Canary and discordapp.com sites into plain discord.com links when you send them",
-    "version": "0.1.0",
-    "author": "ported from NormalizeMessageLinks (Vencord/Equicord contributors) for Pandacord",
+    "description": "Turns PTB, Canary and discordapp.com message links into normal discord.com links when you send them.",
+    "version": "0.1.1",
+    "author": "Vencord and Equicord contributors",
     "platform": "desktop",
     "tags": [
       "chat",
       "links"
     ],
     "format": "js",
-    "sha256": "8ef36e68cf3874fde1e56a23c50ab12a0032204c24757d3fa1597072b643b98f"
+    "sha256": "6c804ff3dede1b1cf5bd991b0e4ec7150236fac6a4f6567362ae8ec99410ecb4"
   },
   {
     "name": "sed-enhanced",
-    "description": "Fixes your last message with s/find/replace/: send it and your message is edited in place",
-    "version": "0.1.0",
-    "author": "ported from SedEnhanced (Vencord/Equicord contributors) for Pandacord",
+    "description": "Fixes a typo in your last message: send s/old/new/ and the message is edited in place.",
+    "version": "0.1.1",
+    "author": "Vencord and Equicord contributors",
     "platform": "desktop",
-    "warning": "Experimental. It edits your last message through Discord's API, which is tested against a mock, not live Discord.",
+    "warning": "Experimental, not tested on live Discord yet.",
     "tags": [
       "chat",
       "edit"
     ],
     "format": "js",
-    "sha256": "3cf58736ea7ffba7e0de4244a54a3946061b18aab21744998cffae055d6b3652"
+    "sha256": "a6bf87e6130c35f77619d74671d60ef2fe8b419bfee4a3dd6007e1da124e0a7f"
   },
   {
     "name": "signature",
-    "description": "Adds a signature of your choice to the end of every message you send",
-    "version": "0.1.0",
-    "author": "ported from Signature (Vencord/Equicord contributors) for Pandacord",
+    "description": "Adds a signature of your choice to the end of your messages.",
+    "version": "0.1.1",
+    "author": "Vencord and Equicord contributors",
     "platform": "desktop",
     "tags": [
       "chat",
       "text"
     ],
     "format": "js",
-    "sha256": "c497b5e3c559f7d011eb58cbd096bc380b9cbeea8369bd97c79e61db333739c6"
+    "sha256": "fc23591425684536cb11d3ccf36ba6b0a5f40d03c26ad889ca327af1a308275d"
   },
   {
     "name": "talk-in-reverse",
-    "description": "Sends your messages written backwards. Off until you turn it on.",
-    "version": "0.1.0",
-    "author": "ported from TalkInReverse (Vencord/Equicord contributors) for Pandacord",
+    "description": "Sends your messages backwards. Off until you turn it on.",
+    "version": "0.1.1",
+    "author": "Vencord and Equicord contributors",
     "platform": "desktop",
     "tags": [
       "chat",
       "fun"
     ],
     "format": "js",
-    "sha256": "8b056a16a9bbece3e806f22cea9724f1de432a992bf6fbdd79ed4ac0e22cc456"
+    "sha256": "bd281785c20b0101984e0dc9101154ebf493d3c40c4b75e39ad44ad6170b0cce"
   },
   {
     "name": "unindent",
-    "description": "Removes the extra indentation from code blocks when you send them, so pasted code lines up",
-    "version": "0.1.0",
-    "author": "ported from Unindent (Vencord/Equicord contributors) for Pandacord",
+    "description": "Removes extra indentation from code blocks you send.",
+    "version": "0.1.1",
+    "author": "Vencord and Equicord contributors",
     "platform": "desktop",
     "tags": [
       "chat",
       "code"
     ],
     "format": "js",
-    "sha256": "3203ec2392fa4dbe1e25204c7392f9cf667299f49c02b5810c4bdc7ae8dd254c"
+    "sha256": "8aaf9e2b609d0d5f32c7864e58fe7cfb9f59cfa68c2f9a8a1f47e5f59b6b109b"
   },
   {
     "name": "write-upper-case",
-    "description": "Starts your messages with a capital letter, and optionally each sentence",
-    "version": "0.1.0",
-    "author": "ported from WriteUpperCase (Vencord/Equicord contributors) for Pandacord",
+    "description": "Starts your messages, and optionally every sentence, with a capital letter.",
+    "version": "0.1.1",
+    "author": "Vencord and Equicord contributors",
     "platform": "desktop",
     "tags": [
       "chat",
       "text"
     ],
     "format": "js",
-    "sha256": "3a90226a9cce826e7b90bc1115ff19f619d4441bb1d37e20b5593b34120fa9f2"
+    "sha256": "1bf8652b62f0054391e82a223ecf1a7084e56a7d163f21cbc45b7e120f546524"
   }
 ]

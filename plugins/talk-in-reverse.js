@@ -1,6 +1,6 @@
-// @description Sends your messages written backwards. Off until you turn it on.
-// @version 0.1.0
-// @author ported from TalkInReverse (Vencord/Equicord contributors) for Pandacord
+// @description Sends your messages backwards. Off until you turn it on.
+// @version 0.1.1
+// @author Vencord and Equicord contributors
 // @platform desktop
 // @tags chat, fun
 // @permissions messages

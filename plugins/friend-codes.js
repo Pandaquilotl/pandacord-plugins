@@ -1,7 +1,7 @@
-// @description /friendcode makes, lists and revokes friend invite links, so people can add you without knowing your username
-// @warning Experimental. It uses Discord's friend invite endpoints, which are tested against a mock, not live Discord.
-// @version 0.1.0
-// @author ported from FriendCodes (Vencord/Equicord contributors) for Pandacord
+// @description Adds /friendcode to create, list and revoke friend invite links, so people can add you without your username.
+// @warning Experimental, not tested on live Discord yet.
+// @version 0.1.1
+// @author Vencord and Equicord contributors
 // @platform desktop
 // @tags friends, commands
 // @permissions discord
