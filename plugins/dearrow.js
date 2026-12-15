@@ -1,6 +1,6 @@
 // @description Shows honest titles under YouTube links, as voted for by DeArrow users.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
+// @version 0.1.1
 // @author V
 // @original-authors V (343383572805058560)
 // @platform desktop
@@ -52,12 +52,14 @@ const VIDEO = /(?:youtube\.com\/(?:watch\?(?:\S*&)?v=|embed\/|shorts\/|live\/)|y
 /** Better titles by video, null for one without. @type {Map<string, Promise<string | null>>} */
 const titles = new Map();
 
-/** @param {string} video */
+/** The better title, null without one, or undefined to ask again later. @param {string} video */
 async function load(video) {
   const answer = await phoenix
     .fetch(`https://sponsor.ajay.app/api/branding?videoID=${video}`, { headers: { "User-Agent": "phoenix-plugin" } })
     .catch(() => null);
-  if (!answer?.ok) return null;
+  // It answers 404 for a video nobody has renamed.
+  if (answer?.status === 404) return null;
+  if (!answer?.ok) return undefined;
   /** @type {{ titles?: { title: string, original: boolean, votes: number, locked: boolean }[] }} */
   const branding = answer.json();
   const best = branding.titles?.[0];
@@ -75,7 +77,13 @@ phoenix.ui.addMessageAccessory({
     const video = VIDEO.exec(text)?.[1];
     if (!video) return null;
     let title = titles.get(video);
-    if (!title) titles.set(video, (title = load(video)));
+    if (!title) {
+      title = load(video).then((text) => {
+        if (text === undefined) titles.delete(video);
+        return text ?? null;
+      });
+      titles.set(video, title);
+    }
     const found = await title;
     return found ? `DeArrow: ${found}` : null;
   },

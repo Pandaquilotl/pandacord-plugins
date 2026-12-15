@@ -1,6 +1,6 @@
 // @description Marks channels and DMs in which someone is typing.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
+// @version 0.1.1
 // @author Nuckyz, fawn, Sqaaakoi
 // @original-authors Nuckyz (235834946571337729), fawn (336678828233588736), Sqaaakoi (259558259491340288)
 // @platform desktop
@@ -31,6 +31,10 @@ const LASTS = 10_000;
 let me = null;
 phoenix.discord.me().then((user) => {
   me = user?.id ?? null;
+});
+// Every account stays connected, and a switch only changes which one is yours.
+phoenix.onAccountSwitch((user) => {
+  me = user;
 });
 
 /** When each person's typing ends, by channel. @type {Map<string, Map<string, number>>} */

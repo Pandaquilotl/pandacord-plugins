@@ -1,6 +1,6 @@
 // @description Counts the days in a row you and a friend wrote each other, next to their name.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
+// @version 0.1.1
 // @author Moowi, thororen
 // @original-authors Moowi (246128594756173824), thororen (848339671629299742)
 // @platform desktop
@@ -35,6 +35,10 @@ const streaks = phoenix.storage.get("streaks") ?? {};
 let me = null;
 phoenix.discord.me().then((user) => {
   me = user?.id ?? null;
+});
+// Every account stays connected, and a switch only changes which one is yours.
+phoenix.onAccountSwitch((user) => {
+  me = user;
 });
 
 /** Today's number in your own time zone. */

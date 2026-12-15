@@ -1,6 +1,6 @@
 // @description Drops new messages from people you blocked, so not even the "blocked message" line shows.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
+// @version 0.1.1
 // @author rushii, Samu, jamesbt365
 // @original-authors rushii (295190422244950017), Samu (702973430449832038), jamesbt365 (158567567487795200)
 // @platform desktop
@@ -29,12 +29,17 @@ const BLOCKED = 2;
 /** @type {Set<string>} */
 const blocked = new Set();
 
-phoenix.stores
-  .sql("SELECT json_extract(CAST(v AS TEXT), '$.id') AS id FROM relationships WHERE json_extract(CAST(v AS TEXT), '$.type') = 2")
-  .then((rows) => {
-    for (const { id } of rows) blocked.add(String(id));
-  })
-  .catch((error) => phoenix.log.warn(String(error)));
+function load() {
+  phoenix.stores
+    .sql("SELECT json_extract(CAST(v AS TEXT), '$.id') AS id FROM relationships WHERE json_extract(CAST(v AS TEXT), '$.type') = 2")
+    .then((rows) => {
+      blocked.clear();
+      for (const { id } of rows) blocked.add(String(id));
+    })
+    .catch((error) => phoenix.log.warn(String(error)));
+}
+load();
+phoenix.onAccountSwitch(load);
 
 const { relationshipAdd, relationshipRemove } = phoenix.gateway;
 if (relationshipAdd) {

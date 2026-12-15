@@ -1,6 +1,6 @@
 // @description Tells you when a friend, server or group chat removes you while Discord is open.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.1
+// @version 0.1.2
 // @author nick
 // @original-authors nick (347884694408265729)
 // @platform desktop
@@ -32,6 +32,8 @@ const settings = phoenix.settings.define({
 
 /** Names to show once someone is gone, by id. @type {Map<string, string>} */
 const names = new Map();
+/** Discord's number for someone you blocked. */
+const BLOCKED = 2;
 /** What you removed or left yourself, which needs no notice. */
 const mine = new Set();
 
@@ -66,8 +68,10 @@ for (const [pathPrefix, pattern] of /** @type {[string, RegExp][]} */ ([
   ["/channels/", /channels\/(\d+)(?:\?|$)/],
 ])) {
   for (const method of pathPrefix.includes("relationships") ? ["DELETE", "PUT"] : ["DELETE"]) {
-    phoenix.discord.onRequest({ method, pathPrefix }, ({ path }) => {
+    phoenix.discord.onRequest({ method, pathPrefix }, ({ path, json }) => {
       const gone = pattern.exec(path)?.[1];
+      // Blocking a friend ends the friendship. The other PUTs ask for one or accept one.
+      if (method === "PUT" && /** @type {{ type?: number } | null} */ (json())?.type !== BLOCKED) return;
       if (gone) mine.add(gone);
     });
   }
@@ -89,11 +93,14 @@ function listen(event, run) {
 }
 
 listen("relationshipAdd", ({ type, user }) => {
-  if (type === 1 && user) names.set(user.id, user.global_name ?? user.username);
+  if (type !== 1 || !user) return;
+  names.set(user.id, user.global_name ?? user.username);
+  mine.delete(user.id);
 });
 listen("relationshipRemove", (gone) => {
   // Type 1 is a friend. The others are requests and blocks.
   if (gone.type === 1) tell(settings.friends, gone.id, (name) => `${name || "Someone"} removed you as a friend`);
+  else mine.delete(gone.id);
 });
 listen("guildCreate", (guild) => {
   const name = guild.name ?? guild.properties?.name;

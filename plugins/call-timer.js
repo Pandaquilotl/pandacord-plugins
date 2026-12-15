@@ -1,6 +1,6 @@
 // @description Shows how long you have been in a voice call, above your account at the bottom left.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.1
+// @version 0.1.2
 // @author V
 // @original-authors V (343383572805058560)
 // @platform desktop
@@ -24,12 +24,17 @@
  * see the LICENSE file.
  */
 
-/** @type {string | null} */
-let me = null;
+/** Your accounts. All of them stay connected, so a call lasts through a switch. @type {Set<string>} */
+const mine = new Set();
 phoenix.discord.me().then((user) => {
-  me = user?.id ?? null;
+  if (user) mine.add(user.id);
+});
+phoenix.onAccountSwitch((user) => {
+  mine.add(user);
 });
 
+/** Which of them is in the call. @type {string | null} */
+let caller = null;
 /** @type {string | null} */
 let channel = null;
 let started = 0;
@@ -57,8 +62,12 @@ async function count(since) {
 /** @param {unknown} payload */
 function follow(payload) {
   const state = /** @type {{ user_id?: string, channel_id?: string | null }} */ (payload);
-  if (!me || state.user_id !== me || (state.channel_id ?? null) === channel) return;
-  channel = state.channel_id ?? null;
+  const user = state.user_id;
+  const next = state.channel_id ?? null;
+  if (!user || !mine.has(user)) return;
+  if (next ? user === caller && next === channel : user !== caller) return;
+  caller = next && user;
+  channel = next;
   started = channel ? Date.now() : 0;
   if (channel) count(started);
   else panel.update(null);

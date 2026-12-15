@@ -1,6 +1,6 @@
 // @description Turns @someone in your message into a mention of a random person who talked in the channel.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
+// @version 0.1.1
 // @author Joona
 // @original-authors Joona (297410829589020673)
 // @platform desktop
@@ -31,6 +31,10 @@ const talkers = new Map();
 let me = null;
 phoenix.discord.me().then((user) => {
   me = user?.id ?? null;
+});
+// Every account stays connected, and a switch only changes which one is yours.
+phoenix.onAccountSwitch((user) => {
+  me = user;
 });
 
 /** @param {string} channel @param {string} user */

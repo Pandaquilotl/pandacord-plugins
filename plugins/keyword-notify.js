@@ -1,5 +1,5 @@
 // @description Notifies you when a message contains one of your keywords.
-// @version 0.1.2
+// @version 0.1.3
 // @author camila314, x3rt, benjas333
 // @original-authors camila314 (738592270617542716), x3rt (131602100332396544), benjas333 (456577284464443394)
 // @platform desktop
@@ -47,6 +47,10 @@ const settings = phoenix.settings.define({
 let me = null;
 phoenix.discord.me().then((user) => {
   me = user ? user.id : null;
+});
+// Every account stays connected, and a switch only changes which one is yours.
+phoenix.onAccountSwitch((user) => {
+  me = user;
 });
 
 /** @param {string} text */

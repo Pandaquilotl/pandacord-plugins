@@ -1,6 +1,6 @@
 // @description Shows a preview of the linked message under messages that link to one.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.1
+// @version 0.1.2
 // @author sunnie, V, RyanCaoDev
 // @original-authors sunnie (406028027768733696), V (343383572805058560), RyanCaoDev (952235800110694471)
 // @platform desktop
@@ -41,7 +41,7 @@ function draw(message) {
   return `> **${name}**\n> ${(text || "(no text)").replace(/\n/g, "\n> ")}`;
 }
 
-/** @param {string} channel @param {string} id */
+/** The preview, null without one, or undefined to ask again later. @param {string} channel @param {string} id */
 async function load(channel, id) {
   const rows = await phoenix.stores.sql(
     "SELECT CAST(v AS TEXT) AS v FROM messages WHERE k = ?",
@@ -57,11 +57,13 @@ async function load(channel, id) {
   await turn;
   try {
     const answer = await phoenix.discord.get(`/channels/${channel}/messages?limit=1&around=${id}`);
+    // A message you may not see or that is gone stays so.
+    if (!answer.ok) return answer.status === 403 || answer.status === 404 ? null : undefined;
     /** @type {Phoenix.Message[]} */
-    const found = answer.ok ? answer.json() : [];
+    const found = answer.json();
     return found[0]?.id === id ? draw(found[0]) : null;
   } catch {
-    return null;
+    return undefined;
   } finally {
     phoenix.sleep(500).then(done);
   }
@@ -71,7 +73,10 @@ async function load(channel, id) {
 function preview(channel, id) {
   let found = previews.get(id);
   if (!found) {
-    found = load(channel, id);
+    found = load(channel, id).then((text) => {
+      if (text === undefined) previews.delete(id);
+      return text ?? null;
+    });
     previews.set(id, found);
     if (previews.size > 200) previews.delete([...previews.keys()][0]);
   }

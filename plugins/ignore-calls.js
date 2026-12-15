@@ -1,6 +1,6 @@
 // @description Stops calls from people you choose from ringing. The call stays there to join.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
+// @version 0.1.1
 // @author TheArmagan, thororen
 // @original-authors TheArmagan (707309693449535599), thororen (848339671629299742)
 // @platform desktop
@@ -29,20 +29,28 @@ let me = null;
 phoenix.discord.me().then((user) => {
   me = user?.id ?? null;
 });
+// Every account stays connected, and a switch only changes which one is yours.
+phoenix.onAccountSwitch((user) => {
+  me = user;
+});
 
 /** @type {Set<string>} */
 const ignored = new Set(phoenix.storage.get("ignored") ?? []);
 /** Who each DM is with, as a call names only its channel. @type {Map<string, string>} */
 const partners = new Map();
 
-phoenix.stores
-  .sql(
-    "SELECT json_extract(CAST(v AS TEXT), '$.id') AS channel, json_extract(CAST(v AS TEXT), '$.recipient_ids[0]') AS user FROM channels WHERE k LIKE '00000000000000000000:%' AND json_extract(CAST(v AS TEXT), '$.type') = 1",
-  )
-  .then((rows) => {
-    for (const { channel, user } of rows) partners.set(String(channel), String(user));
-  })
-  .catch((error) => phoenix.log.warn(String(error)));
+function load() {
+  phoenix.stores
+    .sql(
+      "SELECT json_extract(CAST(v AS TEXT), '$.id') AS channel, json_extract(CAST(v AS TEXT), '$.recipient_ids[0]') AS user FROM channels WHERE k LIKE '00000000000000000000:%' AND json_extract(CAST(v AS TEXT), '$.type') = 1",
+    )
+    .then((rows) => {
+      for (const { channel, user } of rows) partners.set(String(channel), String(user));
+    })
+    .catch((error) => phoenix.log.warn(String(error)));
+}
+load();
+phoenix.onAccountSwitch(load);
 
 const { channelCreate, callCreate, callUpdate } = phoenix.gateway;
 if (channelCreate) {

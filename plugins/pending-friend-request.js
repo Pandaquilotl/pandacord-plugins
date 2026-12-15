@@ -1,6 +1,6 @@
 // @description Cancels a friend request you sent from the menu of the person.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
+// @version 0.1.1
 // @author omaw
 // @original-authors omaw (1155026301791514655)
 // @platform desktop
@@ -29,14 +29,19 @@ const SENT = 4;
 /** @type {Set<string>} */
 const sent = new Set();
 
-phoenix.stores
-  .sql(
-    "SELECT json_extract(CAST(v AS TEXT), '$.id') AS id FROM relationships WHERE json_extract(CAST(v AS TEXT), '$.type') = 4",
-  )
-  .then((rows) => {
-    for (const { id } of rows) sent.add(String(id));
-  })
-  .catch((error) => phoenix.log.warn(String(error)));
+function load() {
+  phoenix.stores
+    .sql(
+      "SELECT json_extract(CAST(v AS TEXT), '$.id') AS id FROM relationships WHERE json_extract(CAST(v AS TEXT), '$.type') = 4",
+    )
+    .then((rows) => {
+      sent.clear();
+      for (const { id } of rows) sent.add(String(id));
+    })
+    .catch((error) => phoenix.log.warn(String(error)));
+}
+load();
+phoenix.onAccountSwitch(load);
 
 /** @param {unknown} payload */
 function changed(payload) {

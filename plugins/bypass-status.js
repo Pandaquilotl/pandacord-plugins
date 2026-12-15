@@ -1,6 +1,6 @@
 // @description Still tells you about chosen people, channels and servers while you are on Do Not Disturb.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
+// @version 0.1.1
 // @author Inbestigator
 // @original-authors Inbestigator (761777382041714690)
 // @platform desktop
@@ -28,6 +28,10 @@
 let me = null;
 phoenix.discord.me().then((user) => {
   me = user?.id ?? null;
+});
+// Every account stays connected, and a switch only changes which one is yours.
+phoenix.onAccountSwitch((user) => {
+  me = user;
 });
 
 const list = (/** @type {string} */ title, /** @type {string} */ description) =>

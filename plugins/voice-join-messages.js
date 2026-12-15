@@ -1,6 +1,6 @@
 // @description Tells you when a friend goes into a voice channel.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
+// @version 0.1.1
 // @author Sqaaakoi, thororen
 // @original-authors Sqaaakoi (259558259491340288), thororen (848339671629299742)
 // @platform desktop
@@ -41,6 +41,10 @@ const settings = phoenix.settings.define({
 let me = null;
 phoenix.discord.me().then((user) => {
   me = user?.id ?? null;
+});
+// Every account stays connected, and a switch only changes which one is yours.
+phoenix.onAccountSwitch((user) => {
+  me = user;
 });
 
 /** Where each person is, by user. @type {Map<string, string>} */
