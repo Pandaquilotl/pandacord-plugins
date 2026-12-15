@@ -1,6 +1,7 @@
 // @description Hides Discord's shop, Nitro, quest and gift buttons.
-// @version 0.1.0
-// @author Vencord and Equicord contributors
+// @version 0.1.1
+// @author Leon135, prism, Kyuuhachi, SomeAspy
+// @original-authors Leon135 (309275452231385088), prism (390884143749136386), Kyuuhachi (236588665420251137), SomeAspy (516750892372852754)
 // @platform desktop
 // @tags interface
 // @ts-check

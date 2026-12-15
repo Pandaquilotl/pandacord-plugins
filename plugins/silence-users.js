@@ -1,7 +1,8 @@
 // @description Stops mentions from people you choose from pinging you. You still see their messages.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
-// @author Vencord and Equicord contributors
+// @version 0.1.1
+// @author DKA
+// @original-authors DKA (119386840624005121)
 // @platform desktop
 // @tags notifications
 // @permissions gateway

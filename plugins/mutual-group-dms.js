@@ -1,7 +1,8 @@
 // @description Adds Mutual Groups to the message menu, which lists the group chats you share with the person who wrote it.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
-// @author Vencord and Equicord contributors
+// @version 0.1.1
+// @author amia
+// @original-authors amia (142007603549962240)
 // @platform desktop
 // @tags friends, tools
 // @permissions discord

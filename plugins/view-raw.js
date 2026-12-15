@@ -1,6 +1,7 @@
 // @description Adds View Raw to the message menu, which shows a message's unformatted text and data.
-// @version 0.1.0
-// @author Vencord and Equicord contributors
+// @version 0.1.1
+// @author King Fish, V, rad, lillith <3
+// @original-authors King Fish (499400512559382538), V (343383572805058560), rad (610945092504780823), lillith <3 (799319081723232267)
 // @platform desktop
 // @tags chat, developer
 // @ts-check

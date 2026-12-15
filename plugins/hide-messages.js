@@ -1,6 +1,7 @@
 // @description Adds Hide Message to the message menu. The message is hidden only for you, until Discord loads it again.
-// @version 0.1.0
-// @author Vencord and Equicord contributors
+// @version 0.1.1
+// @author yash
+// @original-authors yash (889150838658977874)
 // @platform desktop
 // @tags chat, privacy
 // @permissions messages

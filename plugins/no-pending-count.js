@@ -1,6 +1,7 @@
 // @description Hides the number badges for friend requests and message requests.
-// @version 0.1.0
-// @author Vencord and Equicord contributors
+// @version 0.1.1
+// @author amia
+// @original-authors amia (142007603549962240)
 // @platform desktop
 // @tags interface, friends
 // @ts-check

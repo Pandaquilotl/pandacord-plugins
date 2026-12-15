@@ -1,6 +1,7 @@
 // @description Adds Copy Mention to people's menus. Paste it in a message to mention them.
-// @version 0.1.0
-// @author Vencord and Equicord contributors
+// @version 0.1.1
+// @author Cortex, castdrian
+// @original-authors Cortex (913205935319691335), castdrian (224617799434108928)
 // @platform desktop
 // @tags friends, tools
 // @ts-check

@@ -2,637 +2,1134 @@
   {
     "name": "base-decoder",
     "description": "Adds Decode Base64 to the menu of messages that contain Base64 text.",
-    "version": "0.1.0",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.1",
+    "author": "ThePirateStoner",
     "platform": "desktop",
+    "original_authors": [
+      {
+        "name": "ThePirateStoner",
+        "id": "1196220620376121381"
+      }
+    ],
     "tags": [
       "chat",
       "developer"
     ],
     "format": "js",
-    "sha256": "266cff67a2a3ac526d4452dcbfba60a180adacf1ce288352bff9437a6576cedb"
+    "sha256": "03afcd8f0ae23350deb4da524b40f523ecd116de7bec90bf1f10de6fd8219904"
   },
   {
     "name": "block-keywords",
     "description": "Hides messages that contain words you choose.",
-    "version": "0.1.0",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.1",
+    "author": "catcraft, secp192k1",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
+    "original_authors": [
+      {
+        "name": "catcraft",
+        "id": "290162449213292546"
+      },
+      {
+        "name": "secp192k1",
+        "id": "477497542205243392"
+      }
+    ],
     "tags": [
       "chat",
       "privacy"
     ],
     "format": "js",
-    "sha256": "205711202ded1349bb7fd4fa7867c13e7e3d8fface033f229fc475626d0af01c"
+    "sha256": "8048de779953a164d1ca537acddd222ebe1314645da7f59bf1638fcf90c0db1f"
   },
   {
     "name": "call-timer",
     "description": "Shows how long you have been in a voice call, above your account at the bottom left.",
-    "version": "0.1.0",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.1",
+    "author": "V",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
+    "original_authors": [
+      {
+        "name": "V",
+        "id": "343383572805058560"
+      }
+    ],
     "tags": [
       "voice"
     ],
     "format": "js",
-    "sha256": "8508d9dddfa8ac03a97765b5a878cc543ff8a7cd2584b3e4bb7982cad6ce916a"
+    "sha256": "93ebb9e358471ef9e4bc712d15224a33db79d2c89b2d6f31b480ef9cc4ff0469"
   },
   {
     "name": "clear-urls",
     "description": "Removes tracking codes from links you send.",
-    "version": "0.1.0",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.1",
+    "author": "adryd, thororen",
     "platform": "desktop",
+    "original_authors": [
+      {
+        "name": "adryd"
+      },
+      {
+        "name": "thororen",
+        "id": "848339671629299742"
+      }
+    ],
     "tags": [
       "privacy",
       "links"
     ],
     "format": "js",
-    "sha256": "155196820a5a79275b1d51bc11098f1556925b10173bc8d306dada7a121e87f8"
+    "sha256": "b87ac154d6ccb20afc1a3a23d36af361df3f30c0f6748ea97a4b2929bf36989e"
   },
   {
     "name": "client-side-block",
     "description": "Hides messages from people you choose, on this device only, without blocking them on Discord.",
-    "version": "0.1.1",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.2",
+    "author": "Samwich, KamiRu",
     "platform": "desktop",
+    "original_authors": [
+      {
+        "name": "Samwich",
+        "id": "976176454511509554"
+      },
+      {
+        "name": "KamiRu",
+        "id": "819191621676695563"
+      }
+    ],
     "tags": [
       "privacy",
       "chat"
     ],
     "format": "js",
-    "sha256": "648f55b1cfb3089c8e5efb3e6ba71deca59290aaca6e3bf5f7f4b2522989b859"
+    "sha256": "d527a312ddd205e082cc851a160e8a982e64ddcec3debcdebfe1a0c4d43ef0f9"
   },
   {
     "name": "content-warning",
     "description": "Covers messages that contain words you choose. Click one to read it.",
-    "version": "0.1.0",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.1",
+    "author": "camila314",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
+    "original_authors": [
+      {
+        "name": "camila314",
+        "id": "738592270617542716"
+      }
+    ],
     "tags": [
       "chat",
       "privacy"
     ],
     "format": "js",
-    "sha256": "5dfa47e31304f0c9dcfcf9f38d01b5add279e74dacf3141aa1b9a524ce2e9836"
+    "sha256": "d917af5da544e93219e72c82e7893a649b1c492a19d9a5819c53a875716c2ad5"
   },
   {
     "name": "copy-user-mention",
     "description": "Adds Copy Mention to people's menus. Paste it in a message to mention them.",
-    "version": "0.1.0",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.1",
+    "author": "Cortex, castdrian",
     "platform": "desktop",
+    "original_authors": [
+      {
+        "name": "Cortex",
+        "id": "913205935319691335"
+      },
+      {
+        "name": "castdrian",
+        "id": "224617799434108928"
+      }
+    ],
     "tags": [
       "friends",
       "tools"
     ],
     "format": "js",
-    "sha256": "b5406725c812525d0242df6054686876ecf30c47101a0fb9295889926345ced3"
+    "sha256": "72cac6eae73bed679e27a94108911f1734cfcfdd674b5d9a52783ba456e7e893"
   },
   {
     "name": "copy-user-urls",
     "description": "Adds Copy User URL to people's menus.",
-    "version": "0.1.0",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.1",
+    "author": "castdrian",
     "platform": "desktop",
+    "original_authors": [
+      {
+        "name": "castdrian",
+        "id": "224617799434108928"
+      }
+    ],
     "tags": [
       "friends",
       "tools"
     ],
     "format": "js",
-    "sha256": "d2e34d8cf498a51fc3ae173ecbd3c667e49fb5a8ac7651eb31a81d8b6539fd88"
+    "sha256": "a1138dc81e129982777d9be65026788d1e957c1c8c915007232678a7a117845c"
   },
   {
     "name": "custom-commands",
     "description": "Makes your own slash commands that send text you saved.",
-    "version": "0.1.0",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.1",
+    "author": "V, Luny",
     "platform": "desktop",
+    "original_authors": [
+      {
+        "name": "V",
+        "id": "343383572805058560"
+      },
+      {
+        "name": "Luny",
+        "id": "821472922140803112"
+      }
+    ],
     "tags": [
       "chat",
       "commands"
     ],
     "format": "js",
-    "sha256": "bb410b7802c44c15693f82490fd2657fcd5eda7ca17bd158a3b4560197b24604"
+    "sha256": "cc0c6f583a6a2b073a63e74cca371a4234660f09bee1d87aabed865130038ab4"
   },
   {
     "name": "declutter",
     "description": "Hides Discord's shop, Nitro, quest and gift buttons.",
-    "version": "0.1.0",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.1",
+    "author": "Leon135, prism, Kyuuhachi, SomeAspy",
     "platform": "desktop",
+    "original_authors": [
+      {
+        "name": "Leon135",
+        "id": "309275452231385088"
+      },
+      {
+        "name": "prism",
+        "id": "390884143749136386"
+      },
+      {
+        "name": "Kyuuhachi",
+        "id": "236588665420251137"
+      },
+      {
+        "name": "SomeAspy",
+        "id": "516750892372852754"
+      }
+    ],
     "tags": [
       "interface"
     ],
     "format": "js",
-    "sha256": "3b97264823ca98486818ce60853fd1282fe7870cb5130dc2a3f613902d50e445"
+    "sha256": "7ef97271ad65395660b231109700b9f6c7dd18f29adb777130ec5227716fe44c"
   },
   {
     "name": "disable-call-idle",
     "description": "Keeps you in a call when you are alone in a DM call or inactive in a server.",
-    "version": "0.1.0",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.1",
+    "author": "Nuckyz",
     "platform": "desktop",
+    "original_authors": [
+      {
+        "name": "Nuckyz",
+        "id": "235834946571337729"
+      }
+    ],
     "tags": [
       "voice"
     ],
     "format": "js",
-    "sha256": "a6656de2221f9efcc34201118e318f3de7ed7b53f2371f321ca618b0598cc060"
+    "sha256": "5591547a2695cc4858f366aade45c2c293787c66e8a85eaef5b47364708ef3fd"
   },
   {
     "name": "friend-codes",
     "description": "Adds /friendcode to create, list and revoke friend invite links, so people can add you without your username.",
-    "version": "0.1.1",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.2",
+    "author": "HypedDomi",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
+    "original_authors": [
+      {
+        "name": "HypedDomi",
+        "id": "354191516979429376"
+      }
+    ],
     "tags": [
       "friends",
       "commands"
     ],
     "format": "js",
-    "sha256": "c4bf3ba708675421a850bd8a3475cc61ac337823c482726e6cf551461bdba9a7"
+    "sha256": "6ca4b57c354d4fd38323d13317a747c7ff6889bf9cff76284943933d5bb10af0"
   },
   {
     "name": "friendship-ranks",
     "description": "Shows a rank next to your friends in the member list, based on how long you have been friends.",
-    "version": "0.1.0",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.1",
+    "author": "Samwich, luca.beyer",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
+    "original_authors": [
+      {
+        "name": "Samwich",
+        "id": "976176454511509554"
+      },
+      {
+        "name": "luca.beyer",
+        "id": "405090676771127317"
+      }
+    ],
     "tags": [
       "friends"
     ],
     "format": "js",
-    "sha256": "c4fbff854def53550abc8e41d23dc7eee45982681639e562b9b8c0e16a72a66e"
+    "sha256": "bb4fe7dea5d2cacffc046bd50f8e2b93359eb34e8e910a46fb95b79a56ef1ac3"
   },
   {
     "name": "github-repos",
     "description": "Adds GitHub Repos to the message menu, which lists the public repositories of the person who wrote it.",
-    "version": "0.1.0",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.1",
+    "author": "talhakf, Panniku, Benjii",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
+    "original_authors": [
+      {
+        "name": "talhakf",
+        "id": "1140716160560676976"
+      },
+      {
+        "name": "Panniku",
+        "id": "703634705152606318"
+      },
+      {
+        "name": "Benjii",
+        "id": "463702169443368970"
+      }
+    ],
     "tags": [
       "developer",
       "tools"
     ],
     "format": "js",
-    "sha256": "ca0d8d931ed244658dfb2767114780e29373d81770d61cdb91fa3647f86507f6"
+    "sha256": "eeb38eb6749000c21dbbec1807080aab8087a34e339daa666e6ae82e3659f97c"
   },
   {
     "name": "google-that",
     "description": "Adds /google, which sends a Google search link for whatever you type.",
-    "version": "0.1.1",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.2",
+    "author": "Samwich, krystalskullofficial",
     "platform": "desktop",
+    "original_authors": [
+      {
+        "name": "Samwich",
+        "id": "976176454511509554"
+      },
+      {
+        "name": "krystalskullofficial",
+        "id": "929208515883569182"
+      }
+    ],
     "tags": [
       "chat",
       "commands"
     ],
     "format": "js",
-    "sha256": "3d33562302d307cc6f27005b7d38e0a572e4777e3cba4c6afcd601f322a814e5"
+    "sha256": "dd1e0406e1e0394872d99d6c7e44e88e7cc8d9288c719487e6514cfa4299112a"
   },
   {
     "name": "hide-messages",
     "description": "Adds Hide Message to the message menu. The message is hidden only for you, until Discord loads it again.",
-    "version": "0.1.0",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.1",
+    "author": "yash",
     "platform": "desktop",
+    "original_authors": [
+      {
+        "name": "yash",
+        "id": "889150838658977874"
+      }
+    ],
     "tags": [
       "chat",
       "privacy"
     ],
     "format": "js",
-    "sha256": "8da2b267ae98bed3ec3f3305e82eaa2fedff0a725031b0089690676ce1c656a2"
+    "sha256": "53ab24aff8751be968cacf381b4f2c1b148bdeba8314c929e3e49bf3cc2f1bae"
   },
   {
     "name": "ingtoninator",
     "description": "Adds \"ington\" to a random word in your messages. Off until you turn it on.",
-    "version": "0.1.0",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.1",
+    "author": "zyqunix, BioTomateDE",
     "platform": "desktop",
+    "original_authors": [
+      {
+        "name": "zyqunix",
+        "id": "1201415921802170388"
+      },
+      {
+        "name": "BioTomateDE",
+        "id": "553499669226061844"
+      }
+    ],
     "tags": [
       "chat",
       "fun"
     ],
     "format": "js",
-    "sha256": "411bf122d06a4ef668f0dd6dffe775294ee93d60ebeec4dcf526f239f5930744"
+    "sha256": "d59c6609f2664ac438fa4e6d338b1f795e4117108b818782f6b60e39a6a132c4"
   },
   {
     "name": "keyword-notify",
     "description": "Notifies you when a message contains one of your keywords.",
-    "version": "0.1.1",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.2",
+    "author": "camila314, x3rt, benjas333",
     "platform": "desktop",
+    "original_authors": [
+      {
+        "name": "camila314",
+        "id": "738592270617542716"
+      },
+      {
+        "name": "x3rt",
+        "id": "131602100332396544"
+      },
+      {
+        "name": "benjas333",
+        "id": "456577284464443394"
+      }
+    ],
     "tags": [
       "notifications"
     ],
     "format": "js",
-    "sha256": "6688c2cda799341271283171bc7cdccf609d8d55cc6f549b4572714c8472da84"
+    "sha256": "3be1b18ecf05086658b6fe9459616ddac136220b8b00f3f128d0ce464bda8916"
   },
   {
     "name": "message-click-actions",
     "description": "Double-click a message to reply to it, or your own message to edit it.",
-    "version": "0.1.0",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.1",
+    "author": "V",
     "platform": "desktop",
+    "original_authors": [
+      {
+        "name": "V",
+        "id": "343383572805058560"
+      }
+    ],
     "tags": [
       "chat",
       "shortcuts"
     ],
     "format": "js",
-    "sha256": "f2e2b7e7a5cdd202893a69a8ca9d00eef56e74be3e197a839b2608867cfba6fe"
+    "sha256": "9024f31f127368dc43ab2b64160de4f6d6ddf4ffe2ba2149b71a55e7cacfa45d"
   },
   {
     "name": "message-colors",
     "description": "Shows a sample of a color code like #FF0042 under the message. It shows the first color in each message.",
-    "version": "0.1.0",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.1",
+    "author": "Hen",
     "platform": "desktop",
+    "original_authors": [
+      {
+        "name": "Hen",
+        "id": "279266228151779329"
+      }
+    ],
     "tags": [
       "chat",
       "design"
     ],
     "format": "js",
-    "sha256": "a7d62212c41c40162f32c2555eb3fb6c4316a3b8b1c58c1530b978f9bba92070"
+    "sha256": "8b9e3a12768bc6d5e0470df8f900282d72ad2228c4782fdae0cda8825ac08ce1"
   },
   {
     "name": "message-latency",
     "description": "Marks messages that took a long time to send.",
-    "version": "0.1.0",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.1",
+    "author": "arHSM",
     "platform": "desktop",
+    "original_authors": [
+      {
+        "name": "arHSM",
+        "id": "841509053422632990"
+      }
+    ],
     "tags": [
       "chat",
       "tools"
     ],
     "format": "js",
-    "sha256": "8199ee97fd53d6c9e24c8d0a92d5e86166703de8b443434c8eb3f714ad3fed9c"
+    "sha256": "4b59f37cee969390e4fca097fd601e26fd949dd3bd05f1f35e73c16e3aec5765"
   },
   {
     "name": "message-link-embeds",
     "description": "Shows a preview of the linked message under messages that link to one.",
-    "version": "0.1.0",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.1",
+    "author": "sunnie, V, RyanCaoDev",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
+    "original_authors": [
+      {
+        "name": "sunnie",
+        "id": "406028027768733696"
+      },
+      {
+        "name": "V",
+        "id": "343383572805058560"
+      },
+      {
+        "name": "RyanCaoDev",
+        "id": "952235800110694471"
+      }
+    ],
     "tags": [
       "chat",
       "links"
     ],
     "format": "js",
-    "sha256": "cd2e2db732b4649217211dc5bfc8e8569693e6f1339e66b6fc23c890c023a116"
+    "sha256": "855c3a2e52f3400d0ea938f4773a74eeead13bc1916b75ceca7d0a80c146103d"
   },
   {
     "name": "message-logger",
     "description": "Keeps deleted messages visible and shows what edited messages said before. It only covers messages seen while Discord was open.",
-    "version": "0.1.1",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.2",
+    "author": "Syncxv, Key",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
+    "original_authors": [
+      {
+        "name": "Syncxv",
+        "id": "549244932213309442"
+      },
+      {
+        "name": "Key",
+        "id": "1230319937155760131"
+      }
+    ],
     "tags": [
       "chat",
       "privacy"
     ],
     "format": "js",
-    "sha256": "0b181f785bcb41b25a4c3c7417d5f892620f4d44ed1b77b70c6d35a67ce5ce29"
+    "sha256": "ca7389d271b3c1bd10ad7919759f17a50daa59a85f4fd0777a860f44664ce638"
   },
   {
     "name": "message-notifier",
     "description": "Shows a notification whenever someone you choose sends a message.",
-    "version": "0.1.0",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.1",
+    "author": "cassie, mochie",
     "platform": "desktop",
+    "original_authors": [
+      {
+        "name": "cassie",
+        "id": "280411966126948353"
+      },
+      {
+        "name": "mochie",
+        "id": "1043599230247374869"
+      }
+    ],
     "tags": [
       "notifications"
     ],
     "format": "js",
-    "sha256": "692dcad843fe8ef12c7b402c3bf943e8480073c01fcac3db2e8700a3a085aed4"
+    "sha256": "eac4f6a616e4602afa55774d30dd63bdc56466be4570d3b67c984a7f59c76af8"
   },
   {
     "name": "more-commands",
     "description": "Adds kaomoji commands such as /lenny, /smug and /happy.",
-    "version": "0.1.1",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.2",
+    "author": "ArjixWasTaken, Amy, Samu, zyqunix, Shady Goat, thororen, Korbo, verticalsync., Samwich, Fafa, Jacob.Tm, voidbbg",
     "platform": "desktop",
+    "original_authors": [
+      {
+        "name": "ArjixWasTaken",
+        "id": "674710789138939916"
+      },
+      {
+        "name": "Amy",
+        "id": "603229858612510720"
+      },
+      {
+        "name": "Samu",
+        "id": "702973430449832038"
+      },
+      {
+        "name": "zyqunix",
+        "id": "1201415921802170388"
+      },
+      {
+        "name": "Shady Goat",
+        "id": "376079696489742338"
+      },
+      {
+        "name": "thororen",
+        "id": "848339671629299742"
+      },
+      {
+        "name": "Korbo",
+        "id": "455856406420258827"
+      },
+      {
+        "name": "verticalsync.",
+        "id": "1207087393929171095"
+      },
+      {
+        "name": "Samwich",
+        "id": "976176454511509554"
+      },
+      {
+        "name": "Fafa",
+        "id": "428188716641812481"
+      },
+      {
+        "name": "Jacob.Tm",
+        "id": "302872992097107991"
+      },
+      {
+        "name": "voidbbg",
+        "id": "117126234588184582"
+      }
+    ],
     "tags": [
       "chat",
       "commands",
       "fun"
     ],
     "format": "js",
-    "sha256": "d9fb9b8ba8b168c204c807e96bf6f5654a2a1347e7991040505f69cfceeb0890"
+    "sha256": "b7cba8d83ead5584b4d4152bbbed2947b2e0eae148da3eba5bc861da770b6dd4"
   },
   {
     "name": "mutual-group-dms",
     "description": "Adds Mutual Groups to the message menu, which lists the group chats you share with the person who wrote it.",
-    "version": "0.1.0",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.1",
+    "author": "amia",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
+    "original_authors": [
+      {
+        "name": "amia",
+        "id": "142007603549962240"
+      }
+    ],
     "tags": [
       "friends",
       "tools"
     ],
     "format": "js",
-    "sha256": "eef79e3082b5d2032d60c03e35b0ad89f268c42523d92b2dc85f1ce19cc68992"
+    "sha256": "d8b241c804b90f2fad299c033f8b889be3462d1fa88ee93e1978622717da34e0"
   },
   {
     "name": "no-pending-count",
     "description": "Hides the number badges for friend requests and message requests.",
-    "version": "0.1.0",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.1",
+    "author": "amia",
     "platform": "desktop",
+    "original_authors": [
+      {
+        "name": "amia",
+        "id": "142007603549962240"
+      }
+    ],
     "tags": [
       "interface",
       "friends"
     ],
     "format": "js",
-    "sha256": "d652685be0ec08c5c96ad415d19e1eb91d0685fef12d97a3e64970d124efc5f2"
+    "sha256": "5d5a85fc4015942f9719db248e32d6d1f3fd20f6b3a3e40cef943e789da658e6"
   },
   {
     "name": "no-reply-mention",
     "description": "Stops your replies from pinging the person you reply to.",
-    "version": "0.1.0",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.1",
+    "author": "DustyAngel47, rae, pylix, outfoxxed",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
+    "original_authors": [
+      {
+        "name": "DustyAngel47",
+        "id": "714583473804935238"
+      },
+      {
+        "name": "rae",
+        "id": "1398136199503282277"
+      },
+      {
+        "name": "pylix",
+        "id": "492949202121261067"
+      },
+      {
+        "name": "outfoxxed",
+        "id": "837425748435796060"
+      }
+    ],
     "tags": [
       "chat",
       "notifications"
     ],
     "format": "js",
-    "sha256": "a19e5dea984811a1270c2ccb4a8e86cf6ef4f4f10eaf8141ad3d45edc812d30e"
+    "sha256": "a3a8a03753f172ccc800b4036bc6611074f0dcdcfd80fe45878425c9c924d47b"
   },
   {
     "name": "normalize-message-links",
     "description": "Turns PTB, Canary and discordapp.com message links into normal discord.com links when you send them.",
-    "version": "0.1.1",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.2",
+    "author": "bb010g",
     "platform": "desktop",
+    "original_authors": [
+      {
+        "name": "bb010g",
+        "id": "72791153467990016"
+      }
+    ],
     "tags": [
       "chat",
       "links"
     ],
     "format": "js",
-    "sha256": "6c804ff3dede1b1cf5bd991b0e4ec7150236fac6a4f6567362ae8ec99410ecb4"
+    "sha256": "28bf90fa2f53d6513551f9a08c7d610146e106380881ed1d544153beb90848af"
   },
   {
     "name": "polish-wording",
     "description": "Fixes small mistakes in messages you send, such as \"dont\" and a lowercase \"i\".",
-    "version": "0.1.0",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.1",
+    "author": "Samwich, WKoA",
     "platform": "desktop",
+    "original_authors": [
+      {
+        "name": "Samwich",
+        "id": "976176454511509554"
+      },
+      {
+        "name": "WKoA",
+        "id": "724416180097384498"
+      }
+    ],
     "tags": [
       "chat",
       "text"
     ],
     "format": "js",
-    "sha256": "c13fd3475686f5fa4ac86b7ef6cff017d761540c8119e966b35d3fb4fcb8b63a"
+    "sha256": "2b3317add796199185490500cf0cce51077314e674fe3408a9b6448c83a50d89"
   },
   {
     "name": "preview-message",
     "description": "Adds /preview, which shows you how a message will look before you send it.",
-    "version": "0.1.0",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.1",
+    "author": "Syncxv",
     "platform": "desktop",
+    "original_authors": [
+      {
+        "name": "Syncxv",
+        "id": "549244932213309442"
+      }
+    ],
     "tags": [
       "chat",
       "commands"
     ],
     "format": "js",
-    "sha256": "600445181585e97bd952e244e9b3905d8e893044f3d3540369322fb504809503"
+    "sha256": "3fe3d2da9cbfa0346149fac1cbbf6c46888dea6d213706d52b9e2b50b6ca9b44"
   },
   {
     "name": "relationship-notifier",
     "description": "Tells you when a friend, server or group chat removes you while Discord is open.",
-    "version": "0.1.0",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.1",
+    "author": "nick",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
+    "original_authors": [
+      {
+        "name": "nick",
+        "id": "347884694408265729"
+      }
+    ],
     "tags": [
       "notifications",
       "friends"
     ],
     "format": "js",
-    "sha256": "743031c2ab9e6c7dcda007d1a2a1d031a7f864bbe6bd8791de580911b9b44d8c"
+    "sha256": "b78e39713548ad11d846c17c437bd3f25396d7791a9ccc9f86318c2cca1057c9"
   },
   {
     "name": "repeat-messages",
     "description": "Adds Repeat to the message menu, which sends the same text again without pinging anyone.",
-    "version": "0.1.0",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.1",
+    "author": "\u2728Tolgchu\u2728, thororen",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
+    "original_authors": [
+      {
+        "name": "\u2728Tolgchu\u2728",
+        "id": "329671025312923648"
+      },
+      {
+        "name": "thororen",
+        "id": "848339671629299742"
+      }
+    ],
     "tags": [
       "chat",
       "fun"
     ],
     "format": "js",
-    "sha256": "ce7a8257c5af1c2a7b109b2e4d39f32eece87bc9321fee170cae2caaf96727e6"
+    "sha256": "feaf8b1856183e0bbaf504f6fc15c032ace422113547aa3dd795ed6ec34b2f5d"
   },
   {
     "name": "scheduled-messages",
     "description": "Adds /schedule to send a message later. Discord has to be open at that time.",
-    "version": "0.1.0",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.1",
+    "author": "mmeta, prism",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
+    "original_authors": [
+      {
+        "name": "mmeta",
+        "id": "297075664530440192"
+      },
+      {
+        "name": "prism",
+        "id": "390884143749136386"
+      }
+    ],
     "tags": [
       "chat",
       "commands",
       "time"
     ],
     "format": "js",
-    "sha256": "c8f2664268c2a7f52b64b0a3a74606b6c0d420266e6032f66bf233b8aa2f5daf"
+    "sha256": "2043f6c0c627b12814ad9e0b8c754573b88185db1a620c658cb0960e37c0c59a"
   },
   {
     "name": "sed-enhanced",
     "description": "Fixes a typo in your last message: send s/old/new/ and the message is edited in place.",
-    "version": "0.1.1",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.2",
+    "author": "dawn, Willow, kat",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
+    "original_authors": [
+      {
+        "name": "dawn",
+        "id": "604653220341743618"
+      },
+      {
+        "name": "Willow",
+        "id": "965933914092888074"
+      },
+      {
+        "name": "kat",
+        "id": "665120188047556609"
+      }
+    ],
     "tags": [
       "chat",
       "edit"
     ],
     "format": "js",
-    "sha256": "a6bf87e6130c35f77619d74671d60ef2fe8b419bfee4a3dd6007e1da124e0a7f"
+    "sha256": "942e627ea603b3229ab9c306124783bc0984ffd69fa4a62280bea84f46621a72"
   },
   {
     "name": "send-timestamps",
     "description": "Turns a time typed between backticks, like `18:30`, into a timestamp everyone sees in their own time zone.",
-    "version": "0.1.0",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.1",
+    "author": "V, GGTyler, Grzesiek11",
     "platform": "desktop",
+    "original_authors": [
+      {
+        "name": "V",
+        "id": "343383572805058560"
+      },
+      {
+        "name": "GGTyler",
+        "id": "143117463788191746"
+      },
+      {
+        "name": "Grzesiek11",
+        "id": "368475654662127616"
+      }
+    ],
     "tags": [
       "chat",
       "time"
     ],
     "format": "js",
-    "sha256": "84c0e7d65920fc7f0e3d9441c2ddf6979ee677f502b0e787897f99f2f5bcc9f9"
+    "sha256": "58984c261b71566d708c598103616ad37af52190a87ad969b0d38841fcc75a69"
   },
   {
     "name": "signature",
     "description": "Adds a signature of your choice to the end of your messages.",
-    "version": "0.1.1",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.2",
+    "author": "V, rini, Im_Banana, krystalskullofficial",
     "platform": "desktop",
+    "original_authors": [
+      {
+        "name": "V",
+        "id": "343383572805058560"
+      },
+      {
+        "name": "rini"
+      },
+      {
+        "name": "Im_Banana",
+        "id": "635250116688871425"
+      },
+      {
+        "name": "krystalskullofficial",
+        "id": "929208515883569182"
+      }
+    ],
     "tags": [
       "chat",
       "text"
     ],
     "format": "js",
-    "sha256": "fc23591425684536cb11d3ccf36ba6b0a5f40d03c26ad889ca327af1a308275d"
+    "sha256": "1797171719b62e95de50a8692cee1652efbed5b25c770d8752668010c2093597"
   },
   {
     "name": "silence-users",
     "description": "Stops mentions from people you choose from pinging you. You still see their messages.",
-    "version": "0.1.0",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.1",
+    "author": "DKA",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
+    "original_authors": [
+      {
+        "name": "DKA",
+        "id": "119386840624005121"
+      }
+    ],
     "tags": [
       "notifications"
     ],
     "format": "js",
-    "sha256": "6589446a04571c9514274ddcec7efb84d1e8c5aebe541cc678c9d4bede45ff22"
+    "sha256": "de3875b0c3cf92b0f1c2334dc3f4189baa79426839aede3885901089dc09d365"
   },
   {
     "name": "silent-message-toggle",
     "description": "Adds a button to the message box that sends your messages without notifying anyone.",
-    "version": "0.1.0",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.1",
+    "author": "Nuckyz, CatNoir",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
+    "original_authors": [
+      {
+        "name": "Nuckyz",
+        "id": "235834946571337729"
+      },
+      {
+        "name": "CatNoir",
+        "id": "260371016348336128"
+      }
+    ],
     "tags": [
       "chat",
       "notifications"
     ],
     "format": "js",
-    "sha256": "f39914a8843076378ef53c9c2e725daa05ad410244d72213518bf50320f61c37"
+    "sha256": "8bfbf141ff8ed159dbf797f3908522692d933e2f4781f82428fbf1c2d7ecd06a"
   },
   {
     "name": "silent-typing",
     "description": "Hides that you are typing, with a button in the message box to turn it off and on.",
-    "version": "0.1.0",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.1",
+    "author": "V, rini, Im_Banana",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
+    "original_authors": [
+      {
+        "name": "V",
+        "id": "343383572805058560"
+      },
+      {
+        "name": "rini"
+      },
+      {
+        "name": "Im_Banana",
+        "id": "635250116688871425"
+      }
+    ],
     "tags": [
       "privacy",
       "chat"
     ],
     "format": "js",
-    "sha256": "6f41f97e4847e3467ab3a407bb43e2927be744534961a967bda08d5d741a98bf"
+    "sha256": "7df42de6d125af8284e8813f07c2a26c758758a444719a4758c022bb01c54ee1"
   },
   {
     "name": "talk-in-reverse",
     "description": "Sends your messages backwards. Off until you turn it on.",
-    "version": "0.1.1",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.2",
+    "author": "\u2728Tolgchu\u2728",
     "platform": "desktop",
+    "original_authors": [
+      {
+        "name": "\u2728Tolgchu\u2728",
+        "id": "329671025312923648"
+      }
+    ],
     "tags": [
       "chat",
       "fun"
     ],
     "format": "js",
-    "sha256": "bd281785c20b0101984e0dc9101154ebf493d3c40c4b75e39ad44ad6170b0cce"
+    "sha256": "cf749d4ec13e33b92603bee13c65cf5821f6bdb1656d5304adc34c7d417c0b39"
   },
   {
     "name": "text-replace",
     "description": "Replaces words in the messages you send with ones you choose.",
-    "version": "0.1.0",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.1",
+    "author": "AutumnVN, TheKodeToad",
     "platform": "desktop",
+    "original_authors": [
+      {
+        "name": "AutumnVN",
+        "id": "393694671383166998"
+      },
+      {
+        "name": "TheKodeToad",
+        "id": "706152404072267788"
+      }
+    ],
     "tags": [
       "chat",
       "text"
     ],
     "format": "js",
-    "sha256": "698cf09a2be80a34dc939cba75fbc685a6a02cfe3960354c5c6ac16957443014"
+    "sha256": "9f0397c6467ce51bf63c7ace9a6485896833cc64341df83743b3d2d18f948a4b"
   },
   {
     "name": "tone-indicators",
     "description": "Explains tone tags such as /srs and /j under the messages that use them.",
-    "version": "0.1.0",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.1",
+    "author": "justjxke",
     "platform": "desktop",
+    "original_authors": [
+      {
+        "name": "justjxke",
+        "id": "852558183087472640"
+      }
+    ],
     "tags": [
       "chat",
       "accessibility"
     ],
     "format": "js",
-    "sha256": "79c907ecb0c1664613f55c20e3173eb424609f1a0c9fc3a45e187c80b879ade0"
+    "sha256": "ffe3688dec684e040a1fe99b07a2011ad0c1b8a6a9203e1c014da87836a2bb71"
   },
   {
     "name": "translate",
     "description": "Adds Translate to the message menu and shows the result under the message. The text goes to Google Translate.",
-    "version": "0.1.0",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.1",
+    "author": "V, AshtonMemer, koish1",
     "platform": "desktop",
+    "original_authors": [
+      {
+        "name": "V",
+        "id": "343383572805058560"
+      },
+      {
+        "name": "AshtonMemer",
+        "id": "373657230530052099"
+      },
+      {
+        "name": "koish1",
+        "id": "291089948709486593"
+      }
+    ],
     "tags": [
       "chat",
       "translation"
     ],
     "format": "js",
-    "sha256": "8ccbdef4407a313219cd3197dbc9eb0176471b1896e4ed18fbcdb96c42561a40"
+    "sha256": "b385c32fd7e4907492859336d9c2e1f7551ff88bd890187b58c7572e3ad4b432"
   },
   {
     "name": "unindent",
     "description": "Removes extra indentation from code blocks you send.",
-    "version": "0.1.1",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.2",
+    "author": "V",
     "platform": "desktop",
+    "original_authors": [
+      {
+        "name": "V",
+        "id": "343383572805058560"
+      }
+    ],
     "tags": [
       "chat",
       "code"
     ],
     "format": "js",
-    "sha256": "8aaf9e2b609d0d5f32c7864e58fe7cfb9f59cfa68c2f9a8a1f47e5f59b6b109b"
+    "sha256": "29895b3db0176617e26a7fe0bb0c06c572189d90f816afc160d0ddbcc087cd84"
   },
   {
     "name": "unit-converter",
     "description": "Adds Convert Units to the message menu, for metric to imperial and back.",
-    "version": "0.1.0",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.1",
+    "author": "sadan",
     "platform": "desktop",
+    "original_authors": [
+      {
+        "name": "sadan",
+        "id": "521819891141967883"
+      }
+    ],
     "tags": [
       "chat",
       "tools"
     ],
     "format": "js",
-    "sha256": "2ce4708274622e0421b10f087979ba93a11e74c3c3de8648a67eb8af742b2499"
+    "sha256": "f0c05c9ac0f12b215ba7ea60dd472efc84cb7065abd9bb16df539e2966ed3c5f"
   },
   {
     "name": "view-raw",
     "description": "Adds View Raw to the message menu, which shows a message's unformatted text and data.",
-    "version": "0.1.0",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.1",
+    "author": "King Fish, V, rad, lillith <3",
     "platform": "desktop",
+    "original_authors": [
+      {
+        "name": "King Fish",
+        "id": "499400512559382538"
+      },
+      {
+        "name": "V",
+        "id": "343383572805058560"
+      },
+      {
+        "name": "rad",
+        "id": "610945092504780823"
+      },
+      {
+        "name": "lillith <3",
+        "id": "799319081723232267"
+      }
+    ],
     "tags": [
       "chat",
       "developer"
     ],
     "format": "js",
-    "sha256": "952e91f2e935f264274bd8d2fa74ca6f75e11867887de7f74178573ece525f03"
+    "sha256": "dd686d256aa01fc3cbe610b5efb5e3fca46959811b0bb215133b6cfa3cb2fd3d"
   },
   {
     "name": "write-upper-case",
     "description": "Starts your messages, and optionally every sentence, with a capital letter.",
-    "version": "0.1.1",
-    "author": "Vencord and Equicord contributors",
+    "version": "0.1.2",
+    "author": "Samwich, krystalskullofficial",
     "platform": "desktop",
+    "original_authors": [
+      {
+        "name": "Samwich",
+        "id": "976176454511509554"
+      },
+      {
+        "name": "krystalskullofficial",
+        "id": "929208515883569182"
+      }
+    ],
     "tags": [
       "chat",
       "text"
     ],
     "format": "js",
-    "sha256": "1bf8652b62f0054391e82a223ecf1a7084e56a7d163f21cbc45b7e120f546524"
+    "sha256": "052b8d205e1e52a5fcee2c0356eb810d153f5128bae1e100e09a3560bbdabdb5"
   }
 ]

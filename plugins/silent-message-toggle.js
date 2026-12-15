@@ -1,7 +1,8 @@
 // @description Adds a button to the message box that sends your messages without notifying anyone.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
-// @author Vencord and Equicord contributors
+// @version 0.1.1
+// @author Nuckyz, CatNoir
+// @original-authors Nuckyz (235834946571337729), CatNoir (260371016348336128)
 // @platform desktop
 // @tags chat, notifications
 // @permissions discord

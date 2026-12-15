@@ -1,7 +1,8 @@
 // @description Fixes a typo in your last message: send s/old/new/ and the message is edited in place.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.1
-// @author Vencord and Equicord contributors
+// @version 0.1.2
+// @author dawn, Willow, kat
+// @original-authors dawn (604653220341743618), Willow (965933914092888074), kat (665120188047556609)
 // @platform desktop
 // @tags chat, edit
 // @permissions messages, gateway, discord

@@ -1,6 +1,7 @@
 // @description Removes extra indentation from code blocks you send.
-// @version 0.1.1
-// @author Vencord and Equicord contributors
+// @version 0.1.2
+// @author V
+// @original-authors V (343383572805058560)
 // @platform desktop
 // @tags chat, code
 // @permissions messages

@@ -1,7 +1,8 @@
 // @description Shows a rank next to your friends in the member list, based on how long you have been friends.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
-// @author Vencord and Equicord contributors
+// @version 0.1.1
+// @author Samwich, luca.beyer
+// @original-authors Samwich (976176454511509554), luca.beyer (405090676771127317)
 // @platform desktop
 // @tags friends
 // @permissions discord

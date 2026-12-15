@@ -1,6 +1,7 @@
 // @description Sends your messages backwards. Off until you turn it on.
-// @version 0.1.1
-// @author Vencord and Equicord contributors
+// @version 0.1.2
+// @author ✨Tolgchu✨
+// @original-authors ✨Tolgchu✨ (329671025312923648)
 // @platform desktop
 // @tags chat, fun
 // @permissions messages
@@ -9,7 +10,7 @@
 
 /*
  * TalkInReverse for Pandacord, a port of TalkInReverse
- * https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/talk-in-reverse
+ * https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/talkInReverse
  *
  * Original: Vencord, a modification for Discord's desktop app
  * Copyright (c) 2022 Vendicated and contributors, with changes by Equicord

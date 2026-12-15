@@ -1,6 +1,7 @@
 // @description Adds "ington" to a random word in your messages. Off until you turn it on.
-// @version 0.1.0
-// @author Vencord and Equicord contributors
+// @version 0.1.1
+// @author zyqunix, BioTomateDE
+// @original-authors zyqunix (1201415921802170388), BioTomateDE (553499669226061844)
 // @platform desktop
 // @tags chat, fun
 // @permissions messages

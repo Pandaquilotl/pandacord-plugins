@@ -1,7 +1,8 @@
 // @description Hides messages that contain words you choose.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
-// @author Vencord and Equicord contributors
+// @version 0.1.1
+// @author catcraft, secp192k1
+// @original-authors catcraft (290162449213292546), secp192k1 (477497542205243392)
 // @platform desktop
 // @tags chat, privacy
 // @permissions gateway, discord

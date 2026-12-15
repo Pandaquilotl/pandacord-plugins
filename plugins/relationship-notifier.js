@@ -1,7 +1,8 @@
 // @description Tells you when a friend, server or group chat removes you while Discord is open.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
-// @author Vencord and Equicord contributors
+// @version 0.1.1
+// @author nick
+// @original-authors nick (347884694408265729)
 // @platform desktop
 // @tags notifications, friends
 // @permissions gateway, discord

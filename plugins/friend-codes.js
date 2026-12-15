@@ -1,7 +1,8 @@
 // @description Adds /friendcode to create, list and revoke friend invite links, so people can add you without your username.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.1
-// @author Vencord and Equicord contributors
+// @version 0.1.2
+// @author HypedDomi
+// @original-authors HypedDomi (354191516979429376)
 // @platform desktop
 // @tags friends, commands
 // @permissions discord
@@ -9,7 +10,7 @@
 
 /*
  * FriendCodes for Pandacord, a port of FriendCodes
- * https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/friend-codes
+ * https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/friendCodes
  *
  * Original: Vencord, a modification for Discord's desktop app
  * Copyright (c) 2022 Vendicated and contributors, with changes by Equicord

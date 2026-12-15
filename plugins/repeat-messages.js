@@ -1,7 +1,8 @@
 // @description Adds Repeat to the message menu, which sends the same text again without pinging anyone.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
-// @author Vencord and Equicord contributors
+// @version 0.1.1
+// @author ✨Tolgchu✨, thororen
+// @original-authors ✨Tolgchu✨ (329671025312923648), thororen (848339671629299742)
 // @platform desktop
 // @tags chat, fun
 // @permissions discord

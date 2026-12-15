@@ -1,6 +1,7 @@
 // @description Turns PTB, Canary and discordapp.com message links into normal discord.com links when you send them.
-// @version 0.1.1
-// @author Vencord and Equicord contributors
+// @version 0.1.2
+// @author bb010g
+// @original-authors bb010g (72791153467990016)
 // @platform desktop
 // @tags chat, links
 // @permissions messages
@@ -8,7 +9,7 @@
 
 /*
  * NormalizeMessageLinks for Pandacord, a port of NormalizeMessageLinks
- * https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/normalize-message-links
+ * https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/normalizeMessageLinks
  *
  * Original: Vencord, a modification for Discord's desktop app
  * Copyright (c) 2022 Vendicated and contributors, with changes by Equicord

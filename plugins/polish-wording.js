@@ -1,6 +1,7 @@
 // @description Fixes small mistakes in messages you send, such as "dont" and a lowercase "i".
-// @version 0.1.0
-// @author Vencord and Equicord contributors
+// @version 0.1.1
+// @author Samwich, WKoA
+// @original-authors Samwich (976176454511509554), WKoA (724416180097384498)
 // @platform desktop
 // @tags chat, text
 // @permissions messages

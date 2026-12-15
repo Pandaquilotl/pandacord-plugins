@@ -1,6 +1,7 @@
 // @description Keeps you in a call when you are alone in a DM call or inactive in a server.
-// @version 0.1.0
-// @author Vencord and Equicord contributors
+// @version 0.1.1
+// @author Nuckyz
+// @original-authors Nuckyz (235834946571337729)
 // @platform desktop
 // @tags voice
 // @ts-check

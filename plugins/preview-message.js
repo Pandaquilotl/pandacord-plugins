@@ -1,6 +1,7 @@
 // @description Adds /preview, which shows you how a message will look before you send it.
-// @version 0.1.0
-// @author Vencord and Equicord contributors
+// @version 0.1.1
+// @author Syncxv
+// @original-authors Syncxv (549244932213309442)
 // @platform desktop
 // @tags chat, commands
 // @permissions messages

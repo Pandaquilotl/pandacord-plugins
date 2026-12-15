@@ -1,6 +1,7 @@
 // @description Marks messages that took a long time to send.
-// @version 0.1.0
-// @author Vencord and Equicord contributors
+// @version 0.1.1
+// @author arHSM
+// @original-authors arHSM (841509053422632990)
 // @platform desktop
 // @tags chat, tools
 // @permissions gateway

@@ -1,7 +1,8 @@
 // @description Adds /schedule to send a message later. Discord has to be open at that time.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
-// @author Vencord and Equicord contributors
+// @version 0.1.1
+// @author mmeta, prism
+// @original-authors mmeta (297075664530440192), prism (390884143749136386)
 // @platform desktop
 // @tags chat, commands, time
 // @permissions discord

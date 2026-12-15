@@ -1,6 +1,7 @@
 // @description Turns a time typed between backticks, like `18:30`, into a timestamp everyone sees in their own time zone.
-// @version 0.1.0
-// @author Vencord and Equicord contributors
+// @version 0.1.1
+// @author V, GGTyler, Grzesiek11
+// @original-authors V (343383572805058560), GGTyler (143117463788191746), Grzesiek11 (368475654662127616)
 // @platform desktop
 // @tags chat, time
 // @permissions messages

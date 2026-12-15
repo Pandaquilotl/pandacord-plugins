@@ -1,7 +1,8 @@
 // @description Hides that you are typing, with a button in the message box to turn it off and on.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
-// @author Vencord and Equicord contributors
+// @version 0.1.1
+// @author V, rini, Im_Banana
+// @original-authors V (343383572805058560), rini, Im_Banana (635250116688871425)
 // @platform desktop
 // @tags privacy, chat
 // @permissions discord

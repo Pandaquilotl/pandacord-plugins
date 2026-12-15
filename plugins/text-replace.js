@@ -1,6 +1,7 @@
 // @description Replaces words in the messages you send with ones you choose.
-// @version 0.1.0
-// @author Vencord and Equicord contributors
+// @version 0.1.1
+// @author AutumnVN, TheKodeToad
+// @original-authors AutumnVN (393694671383166998), TheKodeToad (706152404072267788)
 // @platform desktop
 // @tags chat, text
 // @permissions messages

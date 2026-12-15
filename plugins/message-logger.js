@@ -1,7 +1,8 @@
 // @description Keeps deleted messages visible and shows what edited messages said before. It only covers messages seen while Discord was open.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.1
-// @author Vencord and Equicord contributors
+// @version 0.1.2
+// @author Syncxv, Key
+// @original-authors Syncxv (549244932213309442), Key (1230319937155760131)
 // @platform desktop
 // @tags chat, privacy
 // @permissions gateway, messages

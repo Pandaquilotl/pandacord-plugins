@@ -1,6 +1,7 @@
 // @description Adds Decode Base64 to the menu of messages that contain Base64 text.
-// @version 0.1.0
-// @author Vencord and Equicord contributors
+// @version 0.1.1
+// @author ThePirateStoner
+// @original-authors ThePirateStoner (1196220620376121381)
 // @platform desktop
 // @tags chat, developer
 // @ts-check

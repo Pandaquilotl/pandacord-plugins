@@ -1,7 +1,8 @@
 // @description Covers messages that contain words you choose. Click one to read it.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
-// @author Vencord and Equicord contributors
+// @version 0.1.1
+// @author camila314
+// @original-authors camila314 (738592270617542716)
 // @platform desktop
 // @tags chat, privacy
 // @permissions gateway, discord

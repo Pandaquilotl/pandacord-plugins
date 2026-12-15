@@ -1,6 +1,7 @@
 // @description Starts your messages, and optionally every sentence, with a capital letter.
-// @version 0.1.1
-// @author Vencord and Equicord contributors
+// @version 0.1.2
+// @author Samwich, krystalskullofficial
+// @original-authors Samwich (976176454511509554), krystalskullofficial (929208515883569182)
 // @platform desktop
 // @tags chat, text
 // @permissions messages
@@ -8,7 +9,7 @@
 
 /*
  * WriteUpperCase for Pandacord, a port of WriteUpperCase
- * https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/write-upper-case
+ * https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/writeUpperCase
  *
  * Original: Vencord, a modification for Discord's desktop app
  * Copyright (c) 2022 Vendicated and contributors, with changes by Equicord

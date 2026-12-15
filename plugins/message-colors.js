@@ -1,6 +1,7 @@
 // @description Shows a sample of a color code like #FF0042 under the message. It shows the first color in each message.
-// @version 0.1.0
-// @author Vencord and Equicord contributors
+// @version 0.1.1
+// @author Hen
+// @original-authors Hen (279266228151779329)
 // @platform desktop
 // @tags chat, design
 // @permissions gateway

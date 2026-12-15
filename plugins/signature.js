@@ -1,6 +1,7 @@
 // @description Adds a signature of your choice to the end of your messages.
-// @version 0.1.1
-// @author Vencord and Equicord contributors
+// @version 0.1.2
+// @author V, rini, Im_Banana, krystalskullofficial
+// @original-authors V (343383572805058560), rini, Im_Banana (635250116688871425), krystalskullofficial (929208515883569182)
 // @platform desktop
 // @tags chat, text
 // @permissions messages

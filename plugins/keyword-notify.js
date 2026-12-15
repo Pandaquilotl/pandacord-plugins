@@ -1,6 +1,7 @@
 // @description Notifies you when a message contains one of your keywords.
-// @version 0.1.1
-// @author Vencord and Equicord contributors
+// @version 0.1.2
+// @author camila314, x3rt, benjas333
+// @original-authors camila314 (738592270617542716), x3rt (131602100332396544), benjas333 (456577284464443394)
 // @platform desktop
 // @tags notifications
 // @permissions gateway, discord
@@ -8,7 +9,7 @@
 
 /*
  * KeywordNotify for Pandacord, a port of KeywordNotify
- * https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/keyword-notify
+ * https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/keywordNotify
  *
  * Original: Vencord, a modification for Discord's desktop app
  * Copyright (c) 2022 Vendicated and contributors, with changes by Equicord

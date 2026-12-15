@@ -1,6 +1,7 @@
 // @description Explains tone tags such as /srs and /j under the messages that use them.
-// @version 0.1.0
-// @author Vencord and Equicord contributors
+// @version 0.1.1
+// @author justjxke
+// @original-authors justjxke (852558183087472640)
 // @platform desktop
 // @tags chat, accessibility
 // @permissions gateway

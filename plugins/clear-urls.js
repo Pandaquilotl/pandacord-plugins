@@ -1,6 +1,7 @@
 // @description Removes tracking codes from links you send.
-// @version 0.1.0
-// @author Vencord and Equicord contributors
+// @version 0.1.1
+// @author adryd, thororen
+// @original-authors adryd, thororen (848339671629299742)
 // @platform desktop
 // @tags privacy, links
 // @permissions messages

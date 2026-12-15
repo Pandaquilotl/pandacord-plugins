@@ -1,6 +1,7 @@
 // @description Hides messages from people you choose, on this device only, without blocking them on Discord.
-// @version 0.1.1
-// @author Vencord and Equicord contributors
+// @version 0.1.2
+// @author Samwich, KamiRu
+// @original-authors Samwich (976176454511509554), KamiRu (819191621676695563)
 // @platform desktop
 // @tags privacy, chat
 // @permissions gateway
@@ -8,7 +9,7 @@
 
 /*
  * ClientSideBlock for Pandacord, a port of ClientSideBlock
- * https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/client-side-block
+ * https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/clientSideBlock
  *
  * Original: Vencord, a modification for Discord's desktop app
  * Copyright (c) 2022 Vendicated and contributors, with changes by Equicord

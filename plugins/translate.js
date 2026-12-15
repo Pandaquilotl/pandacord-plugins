@@ -1,6 +1,7 @@
 // @description Adds Translate to the message menu and shows the result under the message. The text goes to Google Translate.
-// @version 0.1.0
-// @author Vencord and Equicord contributors
+// @version 0.1.1
+// @author V, AshtonMemer, koish1
+// @original-authors V (343383572805058560), AshtonMemer (373657230530052099), koish1 (291089948709486593)
 // @platform desktop
 // @tags chat, translation
 // @permissions http

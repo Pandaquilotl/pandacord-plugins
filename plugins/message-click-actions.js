@@ -1,6 +1,7 @@
 // @description Double-click a message to reply to it, or your own message to edit it.
-// @version 0.1.0
-// @author Vencord and Equicord contributors
+// @version 0.1.1
+// @author V
+// @original-authors V (343383572805058560)
 // @platform desktop
 // @tags chat, shortcuts
 // @ts-check

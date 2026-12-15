@@ -1,6 +1,7 @@
 // @description Adds Convert Units to the message menu, for metric to imperial and back.
-// @version 0.1.0
-// @author Vencord and Equicord contributors
+// @version 0.1.1
+// @author sadan
+// @original-authors sadan (521819891141967883)
 // @platform desktop
 // @tags chat, tools
 // @ts-check

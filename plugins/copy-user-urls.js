@@ -1,6 +1,7 @@
 // @description Adds Copy User URL to people's menus.
-// @version 0.1.0
-// @author Vencord and Equicord contributors
+// @version 0.1.1
+// @author castdrian
+// @original-authors castdrian (224617799434108928)
 // @platform desktop
 // @tags friends, tools
 // @ts-check

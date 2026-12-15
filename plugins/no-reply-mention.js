@@ -1,7 +1,8 @@
 // @description Stops your replies from pinging the person you reply to.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
-// @author Vencord and Equicord contributors
+// @version 0.1.1
+// @author DustyAngel47, rae, pylix, outfoxxed
+// @original-authors DustyAngel47 (714583473804935238), rae (1398136199503282277), pylix (492949202121261067), outfoxxed (837425748435796060)
 // @platform desktop
 // @tags chat, notifications
 // @permissions discord

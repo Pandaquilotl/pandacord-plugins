@@ -1,6 +1,7 @@
 // @description Makes your own slash commands that send text you saved.
-// @version 0.1.0
-// @author Vencord and Equicord contributors
+// @version 0.1.1
+// @author V, Luny
+// @original-authors V (343383572805058560), Luny (821472922140803112)
 // @platform desktop
 // @tags chat, commands
 // @ts-check
