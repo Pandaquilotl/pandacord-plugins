@@ -1,0 +1,15 @@
+[
+  {
+    "name": "silent-typing",
+    "description": "Port of Vencord/Equicord SilentTyping: stops Discord from telling others you are typing. Toggle it in the plugin's settings.",
+    "version": "0.1.0",
+    "author": "ported from Vencord's SilentTyping (Vendicated, Nuckyz, Sqaaakoi) for Pandacord",
+    "platform": "desktop",
+    "tags": [
+      "privacy",
+      "chat"
+    ],
+    "format": "js",
+    "sha256": "b83cbdc9b5eb60ed11a46f21f07d83e10232947602252f66aed72a4202d9269e"
+  }
+]
