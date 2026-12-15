@@ -1,6 +1,6 @@
 // @description Counts how long you spent in voice with each person, shown with /voicestats.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
+// @version 0.1.1
 // @author Moowi
 // @original-authors Moowi (246128594756173824)
 // @platform desktop
@@ -31,6 +31,11 @@ const pad = (id) => id.padStart(20, "0");
 let me = null;
 phoenix.discord.me().then((user) => {
   me = user?.id ?? null;
+});
+// Every account stays connected, and a switch only changes which one is yours.
+phoenix.onAccountSwitch((user) => {
+  count();
+  me = user;
 });
 
 /** @param {string[]} ids @returns {Promise<Map<string, string>>} */

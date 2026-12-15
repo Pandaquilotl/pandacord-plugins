@@ -1,6 +1,6 @@
 // @description Hides messages that contain words you choose.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.1
+// @version 0.1.2
 // @author catcraft, secp192k1
 // @original-authors catcraft (290162449213292546), secp192k1 (477497542205243392)
 // @platform desktop
@@ -39,6 +39,10 @@ const settings = phoenix.settings.define({
 let me = null;
 phoenix.discord.me().then((user) => {
   me = user?.id ?? null;
+});
+// Every account stays connected, and a switch only changes which one is yours.
+phoenix.onAccountSwitch((user) => {
+  me = user;
 });
 
 /** @param {string} text */

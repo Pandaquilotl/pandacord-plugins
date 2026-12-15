@@ -22,7 +22,7 @@
   {
     "name": "at-someone",
     "description": "Turns @someone in your message into a mention of a random person who talked in the channel.",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "author": "Joona",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -37,7 +37,7 @@
       "fun"
     ],
     "format": "js",
-    "sha256": "d7eefe13913e43372bc2618d33a4a2661e8d04586ecb74131b055b89435b01a6"
+    "sha256": "a8e80c57f5a916f0f66f6348091a37bf1654051e84d9865a80447af4088568ef"
   },
   {
     "name": "auto-dnd-while-playing",
@@ -191,7 +191,7 @@
   {
     "name": "block-keywords",
     "description": "Hides messages that contain words you choose.",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "author": "catcraft, secp192k1",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -210,12 +210,12 @@
       "privacy"
     ],
     "format": "js",
-    "sha256": "8048de779953a164d1ca537acddd222ebe1314645da7f59bf1638fcf90c0db1f"
+    "sha256": "cd7c82b6ef6541b8e6811a86f2dcb73d153a2571a4af1656c209fd421064a457"
   },
   {
     "name": "bypass-status",
     "description": "Still tells you about chosen people, channels and servers while you are on Do Not Disturb.",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "author": "Inbestigator",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -229,12 +229,12 @@
       "notifications"
     ],
     "format": "js",
-    "sha256": "37ccc37ed0f068c585f748db9061210bdd4a75a0e0b4d07ca949c49c95eff70b"
+    "sha256": "d87fb3d7e4fbec7e45257920a7f6f6c5eb3da8f83d36674ff87bb453a8284680"
   },
   {
     "name": "call-timer",
     "description": "Shows how long you have been in a voice call, above your account at the bottom left.",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "author": "V",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -248,7 +248,7 @@
       "voice"
     ],
     "format": "js",
-    "sha256": "93ebb9e358471ef9e4bc712d15224a33db79d2c89b2d6f31b480ef9cc4ff0469"
+    "sha256": "efddfdbc97732dd8d6dc6b3e60c5404f9ed45bf9b6a0fafebae71a45c7d5926b"
   },
   {
     "name": "channel-badges",
@@ -360,7 +360,7 @@
   {
     "name": "content-warning",
     "description": "Covers messages that contain words you choose. Click one to read it.",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "author": "camila314",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -375,7 +375,7 @@
       "privacy"
     ],
     "format": "js",
-    "sha256": "d917af5da544e93219e72c82e7893a649b1c492a19d9a5819c53a875716c2ad5"
+    "sha256": "629c174578bfdbf02794f67d94c8ebe6f33fd459d1155703e3dd8bfb4cf991ce"
   },
   {
     "name": "copy-emoji-markdown",
@@ -559,7 +559,7 @@
   {
     "name": "dearrow",
     "description": "Shows honest titles under YouTube links, as voted for by DeArrow users.",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "author": "V",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -574,7 +574,7 @@
       "media"
     ],
     "format": "js",
-    "sha256": "34b5f48655e8211b90eaba0833bacea2e0c69550349b3d9f440eb02e03d5df09"
+    "sha256": "34302a1722cbf5720338abc975a79e1406d6286c8d8653096d9753bdded861b5"
   },
   {
     "name": "declutter",
@@ -877,7 +877,7 @@
   {
     "name": "global-badges",
     "description": "Shows badges from other Discord mods in chat. Asks badges.equicord.org about each person you see.",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "author": "HypedDomi, wolfieeeeeeee, thororen, August (auggeeo)",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -904,7 +904,7 @@
       "profiles"
     ],
     "format": "js",
-    "sha256": "69c524858ad2bacaf70e06767787c6c23f347c31d5f6c17f80ac9a29e285db89"
+    "sha256": "ad03d486ccfc48a3659391d73bce39672c0b4796b0720b5c48b0bb20cfe29d34"
   },
   {
     "name": "google-that",
@@ -1060,7 +1060,7 @@
   {
     "name": "ignore-calls",
     "description": "Stops calls from people you choose from ringing. The call stays there to join.",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "author": "TheArmagan, thororen",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -1079,7 +1079,7 @@
       "privacy"
     ],
     "format": "js",
-    "sha256": "97669dd5aa16c227b75218201ed341bd090ebd0f2d9595f33113384c47666b25"
+    "sha256": "f5a5c84215be97c63fa317152418480dfa83d700b967884c1551e714ef1365d9"
   },
   {
     "name": "in-role",
@@ -1192,7 +1192,7 @@
   {
     "name": "keyword-notify",
     "description": "Notifies you when a message contains one of your keywords.",
-    "version": "0.1.2",
+    "version": "0.1.3",
     "author": "camila314, x3rt, benjas333",
     "platform": "desktop",
     "original_authors": [
@@ -1213,7 +1213,7 @@
       "notifications"
     ],
     "format": "js",
-    "sha256": "3be1b18ecf05086658b6fe9459616ddac136220b8b00f3f128d0ce464bda8916"
+    "sha256": "9a00487a0b7ce4cdfb2acbd27458376116694179d9b612d79b22b0863cda001e"
   },
   {
     "name": "last-active",
@@ -1321,7 +1321,7 @@
   {
     "name": "message-link-embeds",
     "description": "Shows a preview of the linked message under messages that link to one.",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "author": "sunnie, V, RyanCaoDev",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -1344,12 +1344,12 @@
       "links"
     ],
     "format": "js",
-    "sha256": "855c3a2e52f3400d0ea938f4773a74eeead13bc1916b75ceca7d0a80c146103d"
+    "sha256": "3b4a8a9e7e62e2c426d4a4dd4be1cdfb134aad0b9e4b28de6d27f4504d17a28d"
   },
   {
     "name": "message-logger",
     "description": "Keeps deleted messages visible and shows what edited messages said before. It only covers messages seen while Discord was open.",
-    "version": "0.1.2",
+    "version": "0.1.3",
     "author": "Syncxv, Key",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -1368,7 +1368,7 @@
       "privacy"
     ],
     "format": "js",
-    "sha256": "ca7389d271b3c1bd10ad7919759f17a50daa59a85f4fd0777a860f44664ce638"
+    "sha256": "6e64d2cb66551d0b76305a036ccfcd8435211a047233009210c5d2ccc5f4cda5"
   },
   {
     "name": "message-notifier",
@@ -1395,7 +1395,7 @@
   {
     "name": "message-translate",
     "description": "Translates new messages by itself in the channels you turn it on for. Uses Google Translate.",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "author": "creations",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -1410,7 +1410,7 @@
       "text"
     ],
     "format": "js",
-    "sha256": "1af7a1cfce2697a55bcc0b346b2bbccee7b55a87125d7745dc7c8d9a2d2ae089"
+    "sha256": "f6fe77b3cc2de47429a2ef28f78a456513e9850f89d36badd3a21e58159e7741"
   },
   {
     "name": "more-commands",
@@ -1579,7 +1579,7 @@
   {
     "name": "no-blocked-messages",
     "description": "Drops new messages from people you blocked, so not even the \"blocked message\" line shows.",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "author": "rushii, Samu, jamesbt365",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -1602,7 +1602,7 @@
       "privacy"
     ],
     "format": "js",
-    "sha256": "1f1296c8205bd6d6eab12f3f53e9cf161c87f6dc62a2fab7bb50bf27f6fd6bdf"
+    "sha256": "eba5f1b89d90395eeb059a2eef52fb4f8f26796bcb8ada096ba5fd77f34dac70"
   },
   {
     "name": "no-pending-count",
@@ -1677,7 +1677,7 @@
   {
     "name": "pending-friend-request",
     "description": "Cancels a friend request you sent from the menu of the person.",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "author": "omaw",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -1691,12 +1691,12 @@
       "friends"
     ],
     "format": "js",
-    "sha256": "7f86253574792b85ca9e288075efcf1741b3631c9d6441b69e9ae5fc81a4177f"
+    "sha256": "3f64f13028b116a1cec17dd48882f143a464542b40619997ee6c207ac7abc571"
   },
   {
     "name": "permissions-viewer",
     "description": "Shows what someone may do in a channel, and which roles allow it, with /permissions.",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "author": "Nuckyz, V",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -1715,12 +1715,12 @@
       "commands"
     ],
     "format": "js",
-    "sha256": "748cda651ad45a4dbc2856cafe2971673d14aba0bab46813f4cd40a780dc5bc3"
+    "sha256": "3cd9795472af6fa0591b791b6efff6554799f8a5d6e92aa4657b0bafdd07c322"
   },
   {
     "name": "ping-notifications",
     "description": "Tells you when a friend writes in a server you share.",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "author": "smuki",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -1735,7 +1735,7 @@
       "friends"
     ],
     "format": "js",
-    "sha256": "cb0324731699aac29971a380e2f0cdb3e8aa4b102fff72b3d057c3ae64a6066b"
+    "sha256": "e03860da690d1f75af3b33273ed7aa9142776e5d6b9f7552e9788cd807867d85"
   },
   {
     "name": "platform-indicators",
@@ -1854,7 +1854,7 @@
   {
     "name": "relationship-notifier",
     "description": "Tells you when a friend, server or group chat removes you while Discord is open.",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "author": "nick",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -1869,7 +1869,7 @@
       "friends"
     ],
     "format": "js",
-    "sha256": "b78e39713548ad11d846c17c437bd3f25396d7791a9ccc9f86318c2cca1057c9"
+    "sha256": "11d763c98ba9a5dd43b6ed1be97160662f2cf8c68491f74450305472ad84cbd0"
   },
   {
     "name": "repeat-messages",
@@ -2007,7 +2007,7 @@
   {
     "name": "rich-magnet-links",
     "description": "Shows the name and size of what a magnet link points to.",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "author": "cassie, mochie, secp192k1",
     "platform": "desktop",
     "original_authors": [
@@ -2028,12 +2028,12 @@
       "chat"
     ],
     "format": "js",
-    "sha256": "72921b9d171dc686f5ef29e14633445c982ae86707fea71c981740e62e136f50"
+    "sha256": "dafe26178d30aa8156eaf840a7b7f499f9b45a49386d6983209da692e0cf7810"
   },
   {
     "name": "scheduled-messages",
     "description": "Adds /schedule to send a message later. Discord has to be open at that time.",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "author": "mmeta, prism",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -2053,7 +2053,7 @@
       "time"
     ],
     "format": "js",
-    "sha256": "2043f6c0c627b12814ad9e0b8c754573b88185db1a620c658cb0960e37c0c59a"
+    "sha256": "323f94c2ade3ba217dd362e69aed4e5adb88b938ac8ca2c07013158de3ade38a"
   },
   {
     "name": "sed-enhanced",
@@ -2136,7 +2136,7 @@
   {
     "name": "server-list-indicators",
     "description": "Shows how many servers you are in and how many friends are online, under the Home button.",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "author": "rini",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -2150,7 +2150,7 @@
       "friends"
     ],
     "format": "js",
-    "sha256": "c396ed7b15be86a3f5f47f00f93d234726985a1c57c87e1d34de0c98e71a7f69"
+    "sha256": "587e1cb27fb0d49a460b4e7f4789d65f684aedc0f7f803c78ac4701b9240d958"
   },
   {
     "name": "show-badges-in-chat",
@@ -2286,7 +2286,7 @@
   {
     "name": "show-timeout-duration",
     "description": "Shows until when someone is timed out, next to their messages.",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "author": "V, Sqaaakoi",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -2305,7 +2305,7 @@
       "servers"
     ],
     "format": "js",
-    "sha256": "e51ba3d5797775958640a783af0b490bb2a59db43d4064d67898ec0fad2daf7b"
+    "sha256": "c5ab95277c11f3cb5b9d732acbd51a9ae34c69d70af9fa09d5661efc92c00757"
   },
   {
     "name": "signature",
@@ -2474,7 +2474,7 @@
   {
     "name": "streaks",
     "description": "Counts the days in a row you and a friend wrote each other, next to their name.",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "author": "Moowi, thororen",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -2493,7 +2493,7 @@
       "fun"
     ],
     "format": "js",
-    "sha256": "0390b864d5f241183c60e7c77b044ba09c52848597564df676a73e6fdf25e704"
+    "sha256": "6d0f47efb2c54a0ecb0344916428be47beb634b241af3b8c6d5879a79d1c1ce8"
   },
   {
     "name": "talk-in-reverse",
@@ -2611,7 +2611,7 @@
   {
     "name": "typing-indicator",
     "description": "Marks channels and DMs in which someone is typing.",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "author": "Nuckyz, fawn, Sqaaakoi",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -2633,7 +2633,7 @@
       "chat"
     ],
     "format": "js",
-    "sha256": "d06f27c25884e4101ae43d0fa4e96177fcf4704cdd7bfcf4b69d26c3f4a02d8f"
+    "sha256": "88bc73f6f7383f8bde88061328a99854390c87aad83e02eced382e559b4b0723"
   },
   {
     "name": "unindent",
@@ -2657,7 +2657,7 @@
   {
     "name": "unit-converter",
     "description": "Adds Convert Units to the message menu, for metric to imperial and back.",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "author": "sadan",
     "platform": "desktop",
     "original_authors": [
@@ -2671,7 +2671,7 @@
       "tools"
     ],
     "format": "js",
-    "sha256": "f0c05c9ac0f12b215ba7ea60dd472efc84cb7065abd9bb16df539e2966ed3c5f"
+    "sha256": "1ba10ce2937f3ab50853670cfd23f7f2ec4f8c0dfd5468f281350a8bd34ccf81"
   },
   {
     "name": "unsuppress-embeds",
@@ -2879,7 +2879,7 @@
   {
     "name": "voice-join-messages",
     "description": "Tells you when a friend goes into a voice channel.",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "author": "Sqaaakoi, thororen",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -2899,12 +2899,12 @@
       "notifications"
     ],
     "format": "js",
-    "sha256": "16af86f473c8829357fe8ebe045b888fa8761ef34ffd2a60b183d2d7021de247"
+    "sha256": "37a6d3619bf3d977d3b190dc0fa29401bc6b04ba28669729b0440ee1ab2224d2"
   },
   {
     "name": "voice-stats",
     "description": "Counts how long you spent in voice with each person, shown with /voicestats.",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "author": "Moowi",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -2920,7 +2920,7 @@
       "commands"
     ],
     "format": "js",
-    "sha256": "b84a85a38072d6ba476c4ea6673c39041c0be7e35f5b7354a23d07b33e51bf5e"
+    "sha256": "b49dcc00ab0d07d32bf7584f0838744276683405628939ba24fa622bde178995"
   },
   {
     "name": "wait-for-slot",
@@ -2985,7 +2985,7 @@
   {
     "name": "whos-watching",
     "description": "Lists who is watching your stream, above your name at the bottom left.",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "author": "fres, thororen",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -3004,7 +3004,7 @@
       "streaming"
     ],
     "format": "js",
-    "sha256": "0d28b942c31969304f0f58553b6f91d4f2b35b92352f2358b530cf68aa1a4a6f"
+    "sha256": "78fb2d90adba357ce12c5b34406ba052906a7badb3e4fd69ed019f8a754ee0f4"
   },
   {
     "name": "write-upper-case",

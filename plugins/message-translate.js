@@ -1,6 +1,6 @@
 // @description Translates new messages by itself in the channels you turn it on for. Uses Google Translate.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
+// @version 0.1.1
 // @author creations
 // @original-authors creations (209830981060788225)
 // @platform desktop
@@ -28,6 +28,10 @@
 let me = null;
 phoenix.discord.me().then((user) => {
   me = user?.id ?? null;
+});
+// Every account stays connected, and a switch only changes which one is yours.
+phoenix.onAccountSwitch((user) => {
+  me = user;
 });
 
 const settings = phoenix.settings.define({

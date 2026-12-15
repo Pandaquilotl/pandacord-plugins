@@ -1,6 +1,6 @@
 // @description Adds /schedule to send a message later. Discord has to be open at that time.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.1
+// @version 0.1.2
 // @author mmeta, prism
 // @original-authors mmeta (297075664530440192), prism (390884143749136386)
 // @platform desktop
@@ -24,7 +24,7 @@
  * see the LICENSE file.
  */
 
-/** @typedef {{ id: number, channel: string, text: string, at: number }} Entry */
+/** @typedef {{ id: number, channel: string, text: string, at: number, user?: string | null }} Entry */
 
 /** Past this the moment is gone, and sending would only confuse. */
 const LATE = 5 * 60_000;
@@ -74,7 +74,7 @@ phoenix.commands.register({
     }
     const queue = load();
     const id = queue.reduce((most, entry) => Math.max(most, entry.id), 0) + 1;
-    save([...queue, { id, channel: ctx.channelId, text, at }]);
+    save([...queue, { id, channel: ctx.channelId, text, at, user: ctx.currentUserId }]);
     ctx.reply(`Message ${id} goes out ${shown(at)}. Use /scheduled to see or cancel it.`);
   },
 });
@@ -97,15 +97,28 @@ phoenix.commands.register({
   },
 });
 
-/** @param {Entry} entry */
-async function deliver({ channel, text, at }) {
+/** What requests fail with until Discord has made one of its own, so nothing was sent. */
+const EARLY = /no session|not up yet/;
+
+/** Whether it is done with, sent or not. @param {Entry} entry */
+async function deliver({ channel, text, at, user }) {
   const body = text.slice(0, 100);
+  const me = await phoenix.discord.me().catch(() => null);
+  const other = user && me?.id !== user;
   if (Date.now() - at > LATE) {
-    phoenix.ui.notify({ title: "Not sent: Discord was closed at the scheduled time", body, durationMs: 0 });
-    return;
+    const why = other ? "another account was open" : "Discord was closed";
+    phoenix.ui.notify({ title: `Not sent: ${why} at the scheduled time`, body, durationMs: 0 });
+    return true;
   }
-  const answer = await phoenix.discord.post(`/channels/${channel}/messages`, { content: text }).catch(() => null);
-  if (!answer?.ok) phoenix.ui.notify({ title: "A scheduled message could not be sent", body, durationMs: 0 });
+  if (other) return false;
+  let ok = false;
+  try {
+    ok = (await phoenix.discord.post(`/channels/${channel}/messages`, { content: text })).ok;
+  } catch (error) {
+    if (EARLY.test(String(error))) return false;
+  }
+  if (!ok) phoenix.ui.notify({ title: "A scheduled message could not be sent", body, durationMs: 0 });
+  return true;
 }
 
 let running = true;
@@ -118,7 +131,7 @@ phoenix.onUnload(() => {
     for (const entry of load().filter(({ at }) => at <= Date.now())) {
       // Taken off first, so a restart halfway never sends it twice.
       save(load().filter(({ id }) => id !== entry.id));
-      await deliver(entry);
+      if (!(await deliver(entry))) save([...load(), entry]);
     }
     await phoenix.sleep(5000);
   }

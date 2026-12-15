@@ -1,6 +1,6 @@
 // @description Shows badges from other Discord mods in chat. Asks badges.equicord.org about each person you see.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
+// @version 0.1.1
 // @author HypedDomi, wolfieeeeeeee, thororen, August (auggeeo)
 // @original-authors HypedDomi (354191516979429376), wolfieeeeeeee (347096063569559553), thororen (848339671629299742), August (auggeeo) (594864203102158859)
 // @platform desktop
@@ -43,7 +43,13 @@ async function load(user) {
   const answer = await phoenix
     .fetch(`https://badges.equicord.org/${user}`, { headers: { "User-Agent": "phoenix-plugin" } })
     .catch(() => null);
-  if (!answer?.ok) return;
+  if (!answer?.ok && answer?.status !== 404) {
+    // Drawn once and kept, so it takes an update to ask again.
+    await phoenix.sleep(60_000);
+    badges.delete(user);
+    shown?.update?.(user);
+    return;
+  }
   /** @type {{ badges?: { badge: string }[] }} */
   const { badges: list = [] } = answer.json();
   // Discord's own badges are show-badges-in-chat's to draw, and SVG files cannot be drawn here.

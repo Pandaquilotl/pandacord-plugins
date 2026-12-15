@@ -1,5 +1,5 @@
 // @description Shows the name and size of what a magnet link points to.
-// @version 0.1.0
+// @version 0.1.1
 // @author cassie, mochie, secp192k1
 // @original-authors cassie (280411966126948353), mochie (1043599230247374869), secp192k1 (477497542205243392)
 // @platform desktop
@@ -62,8 +62,13 @@ function size(bytes) {
 }
 
 phoenix.on(phoenix.gateway.messageCreate, remember);
+phoenix.on(phoenix.gateway.messageUpdate, (message) => {
+  if (typeof message.content !== "string") return;
+  remember({ ...recent.get(message.id), ...message });
+  lines.update?.(message.id);
+});
 
-phoenix.ui.addMessageAccessory({
+const lines = phoenix.ui.addMessageAccessory({
   async render({ messageId }) {
     const link = /magnet:\?([^\s<>`]+)/.exec((await find(messageId))?.content ?? "")?.[1];
     if (!link) return null;

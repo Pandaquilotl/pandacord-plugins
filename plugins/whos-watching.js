@@ -1,6 +1,6 @@
 // @description Lists who is watching your stream, above your name at the bottom left.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
+// @version 0.1.1
 // @author fres, thororen
 // @original-authors fres (843448897737064448), thororen (848339671629299742)
 // @platform desktop
@@ -31,6 +31,12 @@ const pad = (id) => id.padStart(20, "0");
 let me = null;
 phoenix.discord.me().then((user) => {
   me = user?.id ?? null;
+});
+// Every account stays connected, and a switch only changes which one is yours.
+phoenix.onAccountSwitch((user) => {
+  me = user;
+  shown = null;
+  panel.update(null);
 });
 
 /** @param {string[]} ids @returns {Promise<Map<string, string>>} */

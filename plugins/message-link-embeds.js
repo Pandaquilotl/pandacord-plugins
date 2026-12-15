@@ -1,6 +1,6 @@
 // @description Shows a preview of the linked message under messages that link to one.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.1
+// @version 0.1.2
 // @author sunnie, V, RyanCaoDev
 // @original-authors sunnie (406028027768733696), V (343383572805058560), RyanCaoDev (952235800110694471)
 // @platform desktop
@@ -26,7 +26,7 @@
 
 const LINK = /https:\/\/(?:ptb\.|canary\.)?discord(?:app)?\.com\/channels\/(?:\d+|@me)\/(\d+)\/(\d+)/;
 
-/** @type {Map<string, Promise<string | null>>} */
+/** @type {Map<string, Promise<string | null | undefined>>} */
 const previews = new Map();
 /** One request at a time, so a channel full of links does not send a burst. */
 let last = Promise.resolve();
@@ -41,7 +41,7 @@ function draw(message) {
   return `> **${name}**\n> ${(text || "(no text)").replace(/\n/g, "\n> ")}`;
 }
 
-/** @param {string} channel @param {string} id */
+/** The preview, null without one, or undefined to ask again later. @param {string} channel @param {string} id */
 async function load(channel, id) {
   const rows = await phoenix.stores.sql(
     "SELECT CAST(v AS TEXT) AS v FROM messages WHERE k = ?",
@@ -57,11 +57,13 @@ async function load(channel, id) {
   await turn;
   try {
     const answer = await phoenix.discord.get(`/channels/${channel}/messages?limit=1&around=${id}`);
+    // A message you may not see or that is gone stays so.
+    if (!answer.ok) return answer.status === 403 || answer.status === 404 ? null : undefined;
     /** @type {Phoenix.Message[]} */
-    const found = answer.ok ? answer.json() : [];
+    const found = answer.json();
     return found[0]?.id === id ? draw(found[0]) : null;
   } catch {
-    return null;
+    return undefined;
   } finally {
     phoenix.sleep(500).then(done);
   }
@@ -78,10 +80,21 @@ function preview(channel, id) {
   return found;
 }
 
+/** A line is drawn once and kept, so one that could not load is drawn again later. @param {string} id */
+function retry(id) {
+  phoenix.sleep(60_000).then(() => line.update?.(id));
+}
+
 const line = phoenix.ui.addMessageAccessory({
   async render({ messageId }) {
     const link = LINK.exec(await contentOf(messageId));
-    const text = link && (await preview(link[1], link[2]));
+    if (!link) return null;
+    const asked = preview(link[1], link[2]);
+    const text = await asked;
+    if (text === undefined) {
+      if (previews.get(link[2]) === asked) previews.delete(link[2]);
+      retry(messageId);
+    }
     return text ? { text, markup: true } : null;
   },
 });

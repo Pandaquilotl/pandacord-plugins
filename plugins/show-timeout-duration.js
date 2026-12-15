@@ -1,6 +1,6 @@
 // @description Shows until when someone is timed out, next to their messages.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
+// @version 0.1.1
 // @author V, Sqaaakoi
 // @original-authors V (343383572805058560), Sqaaakoi (259558259491340288)
 // @platform desktop
@@ -50,19 +50,52 @@ async function find(id) {
 /** @param {number} value */
 const two = (value) => String(value).padStart(2, "0");
 
+/** When timeouts that changed since the start end, 0 for a lifted one, by server and user. @type {Map<string, number>} */
+const ends = new Map();
+/** Who has had a line drawn. @type {Set<string>} */
+const marked = new Set();
+
+/** @param {unknown} until */
+const time = (until) => (until ? Date.parse(String(until)) || 0 : 0);
+
 phoenix.on(phoenix.gateway.messageCreate, remember);
 
-phoenix.ui.addMessageAccessory({
+const changed = phoenix.gateway.guildMemberUpdate;
+if (changed) {
+  phoenix.on(changed, (payload) => {
+    const member = /** @type {{ guild_id?: string, user?: { id: string }, communication_disabled_until?: string | null }} */ (
+      /** @type {unknown} */ (payload)
+    );
+    if (!member.guild_id || !member.user) return;
+    const key = `${pad(member.guild_id)}:${pad(member.user.id)}`;
+    const end = time(member.communication_disabled_until);
+    // The event comes for every change to a member, like a new role.
+    if (end === ends.get(key) || (end <= Date.now() && !marked.has(key) && !ends.has(key))) return;
+    ends.set(key, end);
+    lines.update?.();
+  });
+}
+
+const lines = phoenix.ui.addMessageAccessory({
   placement: "header",
   async render({ messageId }) {
     const message = await find(messageId);
     if (!message?.guild_id) return null;
-    const [row] = await phoenix.stores.sql(
-      "SELECT json_extract(CAST(v AS TEXT), '$.communication_disabled_until') AS until FROM members WHERE k = ?",
-      `${pad(message.guild_id)}:${pad(message.author.id)}`,
-    );
-    const until = row?.until ? new Date(String(row.until)) : null;
-    if (!until || !(until.getTime() > Date.now())) return null;
+    const key = `${pad(message.guild_id)}:${pad(message.author.id)}`;
+    let end = ends.get(key);
+    if (end === undefined) {
+      const [row] = await phoenix.stores.sql(
+        "SELECT json_extract(CAST(v AS TEXT), '$.communication_disabled_until') AS until FROM members WHERE k = ?",
+        key,
+      );
+      end = time(row?.until);
+    }
+    const left = end - Date.now();
+    if (left <= 0) return null;
+    marked.add(key);
+    // Drawn once and kept, so it takes an update to go away. A sleep lasts an hour at most.
+    phoenix.sleep(Math.min(left, 3_600_000) + 500).then(() => lines.update?.(messageId));
+    const until = new Date(end);
     const clock = `${two(until.getHours())}:${two(until.getMinutes())}`;
     const day = until.toDateString() === new Date().toDateString() ? "" : `${until.getFullYear()}-${two(until.getMonth() + 1)}-${two(until.getDate())} `;
     return { text: `timed out until ${day}${clock}`, color: 0xfff23f43 };

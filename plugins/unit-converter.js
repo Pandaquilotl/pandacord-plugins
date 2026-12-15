@@ -1,5 +1,5 @@
 // @description Adds Convert Units to the message menu, for metric to imperial and back.
-// @version 0.1.1
+// @version 0.1.2
 // @author sadan
 // @original-authors sadan (521819891141967883)
 // @platform desktop
@@ -65,9 +65,9 @@ function convert(text) {
       return " ";
     },
   );
-  for (const [, number, unit] of rest.matchAll(/(?<![\w.])(-?\d+(?:\.\d+)?) ?(°? ?[a-z]+(?:\/h)?)(?![\w/])/gi)) {
+  for (const [, number, unit] of rest.matchAll(/(?<![\w.]|\d,)(-?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?) ?(°? ?[a-z]+(?:\/h)?)(?![\w/])/gi)) {
     const found = UNITS.find(([name]) => name.test(unit));
-    if (found) lines.push(`${number} ${unit} = ${found[1](Number(number))}`);
+    if (found) lines.push(`${number} ${unit} = ${found[1](Number(number.replace(/,/g, "")))}`);
   }
   return lines;
 }

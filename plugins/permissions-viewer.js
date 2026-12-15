@@ -1,6 +1,6 @@
 // @description Shows what someone may do in a channel, and which roles allow it, with /permissions.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
+// @version 0.1.1
 // @author Nuckyz, V
 // @original-authors Nuckyz (235834946571337729), V (343383572805058560)
 // @platform desktop
@@ -66,9 +66,13 @@ async function look(channel, user) {
   if (String(guild.properties.owner_id) === user) return "They own this server, so they may do everything.";
   if (base & ADMIN) return `They may do everything, as an administrator (${from(ADMIN).join(", ")}).`;
 
+  let place = JSON.parse(String(row.v));
+  // A thread has no rules of its own and follows its channel's.
+  if (place.type >= 10 && place.type <= 12) place = await read("channels", `${pad(server)}:${pad(String(place.parent_id))}`);
+
   // A channel's own rules: everyone's, then those of all roles together, then the person's.
   /** @type {Phoenix.PermissionOverwrite[]} */
-  const rules = JSON.parse(String(row.v)).permission_overwrites ?? [];
+  const rules = place?.permission_overwrites ?? [];
   const steps = [
     rules.filter(({ id }) => id === server),
     rules.filter(({ id }) => id !== server && member.roles.includes(id)),

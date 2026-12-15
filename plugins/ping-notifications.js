@@ -1,6 +1,6 @@
 // @description Tells you when a friend writes in a server you share.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
+// @version 0.1.1
 // @author smuki
 // @original-authors smuki (691517398523576331)
 // @platform desktop
@@ -33,12 +33,17 @@ const friends = new Set();
 /** @type {Map<string, number>} */
 const told = new Map();
 
-phoenix.stores
-  .sql("SELECT json_extract(CAST(v AS TEXT), '$.id') AS id FROM relationships WHERE json_extract(CAST(v AS TEXT), '$.type') = 1")
-  .then((rows) => {
-    for (const { id } of rows) friends.add(String(id));
-  })
-  .catch((error) => phoenix.log.warn(String(error)));
+function load() {
+  phoenix.stores
+    .sql("SELECT json_extract(CAST(v AS TEXT), '$.id') AS id FROM relationships WHERE json_extract(CAST(v AS TEXT), '$.type') = 1")
+    .then((rows) => {
+      friends.clear();
+      for (const { id } of rows) friends.add(String(id));
+    })
+    .catch((error) => phoenix.log.warn(String(error)));
+}
+load();
+phoenix.onAccountSwitch(load);
 
 const { relationshipAdd, relationshipRemove } = phoenix.gateway;
 if (relationshipAdd) {

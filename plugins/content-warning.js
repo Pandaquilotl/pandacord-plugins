@@ -1,6 +1,6 @@
 // @description Covers messages that contain words you choose. Click one to read it.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.1
+// @version 0.1.2
 // @author camila314
 // @original-authors camila314 (738592270617542716)
 // @platform desktop
@@ -34,10 +34,13 @@ const settings = phoenix.settings.define({
   },
 });
 
+/** One spoiler around everything. */
+const COVERED = /^\|\|(?:(?!\|\|)[\s\S])+\|\|$/;
+
 /** Covers the message like a spoiler, and says whether it did. @param {Phoenix.Message} message */
 function change(message) {
   const { content } = message;
-  if (typeof content !== "string" || !content || content.startsWith("||")) return false;
+  if (typeof content !== "string" || !content || COVERED.test(content)) return false;
   const lower = content.toLowerCase();
   const words = settings.words.split("\n").map((word) => word.trim().toLowerCase());
   if (!words.some((word) => word && lower.includes(word))) return false;

@@ -1,6 +1,6 @@
 // @description Counts the days in a row you and a friend wrote each other, next to their name.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
+// @version 0.1.1
 // @author Moowi, thororen
 // @original-authors Moowi (246128594756173824), thororen (848339671629299742)
 // @platform desktop
@@ -36,6 +36,10 @@ let me = null;
 phoenix.discord.me().then((user) => {
   me = user?.id ?? null;
 });
+// Every account stays connected, and a switch only changes which one is yours.
+phoenix.onAccountSwitch((user) => {
+  me = user;
+});
 
 /** Today's number in your own time zone. */
 const today = () => Math.floor((Date.now() - new Date().getTimezoneOffset() * 60_000) / 86_400_000);
@@ -47,6 +51,21 @@ const flames = phoenix.ui.addMemberDecoration?.({
     return { text: `\u{1f525} ${streak.count}`, color: 0xfff0b232 };
   },
 });
+
+// A flame is drawn once and kept, so a new day has to draw them again for one that is over to go.
+let running = true;
+phoenix.onUnload(() => {
+  running = false;
+});
+(async () => {
+  let day = today();
+  while (running) {
+    await phoenix.sleep(600_000);
+    if (!running || day === today()) continue;
+    day = today();
+    for (const user of Object.keys(streaks)) flames?.update?.(user);
+  }
+})();
 
 /** Who the DM `channel` is with. @param {string} channel */
 async function partner(channel) {
