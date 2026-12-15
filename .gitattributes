@@ -1,0 +1,2 @@
+# external.json lists a hash of each plugin's exact bytes, so Git must not change line endings.
+* -text
