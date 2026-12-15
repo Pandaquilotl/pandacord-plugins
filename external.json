@@ -574,7 +574,7 @@
       "media"
     ],
     "format": "js",
-    "sha256": "1247b55c7969095432ed73d7ca07fa33f58cad50d2987229b9a217073282ba46"
+    "sha256": "34302a1722cbf5720338abc975a79e1406d6286c8d8653096d9753bdded861b5"
   },
   {
     "name": "declutter",
@@ -904,7 +904,7 @@
       "profiles"
     ],
     "format": "js",
-    "sha256": "1e59e1ea25b673c0e11cf11298f817d8f86fbf316931621122b4f4fc2be60103"
+    "sha256": "ad03d486ccfc48a3659391d73bce39672c0b4796b0720b5c48b0bb20cfe29d34"
   },
   {
     "name": "google-that",
@@ -1344,7 +1344,7 @@
       "links"
     ],
     "format": "js",
-    "sha256": "cd1d94e52c2519a9fd1e98a43595b20167eea9367c2a1c35984ae4a67e3bdf9f"
+    "sha256": "3b4a8a9e7e62e2c426d4a4dd4be1cdfb134aad0b9e4b28de6d27f4504d17a28d"
   },
   {
     "name": "message-logger",
@@ -2007,7 +2007,7 @@
   {
     "name": "rich-magnet-links",
     "description": "Shows the name and size of what a magnet link points to.",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "author": "cassie, mochie, secp192k1",
     "platform": "desktop",
     "original_authors": [
@@ -2028,7 +2028,7 @@
       "chat"
     ],
     "format": "js",
-    "sha256": "72921b9d171dc686f5ef29e14633445c982ae86707fea71c981740e62e136f50"
+    "sha256": "dafe26178d30aa8156eaf840a7b7f499f9b45a49386d6983209da692e0cf7810"
   },
   {
     "name": "scheduled-messages",
@@ -2286,7 +2286,7 @@
   {
     "name": "show-timeout-duration",
     "description": "Shows until when someone is timed out, next to their messages.",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "author": "V, Sqaaakoi",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -2305,7 +2305,7 @@
       "servers"
     ],
     "format": "js",
-    "sha256": "e51ba3d5797775958640a783af0b490bb2a59db43d4064d67898ec0fad2daf7b"
+    "sha256": "c5ab95277c11f3cb5b9d732acbd51a9ae34c69d70af9fa09d5661efc92c00757"
   },
   {
     "name": "signature",
@@ -2493,7 +2493,7 @@
       "fun"
     ],
     "format": "js",
-    "sha256": "74f3525ccc79e73d996975d998e3b40610b41670269cdaf382679959788113c2"
+    "sha256": "6d0f47efb2c54a0ecb0344916428be47beb634b241af3b8c6d5879a79d1c1ce8"
   },
   {
     "name": "talk-in-reverse",

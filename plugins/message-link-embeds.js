@@ -26,7 +26,7 @@
 
 const LINK = /https:\/\/(?:ptb\.|canary\.)?discord(?:app)?\.com\/channels\/(?:\d+|@me)\/(\d+)\/(\d+)/;
 
-/** @type {Map<string, Promise<string | null>>} */
+/** @type {Map<string, Promise<string | null | undefined>>} */
 const previews = new Map();
 /** One request at a time, so a channel full of links does not send a burst. */
 let last = Promise.resolve();
@@ -73,20 +73,28 @@ async function load(channel, id) {
 function preview(channel, id) {
   let found = previews.get(id);
   if (!found) {
-    found = load(channel, id).then((text) => {
-      if (text === undefined) previews.delete(id);
-      return text ?? null;
-    });
+    found = load(channel, id);
     previews.set(id, found);
     if (previews.size > 200) previews.delete([...previews.keys()][0]);
   }
   return found;
 }
 
+/** A line is drawn once and kept, so one that could not load is drawn again later. @param {string} id */
+function retry(id) {
+  phoenix.sleep(60_000).then(() => line.update?.(id));
+}
+
 const line = phoenix.ui.addMessageAccessory({
   async render({ messageId }) {
     const link = LINK.exec(await contentOf(messageId));
-    const text = link && (await preview(link[1], link[2]));
+    if (!link) return null;
+    const asked = preview(link[1], link[2]);
+    const text = await asked;
+    if (text === undefined) {
+      if (previews.get(link[2]) === asked) previews.delete(link[2]);
+      retry(messageId);
+    }
     return text ? { text, markup: true } : null;
   },
 });

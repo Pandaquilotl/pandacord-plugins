@@ -26,15 +26,13 @@
 
 /** Badge images by user id, null while they load. @type {Map<string, string[] | null>} */
 const badges = new Map();
-/** When asking about someone failed, by user id. @type {Map<string, number>} */
-const failed = new Map();
 /** Drawn where a badge's image cannot be. */
 const DOT = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12 2 3 7h7l-5.500 4.500L18.500 21 12 16.500 5.500 21l2-7.500L2 9h7z"/></svg>';
 
 const shown = phoenix.ui.addMessageHeaderDecoration?.({
   render({ userId }) {
     const held = badges.get(userId);
-    if (held === undefined && Date.now() - (failed.get(userId) ?? 0) > 60_000) load(userId);
+    if (held === undefined) load(userId);
     return held?.length ? { icons: held.map((uri) => ({ svg: DOT, color: 0xff5865f2, uri })) } : null;
   },
 });
@@ -46,8 +44,10 @@ async function load(user) {
     .fetch(`https://badges.equicord.org/${user}`, { headers: { "User-Agent": "phoenix-plugin" } })
     .catch(() => null);
   if (!answer?.ok && answer?.status !== 404) {
+    // Drawn once and kept, so it takes an update to ask again.
+    await phoenix.sleep(60_000);
     badges.delete(user);
-    failed.set(user, Date.now());
+    shown?.update?.(user);
     return;
   }
   /** @type {{ badges?: { badge: string }[] }} */

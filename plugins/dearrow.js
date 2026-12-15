@@ -49,7 +49,7 @@ async function find(id) {
 
 const VIDEO = /(?:youtube\.com\/(?:watch\?(?:\S*&)?v=|embed\/|shorts\/|live\/)|youtu\.be\/)([\w-]{11})/;
 
-/** Better titles by video, null for one without. @type {Map<string, Promise<string | null>>} */
+/** Better titles by video, null for one without. @type {Map<string, Promise<string | null | undefined>>} */
 const titles = new Map();
 
 /** The better title, null without one, or undefined to ask again later. @param {string} video */
@@ -68,9 +68,19 @@ async function load(video) {
   return best.title.replace(/(^|\s)>(\S)/g, "$1$2");
 }
 
-phoenix.on(phoenix.gateway.messageCreate, remember);
+/** A line is drawn once and kept, so one that could not load is drawn again later. @param {string} id */
+function retry(id) {
+  phoenix.sleep(60_000).then(() => lines.update?.(id));
+}
 
-phoenix.ui.addMessageAccessory({
+phoenix.on(phoenix.gateway.messageCreate, remember);
+phoenix.on(phoenix.gateway.messageUpdate, (message) => {
+  if (typeof message.content !== "string") return;
+  remember({ ...recent.get(message.id), ...message });
+  lines.update?.(message.id);
+});
+
+const lines = phoenix.ui.addMessageAccessory({
   async render({ messageId }) {
     const message = await find(messageId);
     const text = [message?.content, ...(message?.embeds ?? []).map((embed) => embed.url)].join("\n");
@@ -78,13 +88,14 @@ phoenix.ui.addMessageAccessory({
     if (!video) return null;
     let title = titles.get(video);
     if (!title) {
-      title = load(video).then((text) => {
-        if (text === undefined) titles.delete(video);
-        return text ?? null;
-      });
+      title = load(video);
       titles.set(video, title);
     }
     const found = await title;
+    if (found === undefined) {
+      if (titles.get(video) === title) titles.delete(video);
+      retry(messageId);
+    }
     return found ? `DeArrow: ${found}` : null;
   },
 });

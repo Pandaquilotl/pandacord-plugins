@@ -52,6 +52,21 @@ const flames = phoenix.ui.addMemberDecoration?.({
   },
 });
 
+// A flame is drawn once and kept, so a new day has to draw them again for one that is over to go.
+let running = true;
+phoenix.onUnload(() => {
+  running = false;
+});
+(async () => {
+  let day = today();
+  while (running) {
+    await phoenix.sleep(600_000);
+    if (!running || day === today()) continue;
+    day = today();
+    for (const user of Object.keys(streaks)) flames?.update?.(user);
+  }
+})();
+
 /** Who the DM `channel` is with. @param {string} channel */
 async function partner(channel) {
   const [row] = await phoenix.stores.sql(
