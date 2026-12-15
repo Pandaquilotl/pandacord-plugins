@@ -1,5 +1,58 @@
 [
   {
+    "name": "base-decoder",
+    "description": "Adds Decode Base64 to the menu of messages that contain Base64 text.",
+    "version": "0.1.0",
+    "author": "Vencord and Equicord contributors",
+    "platform": "desktop",
+    "tags": [
+      "chat",
+      "developer"
+    ],
+    "format": "js",
+    "sha256": "266cff67a2a3ac526d4452dcbfba60a180adacf1ce288352bff9437a6576cedb"
+  },
+  {
+    "name": "block-keywords",
+    "description": "Hides messages that contain words you choose.",
+    "version": "0.1.0",
+    "author": "Vencord and Equicord contributors",
+    "platform": "desktop",
+    "warning": "Experimental, not tested on live Discord yet.",
+    "tags": [
+      "chat",
+      "privacy"
+    ],
+    "format": "js",
+    "sha256": "205711202ded1349bb7fd4fa7867c13e7e3d8fface033f229fc475626d0af01c"
+  },
+  {
+    "name": "call-timer",
+    "description": "Shows how long you have been in a voice call, above your account at the bottom left.",
+    "version": "0.1.0",
+    "author": "Vencord and Equicord contributors",
+    "platform": "desktop",
+    "warning": "Experimental, not tested on live Discord yet.",
+    "tags": [
+      "voice"
+    ],
+    "format": "js",
+    "sha256": "8508d9dddfa8ac03a97765b5a878cc543ff8a7cd2584b3e4bb7982cad6ce916a"
+  },
+  {
+    "name": "clear-urls",
+    "description": "Removes tracking codes from links you send.",
+    "version": "0.1.0",
+    "author": "Vencord and Equicord contributors",
+    "platform": "desktop",
+    "tags": [
+      "privacy",
+      "links"
+    ],
+    "format": "js",
+    "sha256": "155196820a5a79275b1d51bc11098f1556925b10173bc8d306dada7a121e87f8"
+  },
+  {
     "name": "client-side-block",
     "description": "Hides messages from people you choose, on this device only, without blocking them on Discord.",
     "version": "0.1.1",
@@ -11,6 +64,83 @@
     ],
     "format": "js",
     "sha256": "648f55b1cfb3089c8e5efb3e6ba71deca59290aaca6e3bf5f7f4b2522989b859"
+  },
+  {
+    "name": "content-warning",
+    "description": "Covers messages that contain words you choose. Click one to read it.",
+    "version": "0.1.0",
+    "author": "Vencord and Equicord contributors",
+    "platform": "desktop",
+    "warning": "Experimental, not tested on live Discord yet.",
+    "tags": [
+      "chat",
+      "privacy"
+    ],
+    "format": "js",
+    "sha256": "5dfa47e31304f0c9dcfcf9f38d01b5add279e74dacf3141aa1b9a524ce2e9836"
+  },
+  {
+    "name": "copy-user-mention",
+    "description": "Adds Copy Mention to people's menus. Paste it in a message to mention them.",
+    "version": "0.1.0",
+    "author": "Vencord and Equicord contributors",
+    "platform": "desktop",
+    "tags": [
+      "friends",
+      "tools"
+    ],
+    "format": "js",
+    "sha256": "b5406725c812525d0242df6054686876ecf30c47101a0fb9295889926345ced3"
+  },
+  {
+    "name": "copy-user-urls",
+    "description": "Adds Copy User URL to people's menus.",
+    "version": "0.1.0",
+    "author": "Vencord and Equicord contributors",
+    "platform": "desktop",
+    "tags": [
+      "friends",
+      "tools"
+    ],
+    "format": "js",
+    "sha256": "d2e34d8cf498a51fc3ae173ecbd3c667e49fb5a8ac7651eb31a81d8b6539fd88"
+  },
+  {
+    "name": "custom-commands",
+    "description": "Makes your own slash commands that send text you saved.",
+    "version": "0.1.0",
+    "author": "Vencord and Equicord contributors",
+    "platform": "desktop",
+    "tags": [
+      "chat",
+      "commands"
+    ],
+    "format": "js",
+    "sha256": "bb410b7802c44c15693f82490fd2657fcd5eda7ca17bd158a3b4560197b24604"
+  },
+  {
+    "name": "declutter",
+    "description": "Hides Discord's shop, Nitro, quest and gift buttons.",
+    "version": "0.1.0",
+    "author": "Vencord and Equicord contributors",
+    "platform": "desktop",
+    "tags": [
+      "interface"
+    ],
+    "format": "js",
+    "sha256": "3b97264823ca98486818ce60853fd1282fe7870cb5130dc2a3f613902d50e445"
+  },
+  {
+    "name": "disable-call-idle",
+    "description": "Keeps you in a call when you are alone in a DM call or inactive in a server.",
+    "version": "0.1.0",
+    "author": "Vencord and Equicord contributors",
+    "platform": "desktop",
+    "tags": [
+      "voice"
+    ],
+    "format": "js",
+    "sha256": "a6656de2221f9efcc34201118e318f3de7ed7b53f2371f321ca618b0598cc060"
   },
   {
     "name": "friend-codes",
@@ -27,6 +157,33 @@
     "sha256": "c4bf3ba708675421a850bd8a3475cc61ac337823c482726e6cf551461bdba9a7"
   },
   {
+    "name": "friendship-ranks",
+    "description": "Shows a rank next to your friends in the member list, based on how long you have been friends.",
+    "version": "0.1.0",
+    "author": "Vencord and Equicord contributors",
+    "platform": "desktop",
+    "warning": "Experimental, not tested on live Discord yet.",
+    "tags": [
+      "friends"
+    ],
+    "format": "js",
+    "sha256": "c4fbff854def53550abc8e41d23dc7eee45982681639e562b9b8c0e16a72a66e"
+  },
+  {
+    "name": "github-repos",
+    "description": "Adds GitHub Repos to the message menu, which lists the public repositories of the person who wrote it.",
+    "version": "0.1.0",
+    "author": "Vencord and Equicord contributors",
+    "platform": "desktop",
+    "warning": "Experimental, not tested on live Discord yet.",
+    "tags": [
+      "developer",
+      "tools"
+    ],
+    "format": "js",
+    "sha256": "ca0d8d931ed244658dfb2767114780e29373d81770d61cdb91fa3647f86507f6"
+  },
+  {
     "name": "google-that",
     "description": "Adds /google, which sends a Google search link for whatever you type.",
     "version": "0.1.1",
@@ -40,6 +197,32 @@
     "sha256": "3d33562302d307cc6f27005b7d38e0a572e4777e3cba4c6afcd601f322a814e5"
   },
   {
+    "name": "hide-messages",
+    "description": "Adds Hide Message to the message menu. The message is hidden only for you, until Discord loads it again.",
+    "version": "0.1.0",
+    "author": "Vencord and Equicord contributors",
+    "platform": "desktop",
+    "tags": [
+      "chat",
+      "privacy"
+    ],
+    "format": "js",
+    "sha256": "8da2b267ae98bed3ec3f3305e82eaa2fedff0a725031b0089690676ce1c656a2"
+  },
+  {
+    "name": "ingtoninator",
+    "description": "Adds \"ington\" to a random word in your messages. Off until you turn it on.",
+    "version": "0.1.0",
+    "author": "Vencord and Equicord contributors",
+    "platform": "desktop",
+    "tags": [
+      "chat",
+      "fun"
+    ],
+    "format": "js",
+    "sha256": "411bf122d06a4ef668f0dd6dffe775294ee93d60ebeec4dcf526f239f5930744"
+  },
+  {
     "name": "keyword-notify",
     "description": "Notifies you when a message contains one of your keywords.",
     "version": "0.1.1",
@@ -50,6 +233,59 @@
     ],
     "format": "js",
     "sha256": "6688c2cda799341271283171bc7cdccf609d8d55cc6f549b4572714c8472da84"
+  },
+  {
+    "name": "message-click-actions",
+    "description": "Double-click a message to reply to it, or your own message to edit it.",
+    "version": "0.1.0",
+    "author": "Vencord and Equicord contributors",
+    "platform": "desktop",
+    "tags": [
+      "chat",
+      "shortcuts"
+    ],
+    "format": "js",
+    "sha256": "f2e2b7e7a5cdd202893a69a8ca9d00eef56e74be3e197a839b2608867cfba6fe"
+  },
+  {
+    "name": "message-colors",
+    "description": "Shows a sample of a color code like #FF0042 under the message. It shows the first color in each message.",
+    "version": "0.1.0",
+    "author": "Vencord and Equicord contributors",
+    "platform": "desktop",
+    "tags": [
+      "chat",
+      "design"
+    ],
+    "format": "js",
+    "sha256": "a7d62212c41c40162f32c2555eb3fb6c4316a3b8b1c58c1530b978f9bba92070"
+  },
+  {
+    "name": "message-latency",
+    "description": "Marks messages that took a long time to send.",
+    "version": "0.1.0",
+    "author": "Vencord and Equicord contributors",
+    "platform": "desktop",
+    "tags": [
+      "chat",
+      "tools"
+    ],
+    "format": "js",
+    "sha256": "8199ee97fd53d6c9e24c8d0a92d5e86166703de8b443434c8eb3f714ad3fed9c"
+  },
+  {
+    "name": "message-link-embeds",
+    "description": "Shows a preview of the linked message under messages that link to one.",
+    "version": "0.1.0",
+    "author": "Vencord and Equicord contributors",
+    "platform": "desktop",
+    "warning": "Experimental, not tested on live Discord yet.",
+    "tags": [
+      "chat",
+      "links"
+    ],
+    "format": "js",
+    "sha256": "cd2e2db732b4649217211dc5bfc8e8569693e6f1339e66b6fc23c890c023a116"
   },
   {
     "name": "message-logger",
@@ -66,6 +302,18 @@
     "sha256": "0b181f785bcb41b25a4c3c7417d5f892620f4d44ed1b77b70c6d35a67ce5ce29"
   },
   {
+    "name": "message-notifier",
+    "description": "Shows a notification whenever someone you choose sends a message.",
+    "version": "0.1.0",
+    "author": "Vencord and Equicord contributors",
+    "platform": "desktop",
+    "tags": [
+      "notifications"
+    ],
+    "format": "js",
+    "sha256": "692dcad843fe8ef12c7b402c3bf943e8480073c01fcac3db2e8700a3a085aed4"
+  },
+  {
     "name": "more-commands",
     "description": "Adds kaomoji commands such as /lenny, /smug and /happy.",
     "version": "0.1.1",
@@ -80,6 +328,47 @@
     "sha256": "d9fb9b8ba8b168c204c807e96bf6f5654a2a1347e7991040505f69cfceeb0890"
   },
   {
+    "name": "mutual-group-dms",
+    "description": "Adds Mutual Groups to the message menu, which lists the group chats you share with the person who wrote it.",
+    "version": "0.1.0",
+    "author": "Vencord and Equicord contributors",
+    "platform": "desktop",
+    "warning": "Experimental, not tested on live Discord yet.",
+    "tags": [
+      "friends",
+      "tools"
+    ],
+    "format": "js",
+    "sha256": "eef79e3082b5d2032d60c03e35b0ad89f268c42523d92b2dc85f1ce19cc68992"
+  },
+  {
+    "name": "no-pending-count",
+    "description": "Hides the number badges for friend requests and message requests.",
+    "version": "0.1.0",
+    "author": "Vencord and Equicord contributors",
+    "platform": "desktop",
+    "tags": [
+      "interface",
+      "friends"
+    ],
+    "format": "js",
+    "sha256": "d652685be0ec08c5c96ad415d19e1eb91d0685fef12d97a3e64970d124efc5f2"
+  },
+  {
+    "name": "no-reply-mention",
+    "description": "Stops your replies from pinging the person you reply to.",
+    "version": "0.1.0",
+    "author": "Vencord and Equicord contributors",
+    "platform": "desktop",
+    "warning": "Experimental, not tested on live Discord yet.",
+    "tags": [
+      "chat",
+      "notifications"
+    ],
+    "format": "js",
+    "sha256": "a19e5dea984811a1270c2ccb4a8e86cf6ef4f4f10eaf8141ad3d45edc812d30e"
+  },
+  {
     "name": "normalize-message-links",
     "description": "Turns PTB, Canary and discordapp.com message links into normal discord.com links when you send them.",
     "version": "0.1.1",
@@ -91,6 +380,75 @@
     ],
     "format": "js",
     "sha256": "6c804ff3dede1b1cf5bd991b0e4ec7150236fac6a4f6567362ae8ec99410ecb4"
+  },
+  {
+    "name": "polish-wording",
+    "description": "Fixes small mistakes in messages you send, such as \"dont\" and a lowercase \"i\".",
+    "version": "0.1.0",
+    "author": "Vencord and Equicord contributors",
+    "platform": "desktop",
+    "tags": [
+      "chat",
+      "text"
+    ],
+    "format": "js",
+    "sha256": "c13fd3475686f5fa4ac86b7ef6cff017d761540c8119e966b35d3fb4fcb8b63a"
+  },
+  {
+    "name": "preview-message",
+    "description": "Adds /preview, which shows you how a message will look before you send it.",
+    "version": "0.1.0",
+    "author": "Vencord and Equicord contributors",
+    "platform": "desktop",
+    "tags": [
+      "chat",
+      "commands"
+    ],
+    "format": "js",
+    "sha256": "600445181585e97bd952e244e9b3905d8e893044f3d3540369322fb504809503"
+  },
+  {
+    "name": "relationship-notifier",
+    "description": "Tells you when a friend, server or group chat removes you while Discord is open.",
+    "version": "0.1.0",
+    "author": "Vencord and Equicord contributors",
+    "platform": "desktop",
+    "warning": "Experimental, not tested on live Discord yet.",
+    "tags": [
+      "notifications",
+      "friends"
+    ],
+    "format": "js",
+    "sha256": "743031c2ab9e6c7dcda007d1a2a1d031a7f864bbe6bd8791de580911b9b44d8c"
+  },
+  {
+    "name": "repeat-messages",
+    "description": "Adds Repeat to the message menu, which sends the same text again without pinging anyone.",
+    "version": "0.1.0",
+    "author": "Vencord and Equicord contributors",
+    "platform": "desktop",
+    "warning": "Experimental, not tested on live Discord yet.",
+    "tags": [
+      "chat",
+      "fun"
+    ],
+    "format": "js",
+    "sha256": "ce7a8257c5af1c2a7b109b2e4d39f32eece87bc9321fee170cae2caaf96727e6"
+  },
+  {
+    "name": "scheduled-messages",
+    "description": "Adds /schedule to send a message later. Discord has to be open at that time.",
+    "version": "0.1.0",
+    "author": "Vencord and Equicord contributors",
+    "platform": "desktop",
+    "warning": "Experimental, not tested on live Discord yet.",
+    "tags": [
+      "chat",
+      "commands",
+      "time"
+    ],
+    "format": "js",
+    "sha256": "c8f2664268c2a7f52b64b0a3a74606b6c0d420266e6032f66bf233b8aa2f5daf"
   },
   {
     "name": "sed-enhanced",
@@ -107,6 +465,19 @@
     "sha256": "a6bf87e6130c35f77619d74671d60ef2fe8b419bfee4a3dd6007e1da124e0a7f"
   },
   {
+    "name": "send-timestamps",
+    "description": "Turns a time typed between backticks, like `18:30`, into a timestamp everyone sees in their own time zone.",
+    "version": "0.1.0",
+    "author": "Vencord and Equicord contributors",
+    "platform": "desktop",
+    "tags": [
+      "chat",
+      "time"
+    ],
+    "format": "js",
+    "sha256": "84c0e7d65920fc7f0e3d9441c2ddf6979ee677f502b0e787897f99f2f5bcc9f9"
+  },
+  {
     "name": "signature",
     "description": "Adds a signature of your choice to the end of your messages.",
     "version": "0.1.1",
@@ -118,6 +489,47 @@
     ],
     "format": "js",
     "sha256": "fc23591425684536cb11d3ccf36ba6b0a5f40d03c26ad889ca327af1a308275d"
+  },
+  {
+    "name": "silence-users",
+    "description": "Stops mentions from people you choose from pinging you. You still see their messages.",
+    "version": "0.1.0",
+    "author": "Vencord and Equicord contributors",
+    "platform": "desktop",
+    "warning": "Experimental, not tested on live Discord yet.",
+    "tags": [
+      "notifications"
+    ],
+    "format": "js",
+    "sha256": "6589446a04571c9514274ddcec7efb84d1e8c5aebe541cc678c9d4bede45ff22"
+  },
+  {
+    "name": "silent-message-toggle",
+    "description": "Adds a button to the message box that sends your messages without notifying anyone.",
+    "version": "0.1.0",
+    "author": "Vencord and Equicord contributors",
+    "platform": "desktop",
+    "warning": "Experimental, not tested on live Discord yet.",
+    "tags": [
+      "chat",
+      "notifications"
+    ],
+    "format": "js",
+    "sha256": "f39914a8843076378ef53c9c2e725daa05ad410244d72213518bf50320f61c37"
+  },
+  {
+    "name": "silent-typing",
+    "description": "Hides that you are typing, with a button in the message box to turn it off and on.",
+    "version": "0.1.0",
+    "author": "Vencord and Equicord contributors",
+    "platform": "desktop",
+    "warning": "Experimental, not tested on live Discord yet.",
+    "tags": [
+      "privacy",
+      "chat"
+    ],
+    "format": "js",
+    "sha256": "6f41f97e4847e3467ab3a407bb43e2927be744534961a967bda08d5d741a98bf"
   },
   {
     "name": "talk-in-reverse",
@@ -133,6 +545,45 @@
     "sha256": "bd281785c20b0101984e0dc9101154ebf493d3c40c4b75e39ad44ad6170b0cce"
   },
   {
+    "name": "text-replace",
+    "description": "Replaces words in the messages you send with ones you choose.",
+    "version": "0.1.0",
+    "author": "Vencord and Equicord contributors",
+    "platform": "desktop",
+    "tags": [
+      "chat",
+      "text"
+    ],
+    "format": "js",
+    "sha256": "698cf09a2be80a34dc939cba75fbc685a6a02cfe3960354c5c6ac16957443014"
+  },
+  {
+    "name": "tone-indicators",
+    "description": "Explains tone tags such as /srs and /j under the messages that use them.",
+    "version": "0.1.0",
+    "author": "Vencord and Equicord contributors",
+    "platform": "desktop",
+    "tags": [
+      "chat",
+      "accessibility"
+    ],
+    "format": "js",
+    "sha256": "79c907ecb0c1664613f55c20e3173eb424609f1a0c9fc3a45e187c80b879ade0"
+  },
+  {
+    "name": "translate",
+    "description": "Adds Translate to the message menu and shows the result under the message. The text goes to Google Translate.",
+    "version": "0.1.0",
+    "author": "Vencord and Equicord contributors",
+    "platform": "desktop",
+    "tags": [
+      "chat",
+      "translation"
+    ],
+    "format": "js",
+    "sha256": "8ccbdef4407a313219cd3197dbc9eb0176471b1896e4ed18fbcdb96c42561a40"
+  },
+  {
     "name": "unindent",
     "description": "Removes extra indentation from code blocks you send.",
     "version": "0.1.1",
@@ -144,6 +595,32 @@
     ],
     "format": "js",
     "sha256": "8aaf9e2b609d0d5f32c7864e58fe7cfb9f59cfa68c2f9a8a1f47e5f59b6b109b"
+  },
+  {
+    "name": "unit-converter",
+    "description": "Adds Convert Units to the message menu, for metric to imperial and back.",
+    "version": "0.1.0",
+    "author": "Vencord and Equicord contributors",
+    "platform": "desktop",
+    "tags": [
+      "chat",
+      "tools"
+    ],
+    "format": "js",
+    "sha256": "2ce4708274622e0421b10f087979ba93a11e74c3c3de8648a67eb8af742b2499"
+  },
+  {
+    "name": "view-raw",
+    "description": "Adds View Raw to the message menu, which shows a message's unformatted text and data.",
+    "version": "0.1.0",
+    "author": "Vencord and Equicord contributors",
+    "platform": "desktop",
+    "tags": [
+      "chat",
+      "developer"
+    ],
+    "format": "js",
+    "sha256": "952e91f2e935f264274bd8d2fa74ca6f75e11867887de7f74178573ece525f03"
   },
   {
     "name": "write-upper-case",
