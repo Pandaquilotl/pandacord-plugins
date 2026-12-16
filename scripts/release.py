@@ -1,7 +1,8 @@
 """Builds external.json from plugins/*.js and *.wasm, one entry per plugin.
 
 Each plugin's `// @description`, `// @version`, `// @author` and `// @platform` header lines
-feed its entry, and `// @tags a, b` its tags. `// @original-authors A (id), B` credits who wrote
+feed its entry, and `// @tags a, b` its tags. A .wasm plugin carries the same details inside, in a section
+named `sunbird:manifest`, except its tags, which are in `WASM_TAGS`. `// @original-authors A (id), B` credits who wrote
 the plugin a port follows, with their Discord user ids where known. The index lists a SHA-256 for every file, which
 Pandacord checks before it installs the plugin. Attach external.json and the plugin files to a
 GitHub release, then Pandacord reads them from the latest release.
@@ -25,6 +26,65 @@ PERMISSIONS = {
     "messages", "hooks", "native",
 }
 
+WASM_TAGS = {
+    "always-expand-roles": "interface, roles",
+    "always-super": "reactions",
+    "bigger-stream-preview": "voice, media",
+    "blur-nsfw": "media, privacy",
+    "ctrl-enter-send": "chat",
+    "double-click-voice-channel": "voice",
+    "emoji-spam": "reactions, fun",
+    "favorite-anything": "gifs, media",
+    "fix-embeds": "links, media",
+    "game-activity-toggle": "games, privacy",
+    "gif-names": "gifs, chat",
+    "gif-paste": "gifs, chat",
+    "gif-shuffle": "gifs, fun",
+    "hide-composer-buttons": "interface",
+    "message-tags": "chat, commands",
+    "more-quick-reactions": "reactions",
+    "no-accidental-calls": "voice, interface",
+    "no-animations": "appearance",
+    "no-f1": "shortcuts",
+    "no-profile-themes": "appearance",
+    "no-telemetry": "privacy",
+    "notification-volume": "notifications",
+    "questify": "notifications",
+    "quick-delete": "chat",
+    "send-and-forget": "chat",
+    "session-notifier": "notifications, privacy",
+    "spoiler-mode": "media, privacy",
+    "valid-user": "chat",
+}
+
+
+def number(data, at):
+    """The LEB128 number at `at`, and where it ends."""
+    value = shift = 0
+    while True:
+        byte = data[at]
+        value |= (byte & 0x7F) << shift
+        at, shift = at + 1, shift + 7
+        if byte < 0x80:
+            return value, at
+
+
+def manifest(data):
+    """The `sunbird:manifest` section of a wasm file, or of a module inside it."""
+    at = 8
+    while at < len(data):
+        kind = data[at]
+        size, at = number(data, at + 1)
+        body, at = data[at:at + size], at + size
+        if kind == 0:
+            length, start = number(body, 0)
+            if body[start:start + length] == b"sunbird:manifest":
+                return json.loads(body[start + length:])
+        elif body[:4] == b"\0asm" and (found := manifest(body)):
+            return found
+    return None
+
+
 index = []
 for path in sorted((ROOT / "plugins").iterdir()):
     if path.suffix not in (".js", ".wasm"):
@@ -38,6 +98,13 @@ for path in sorted((ROOT / "plugins").iterdir()):
         unknown = [name for name in header.get("permissions", "").split() if name not in PERMISSIONS]
         if unknown:
             raise SystemExit(f"{path.name}: unknown @permissions {' '.join(unknown)} (separate names with spaces)")
+    else:
+        header = manifest(path.read_bytes())
+        if header is None or path.stem not in WASM_TAGS:
+            raise SystemExit(f"{path.name}: needs a sunbird:manifest section and an entry in WASM_TAGS")
+        if path.with_suffix(".js").exists():
+            raise SystemExit(f"{path.name}: there is a .js plugin of the same name")
+        header["tags"] = WASM_TAGS[path.stem]
     entry = {"name": path.stem, "description": header.get("description", "")}
     for key in ("version", "author", "platform", "warning"):
         if header.get(key):

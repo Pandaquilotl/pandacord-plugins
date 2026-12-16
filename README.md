@@ -1,7 +1,7 @@
 # Pandacord plugins
 
 Plugins for Pandacord, a launcher and runtime for Discord Phoenix. They are ports of Vencord and Equicord
-plugins, so they are licensed GPL-3.0-or-later (see `LICENSE`). Each one is a rewrite for Pandacord's plugin API
+plugins, so they are licensed GPL-3.0-or-later (see `LICENSE`), except the compiled ones below. Each one is a rewrite for Pandacord's plugin API
 that follows what the original does, not a copy of its code.
 
 Pandacord adds this repository for you. To add it by hand: Settings, Plugin Catalog, **+ Repository**, then
@@ -136,6 +136,44 @@ Pandacord adds this repository for you. To add it by hand: Settings, Plugin Cata
 | export-messages | Equicord ExportMessages |
 | friend-tags | Equicord FriendTags |
 | i-remember-you | Equicord IRememberYou |
+
+## Compiled plugins
+
+These came with Sunbird, the project Pandacord is based on. They are written in Rust, compiled without changes to
+what they do, and licensed EUPL-1.2 (see `LICENSE-EUPL`). Their source is in
+[Pandacord's `plugins` folder](https://github.com/xBandaku/pandacord/tree/adb6fb6f6426fd4b3baf259cdb44a8299d76f5d5/plugins),
+at the version they were built from. `crates/plugin-pack` there builds them.
+
+| Plugin | By |
+| --- | --- |
+| always-expand-roles | michei69 |
+| always-super | Vimjoyer |
+| bigger-stream-preview | amaanq |
+| blur-nsfw | toxin.zero |
+| ctrl-enter-send | Sunbird |
+| double-click-voice-channel | BitokuSH |
+| emoji-spam | vimjoyer |
+| favorite-anything | TheUnrealZaka, Nouvborne |
+| fix-embeds | cmdr-chara |
+| game-activity-toggle | yeongaori |
+| gif-names | vimjoyer |
+| gif-paste | Sunbird |
+| gif-shuffle | amaanq |
+| hide-composer-buttons | mantikafasi |
+| message-tags | Bilgi, based on Vencord's MessageTags by V and Luny |
+| more-quick-reactions | MLB-11 |
+| no-accidental-calls | bilgi42 |
+| no-animations | sin-ack |
+| no-f1 | Rum1ka |
+| no-profile-themes | amaanq |
+| no-telemetry | Toxin.Zero, Fluxenite |
+| notification-volume | verstummter |
+| questify | Glitxh, based on Equicord's Questify by Etorix |
+| quick-delete | UX-ZERO, amaanq |
+| send-and-forget | amaanq |
+| session-notifier | andruhan123YT, based on Vencord's BetterSessions by amia |
+| spoiler-mode | cmdr-chara |
+| valid-user | yuax |
 
 Plugins marked experimental in the catalog change what Discord sends or receives, and were only tested against
 a mock of the plugin API.
