@@ -1,10 +1,10 @@
 // @description Hides messages from people you choose, on this device only, without blocking them on Discord.
-// @version 0.1.2
+// @version 0.1.3
 // @author Samwich, KamiRu
 // @original-authors Samwich (976176454511509554), KamiRu (819191621676695563)
 // @platform desktop
 // @tags privacy, chat
-// @permissions gateway
+// @permissions gateway discord
 // @ts-check
 
 /*
@@ -47,4 +47,21 @@ phoenix.hook(phoenix.gateway.messageUpdate, {
   before(message) {
     if (message.author && hidden(message.author.id)) return false;
   },
+});
+
+// Older messages come from Discord's API instead of the gateway. They keep their place with their content gone, since
+// Discord counts how many it got.
+phoenix.discord.onResponse({ method: "GET", pathPrefix: "/channels/", pathSuffix: "/messages" }, (response) => {
+  /** @type {Phoenix.Message[] | null} */
+  const messages = response.status === 200 ? response.json() : null;
+  if (!Array.isArray(messages)) return;
+  const theirs = messages.filter((message) => message.author && hidden(message.author.id));
+  if (!theirs.length) return;
+  for (const message of theirs) {
+    message.content = "*Hidden by client-side-block*";
+    message.embeds = [];
+    message.attachments = [];
+    message.sticker_items = [];
+  }
+  return { body: messages };
 });
