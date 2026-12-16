@@ -2086,7 +2086,7 @@
   {
     "name": "send-timestamps",
     "description": "Turns a time typed between backticks, like `18:30`, into a timestamp everyone sees in their own time zone.",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "author": "V, GGTyler, Grzesiek11",
     "platform": "desktop",
     "original_authors": [
@@ -2108,7 +2108,7 @@
       "time"
     ],
     "format": "js",
-    "sha256": "58984c261b71566d708c598103616ad37af52190a87ad969b0d38841fcc75a69"
+    "sha256": "6259b0c8709a0b51e9bdf6952cfb5fe2b7c60611fda90ed4747afcfd72325cce"
   },
   {
     "name": "server-info",
@@ -3009,7 +3009,7 @@
   {
     "name": "write-upper-case",
     "description": "Starts your messages, and optionally every sentence, with a capital letter.",
-    "version": "0.1.2",
+    "version": "0.1.3",
     "author": "Samwich, krystalskullofficial",
     "platform": "desktop",
     "original_authors": [
@@ -3027,6 +3027,6 @@
       "text"
     ],
     "format": "js",
-    "sha256": "052b8d205e1e52a5fcee2c0356eb810d153f5128bae1e100e09a3560bbdabdb5"
+    "sha256": "ff24375214a77ec9e731a8ec9ad1c533e905c59cf32a6f9ee4728a72c14d0a6a"
   }
 ]
