@@ -1,10 +1,10 @@
 // @description Shows a notification whenever someone you choose sends a message.
-// @version 0.1.2
+// @version 0.1.3
 // @author cassie, mochie
 // @original-authors cassie (280411966126948353), mochie (1043599230247374869)
 // @platform desktop
 // @tags notifications
-// @permissions gateway discord
+// @permissions gateway
 // @ts-check
 
 /*

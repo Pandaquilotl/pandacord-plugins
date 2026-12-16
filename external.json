@@ -109,7 +109,7 @@
   {
     "name": "better-invites",
     "description": "Shows who made a server invite, when it runs out and how big the server is.",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "author": "i am me, thororen",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -128,7 +128,7 @@
       "servers"
     ],
     "format": "js",
-    "sha256": "662daf50e4a51b9fe2ecc4251255a40b6db1c44e0ec2bb2a0c270eb8e39e10cc"
+    "sha256": "c34bdb67b9c2215123693e3332404c81713c3f90100cd93e52136d25e4275956"
   },
   {
     "name": "better-mutual-servers",
@@ -380,7 +380,7 @@
   {
     "name": "copy-emoji-markdown",
     "description": "Copies the custom emojis in a message as text you can paste into your own.",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "author": "Happy enderman, Vishnya",
     "platform": "desktop",
     "original_authors": [
@@ -398,12 +398,12 @@
       "emojis"
     ],
     "format": "js",
-    "sha256": "13df1f4969cf3d6171e0152376409cff2cb19ccfdc25fc8c15a92b20253e28b2"
+    "sha256": "ebfda3c323315d9a720f14f9418400d68353a72ba8cf975a8d7fa77263b83d04"
   },
   {
     "name": "copy-file-contents",
     "description": "Copies the text inside an attached text file.",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "author": "Obsidian, Nuckyz",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -422,7 +422,7 @@
       "text"
     ],
     "format": "js",
-    "sha256": "0531b40931cd77bfe46ffb91ce72395824fdff8751657a002c7865b3d2e7fd28"
+    "sha256": "35950b3542ffd0dc005aba998e8d0ac52fe9ad843f51ec678b0c9720cbd81b79"
   },
   {
     "name": "copy-profile-colors",
@@ -539,7 +539,7 @@
   {
     "name": "custom-user-colors",
     "description": "Gives people a color you choose, for their name and messages.",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "author": "mochie",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -554,7 +554,7 @@
       "chat"
     ],
     "format": "js",
-    "sha256": "50dda34cb5d2749fe02ae86dcd618e9bcf6855dd75fe81f128c87a05c09dea35"
+    "sha256": "e6aababd5f46e87d4d976bba651473bae15cacf6fcb51f1ed343cc17b5146e33"
   },
   {
     "name": "dearrow",
@@ -627,7 +627,7 @@
   {
     "name": "download-all-attachments",
     "description": "Opens every file attached to a message in your browser, to save them in one go.",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "author": "dhopcs, sprxsheep",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -646,7 +646,7 @@
       "media"
     ],
     "format": "js",
-    "sha256": "2bf23fc54553c1aee4c2c1e87014dbb133a48f2ffdc9e760d7c6ccffd81cdf09"
+    "sha256": "199c7463492928577c2246fc5f30c2f79bff01e9188e83759adc2f848493ea7e"
   },
   {
     "name": "duplicate-category",
@@ -692,7 +692,7 @@
   {
     "name": "find-reply",
     "description": "Jumps from a message to the replies it got.",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "author": "newwares",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -706,7 +706,7 @@
       "chat"
     ],
     "format": "js",
-    "sha256": "74a1f1ab29b16a77fcf553ca9b7836deb001000505adc660c023f83d1269520a"
+    "sha256": "0798ca2826c4cd22b95d613b552b2d7a0d60619dfea63e11b3f77a901fa4ae96"
   },
   {
     "name": "font-loader",
@@ -774,7 +774,7 @@
   {
     "name": "friend-tags",
     "description": "Puts tags of your own next to people, and lists who has one with /tagged.",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "author": "Samwich",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -789,7 +789,7 @@
       "commands"
     ],
     "format": "js",
-    "sha256": "0ec37a83c539a4967c19b284dcbe6ed86dc604c0417fb1cc19b0c67804acce1f"
+    "sha256": "cf43bbed7ef784fa64496b85e73e773944a52842949025b9bacb6c64f10a47bd"
   },
   {
     "name": "friendship-ranks",
@@ -909,7 +909,7 @@
   {
     "name": "google-that",
     "description": "Adds /google, which sends a Google search link for whatever you type.",
-    "version": "0.1.2",
+    "version": "0.1.3",
     "author": "Samwich, krystalskullofficial",
     "platform": "desktop",
     "original_authors": [
@@ -927,7 +927,7 @@
       "commands"
     ],
     "format": "js",
-    "sha256": "dd1e0406e1e0394872d99d6c7e44e88e7cc8d9288c719487e6514cfa4299112a"
+    "sha256": "6d857cd252d5cd42b726914d89c6a3183e00cca1cc42a8cd9a801e581f5f7d83"
   },
   {
     "name": "guild-picker-dumper",
@@ -1218,7 +1218,7 @@
   {
     "name": "last-active",
     "description": "Jumps to the last message you or someone else sent in a channel.",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "author": "Crxa",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -1232,7 +1232,7 @@
       "chat"
     ],
     "format": "js",
-    "sha256": "6a5d9fa97cef79fcade379a936ee8dcaba2f59d18fdab9d8837e30430027542a"
+    "sha256": "69f94e0d495ee84c3459d2c49de106bbc7486fc01077723d0e09f939aaea0ebf"
   },
   {
     "name": "member-count",
@@ -1373,7 +1373,7 @@
   {
     "name": "message-notifier",
     "description": "Shows a notification whenever someone you choose sends a message.",
-    "version": "0.1.2",
+    "version": "0.1.3",
     "author": "cassie, mochie",
     "platform": "desktop",
     "original_authors": [
@@ -1390,7 +1390,7 @@
       "notifications"
     ],
     "format": "js",
-    "sha256": "5e5742e84722cd2453c6c1c7f2b06101107b934376b7f54f93d239944b216008"
+    "sha256": "3d90eb0c2ba232d0012d0398cc289214d61a162ec136e7b31f2e02af146a4ee3"
   },
   {
     "name": "message-translate",
@@ -1415,7 +1415,7 @@
   {
     "name": "more-commands",
     "description": "Adds kaomoji commands such as /lenny, /smug and /happy.",
-    "version": "0.1.2",
+    "version": "0.1.3",
     "author": "ArjixWasTaken, Amy, Samu, zyqunix, Shady Goat, thororen, Korbo, verticalsync., Samwich, Fafa, Jacob.Tm, voidbbg",
     "platform": "desktop",
     "original_authors": [
@@ -1474,7 +1474,7 @@
       "fun"
     ],
     "format": "js",
-    "sha256": "b7cba8d83ead5584b4d4152bbbed2947b2e0eae148da3eba5bc861da770b6dd4"
+    "sha256": "1a54f003369f91c3a7472b49c5a4280fe2b8e116bec82839187aaeb2bd2c1ca5"
   },
   {
     "name": "more-user-tags",
@@ -1898,7 +1898,7 @@
   {
     "name": "replace-google-search",
     "description": "Looks up the text of a message on the search engine you pick.",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "author": "Moxxie, Ethan",
     "platform": "desktop",
     "original_authors": [
@@ -1916,7 +1916,7 @@
       "search"
     ],
     "format": "js",
-    "sha256": "fab7c57236ae92711ed4a35d227c89310bc5356094725852ff3dfd46472eb5c0"
+    "sha256": "35d3ce84bbb4385fc2ae80fdf2f66f38f2b89c5955f06c9e1afce95f5c28ea78"
   },
   {
     "name": "reply-timestamp",
@@ -1941,7 +1941,7 @@
   {
     "name": "reveal-all-spoilers",
     "description": "Shows a message with all of its spoilers revealed.",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "author": "whqwert",
     "platform": "desktop",
     "original_authors": [
@@ -1954,12 +1954,12 @@
       "chat"
     ],
     "format": "js",
-    "sha256": "656a31f0bda4c90fb0c36ce0ba9e4b0705fe026261d9877ce63f03a39c948be1"
+    "sha256": "de412f140a0082494bd8e3c3e542c30a17e1d48910a7b1a13fc92db398d970a8"
   },
   {
     "name": "reverse-image-search",
     "description": "Looks up an image from a message on Google Lens, TinEye, SauceNAO and others.",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "author": "V, Nuckyz",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -1979,12 +1979,12 @@
       "search"
     ],
     "format": "js",
-    "sha256": "f36471fcecfa3e288103b81dc1afcca5a93488437e3d2190ba0f825d05232ab9"
+    "sha256": "f7da8839e655537904938ad2498517cfdb37931bc2a9ddcb4df5aed66d627f03"
   },
   {
     "name": "review-db",
     "description": "Reads the reviews people left about someone on ReviewDB.",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "author": "mantikafasi, V",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -2002,7 +2002,7 @@
       "profiles"
     ],
     "format": "js",
-    "sha256": "cc79f0e8bd50cb5d34a3fc28a8b83065e4ff85992763dbd84921828c319e8038"
+    "sha256": "f4891e25f971ca4fb6852cdc7fb653b73e70eb0600eb16e34e7c62ce397e4520"
   },
   {
     "name": "rich-magnet-links",
@@ -2179,7 +2179,7 @@
   {
     "name": "show-connections",
     "description": "Lists the accounts someone linked to their profile, with links to them.",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "author": "TheKodeToad",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -2193,7 +2193,7 @@
       "profiles"
     ],
     "format": "js",
-    "sha256": "d7787be4b6a16c01f0a32ab1966ee9ec119c6a1c7476d88b933b4dd07f5ab1bf"
+    "sha256": "28735d6f5cb507e3bb17890718aa237eae2bc1fce9d8b62c170c2bf6326a09d4"
   },
   {
     "name": "show-hidden-channels",
@@ -2540,7 +2540,7 @@
   {
     "name": "timezones",
     "description": "Shows people's local time next to their name in chat, once you set their time zone.",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "author": "Syncxv, creations",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -2560,7 +2560,7 @@
       "profiles"
     ],
     "format": "js",
-    "sha256": "508954cd221451194c7cb445a3e184852284a0e50f566b7431f0af2aacb8fb7b"
+    "sha256": "012e120b1f94cbf3bd07fc8551c4748f4e5778a7ea1dd806798ea7cbe55de370"
   },
   {
     "name": "tone-indicators",
@@ -2676,7 +2676,7 @@
   {
     "name": "unsuppress-embeds",
     "description": "Brings back the embeds someone removed from a message, where you are allowed to.",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "author": "rad, HypedDomi",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -2694,7 +2694,7 @@
       "chat"
     ],
     "format": "js",
-    "sha256": "81d292d8ce7c6612e02e274c31a40894714b2b3083a053642e5f078336701baa"
+    "sha256": "64f37c57255323a966a0a16f9781cabf6d89a0335a0ab4a4c1623eb45f7b37d6"
   },
   {
     "name": "user-messages-pronouns",
@@ -2859,7 +2859,7 @@
   {
     "name": "voice-download",
     "description": "Adds a download option to voice messages.",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "author": "puv",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -2874,7 +2874,7 @@
       "media"
     ],
     "format": "js",
-    "sha256": "f547ffc9855763244f76e1a39e327202ac0ab62b4f39c7b3b3502ed312c02c42"
+    "sha256": "523483c53d58f930722e9fd59f59fdb7d680a8c4123efc487c4d20310a0f0ec5"
   },
   {
     "name": "voice-join-messages",
@@ -2949,7 +2949,7 @@
   {
     "name": "who-reacted",
     "description": "Lists everyone who reacted to a message.",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "author": "V, Kanna, newwares, paige, BioTomateDE",
     "platform": "desktop",
     "warning": "Experimental, not tested on live Discord yet.",
@@ -2980,7 +2980,7 @@
       "emojis"
     ],
     "format": "js",
-    "sha256": "9fcb611716e9133427eb86cdba9c246f1b0c2bb0965be28844f9cf8f6cc2e981"
+    "sha256": "99f10500884d4264bcd412eca61b8ac7064b77562bb14de2cac2c869535cff0f"
   },
   {
     "name": "whos-watching",

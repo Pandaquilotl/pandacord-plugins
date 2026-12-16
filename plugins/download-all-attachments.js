@@ -1,11 +1,10 @@
 // @description Opens every file attached to a message in your browser, to save them in one go.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
+// @version 0.1.1
 // @author dhopcs, sprxsheep
 // @original-authors dhopcs (206309860038410240), sprxsheep (130964561900732416)
 // @platform desktop
 // @tags chat, media
-// @permissions messages
 // @ts-check
 
 /*

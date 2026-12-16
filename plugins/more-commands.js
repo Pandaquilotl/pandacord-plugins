@@ -1,10 +1,9 @@
 // @description Adds kaomoji commands such as /lenny, /smug and /happy.
-// @version 0.1.2
+// @version 0.1.3
 // @author ArjixWasTaken, Amy, Samu, zyqunix, Shady Goat, thororen, Korbo, verticalsync., Samwich, Fafa, Jacob.Tm, voidbbg
 // @original-authors ArjixWasTaken (674710789138939916), Amy (603229858612510720), Samu (702973430449832038), zyqunix (1201415921802170388), Shady Goat (376079696489742338), thororen (848339671629299742), Korbo (455856406420258827), verticalsync. (1207087393929171095), Samwich (976176454511509554), Fafa (428188716641812481), Jacob.Tm (302872992097107991), voidbbg (117126234588184582)
 // @platform desktop
 // @tags chat, commands, fun
-// @permissions messages
 // @ts-check
 
 /*

@@ -1,10 +1,9 @@
 // @description Shows a message with all of its spoilers revealed.
-// @version 0.1.0
+// @version 0.1.1
 // @author whqwert
 // @original-authors whqwert (586239091520176128)
 // @platform desktop
 // @tags chat
-// @permissions messages
 // @ts-check
 
 /*

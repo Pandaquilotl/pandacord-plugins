@@ -1,11 +1,11 @@
 // @description Shows who made a server invite, when it runs out and how big the server is.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.1
+// @version 0.1.2
 // @author i am me, thororen
 // @original-authors i am me (984392761929256980), thororen (848339671629299742)
 // @platform desktop
 // @tags chat, servers
-// @permissions messages discord
+// @permissions discord
 // @ts-check
 
 /*

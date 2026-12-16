@@ -1,11 +1,11 @@
 // @description Looks up an image from a message on Google Lens, TinEye, SauceNAO and others.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.1
+// @version 0.1.2
 // @author V, Nuckyz
 // @original-authors V (343383572805058560), Nuckyz (235834946571337729)
 // @platform desktop
 // @tags chat, media, search
-// @permissions messages http
+// @permissions http
 // @ts-check
 
 /*

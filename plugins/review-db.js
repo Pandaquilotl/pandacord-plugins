@@ -1,11 +1,11 @@
 // @description Reads the reviews people left about someone on ReviewDB.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.1
+// @version 0.1.2
 // @author mantikafasi, V
 // @original-authors mantikafasi (287555395151593473), V (343383572805058560)
 // @platform desktop
 // @tags profiles
-// @permissions messages http
+// @permissions http
 // @ts-check
 
 /*
