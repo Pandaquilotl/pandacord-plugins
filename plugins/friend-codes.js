@@ -1,4 +1,4 @@
-// @description Adds /friendcode to create, list and revoke friend invite links, so people can add you without your username.
+// @description Adds /friendcode to create, list and revoke all of your friend invite links, so people can add you without your username.
 // @warning Experimental, not tested on live Discord yet.
 // @version 0.1.3
 // @author HypedDomi
@@ -29,18 +29,17 @@ const link = (code) => `https://discord.gg/${code}`;
 
 phoenix.commands.register({
   name: "friendcode",
-  description: "Create, list or revoke friend invite links",
+  description: "Create, list or revoke all of your friend invite links",
   options: [
     {
       name: "action",
       description: "What to do",
       required: true,
-      choices: ["create", "list", "revoke"].map((name) => ({ name, value: name })),
+      choices: ["create", "list", "revoke-all"].map((name) => ({ name, value: name })),
     },
-    { name: "code", description: "The invite to revoke" },
   ],
   async execute(args, ctx) {
-    const [action, code] = args.trim().split(/\s+/);
+    const action = args.trim();
     try {
       if (action === "create") {
         const response = await phoenix.discord.post("/users/@me/invites", {});
@@ -58,12 +57,13 @@ phoenix.commands.register({
             ? "You have no friend invites"
             : invites.map((invite) => `${link(invite.code)} (used ${invite.uses ?? 0} times)`).join("\n"),
         );
-      } else if (action === "revoke" && code) {
-        const response = await phoenix.discord.delete(`/users/@me/invites/${encodeURIComponent(code.replace(/^.*\//, ""))}`);
+      } else if (action === "revoke-all") {
+        // Discord answers 404 to deleting a single friend invite; only clearing them all works.
+        const response = await phoenix.discord.delete("/users/@me/invites");
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
-        ctx.reply("Revoked that friend invite");
+        ctx.reply("Revoked all your friend invites");
       } else {
-        ctx.reply("Use /friendcode create, /friendcode list or /friendcode revoke <code>");
+        ctx.reply("Use /friendcode create, /friendcode list or /friendcode revoke-all");
       }
     } catch (error) {
       ctx.reply(`Friend invites failed: ${error instanceof Error ? error.message : String(error)}`);
