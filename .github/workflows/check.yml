@@ -1,0 +1,22 @@
+name: check
+# Rebuilds external.json for every pull request. It fails on a permission
+# Pandacord does not know, and when external.json was not rebuilt after a plugin
+# changed, which would make Pandacord refuse the download.
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 scripts/release.py
+      - run: git diff --exit-code --stat || { echo "::error::Run python scripts/release.py and commit external.json"; exit 1; }
+      - name: Plugins parse
+        run: for file in plugins/*.js; do node -e 'new Function("phoenix", require("fs").readFileSync(process.argv[1], "utf8"))' "$file" || { echo "::error file=$file::does not parse"; exit 1; }; done
