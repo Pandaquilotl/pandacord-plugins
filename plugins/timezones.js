@@ -1,11 +1,10 @@
 // @description Shows people's local time next to their name in chat, once you set their time zone.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
+// @version 0.1.1
 // @author Syncxv, creations
 // @original-authors Syncxv (549244932213309442), creations (209830981060788225)
 // @platform desktop
 // @tags chat, time, profiles
-// @permissions messages
 // @ts-check
 
 /*

@@ -1,11 +1,11 @@
 // @description Jumps to the last message you or someone else sent in a channel.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.1
+// @version 0.1.2
 // @author Crxa
 // @original-authors Crxa (711604934201704469)
 // @platform desktop
 // @tags chat
-// @permissions gateway messages discord
+// @permissions gateway discord
 // @ts-check
 
 /*

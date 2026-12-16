@@ -1,11 +1,11 @@
 // @description Brings back the embeds someone removed from a message, where you are allowed to.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.1
+// @version 0.1.2
 // @author rad, HypedDomi
 // @original-authors rad (610945092504780823), HypedDomi (354191516979429376)
 // @platform desktop
 // @tags chat
-// @permissions messages discord
+// @permissions discord
 // @ts-check
 
 /*

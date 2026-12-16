@@ -1,11 +1,11 @@
 // @description Jumps from a message to the replies it got.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.1
+// @version 0.1.2
 // @author newwares
 // @original-authors newwares (421405303951851520)
 // @platform desktop
 // @tags chat
-// @permissions gateway messages discord
+// @permissions gateway discord
 // @ts-check
 
 /*

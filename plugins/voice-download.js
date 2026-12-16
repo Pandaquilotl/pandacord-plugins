@@ -1,11 +1,10 @@
 // @description Adds a download option to voice messages.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
+// @version 0.1.1
 // @author puv
 // @original-authors puv (469441552251355137)
 // @platform desktop
 // @tags chat, media
-// @permissions messages
 // @ts-check
 
 /*

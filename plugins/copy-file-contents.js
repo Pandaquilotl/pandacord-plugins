@@ -1,11 +1,11 @@
 // @description Copies the text inside an attached text file.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.1
+// @version 0.1.2
 // @author Obsidian, Nuckyz
 // @original-authors Obsidian (683171006717755446), Nuckyz (235834946571337729)
 // @platform desktop
 // @tags chat, text
-// @permissions messages http
+// @permissions http
 // @ts-check
 
 /*

@@ -1,10 +1,9 @@
 // @description Copies the custom emojis in a message as text you can paste into your own.
-// @version 0.1.0
+// @version 0.1.1
 // @author Happy enderman, Vishnya
 // @original-authors Happy enderman (1083437693347827764), Vishnya (282541644484575233)
 // @platform desktop
 // @tags chat, emojis
-// @permissions messages
 // @ts-check
 
 /*

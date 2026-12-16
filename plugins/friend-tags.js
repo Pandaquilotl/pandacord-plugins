@@ -1,11 +1,10 @@
 // @description Puts tags of your own next to people, and lists who has one with /tagged.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
+// @version 0.1.1
 // @author Samwich
 // @original-authors Samwich (976176454511509554)
 // @platform desktop
 // @tags friends, commands
-// @permissions messages
 // @ts-check
 
 /*

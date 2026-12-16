@@ -1,10 +1,9 @@
 // @description Adds /google, which sends a Google search link for whatever you type.
-// @version 0.1.2
+// @version 0.1.3
 // @author Samwich, krystalskullofficial
 // @original-authors Samwich (976176454511509554), krystalskullofficial (929208515883569182)
 // @platform desktop
 // @tags chat, commands
-// @permissions messages
 // @ts-check
 
 /*
