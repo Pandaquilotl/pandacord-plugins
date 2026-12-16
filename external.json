@@ -299,7 +299,7 @@
   {
     "name": "client-side-block",
     "description": "Hides messages from people you choose, on this device only, without blocking them on Discord.",
-    "version": "0.1.2",
+    "version": "0.1.3",
     "author": "Samwich, KamiRu",
     "platform": "desktop",
     "original_authors": [
@@ -317,7 +317,7 @@
       "chat"
     ],
     "format": "js",
-    "sha256": "d527a312ddd205e082cc851a160e8a982e64ddcec3debcdebfe1a0c4d43ef0f9"
+    "sha256": "0201f7d88548d5ea4a9c827c0e945eca9d44c533f4790cc43d891d0f6363fc5b"
   },
   {
     "name": "client-theme",
