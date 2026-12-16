@@ -1,5 +1,5 @@
 // @description Adds /google, which sends a Google search link for whatever you type.
-// @version 0.1.3
+// @version 0.1.4
 // @author Samwich, krystalskullofficial
 // @original-authors Samwich (976176454511509554), krystalskullofficial (929208515883569182)
 // @platform desktop
@@ -25,6 +25,7 @@
 phoenix.commands.register({
   name: "google",
   description: "Sends a Google search link for what you type",
+  options: [{ name: "search", description: "What to search for", required: true }],
   execute(args, ctx) {
     const query = args.trim();
     if (!query) {
