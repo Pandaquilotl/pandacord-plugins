@@ -1,6 +1,6 @@
 // @description Adds /friendcode to create, list and revoke friend invite links, so people can add you without your username.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.2
+// @version 0.1.3
 // @author HypedDomi
 // @original-authors HypedDomi (354191516979429376)
 // @platform desktop
@@ -29,7 +29,16 @@ const link = (code) => `https://discord.gg/${code}`;
 
 phoenix.commands.register({
   name: "friendcode",
-  description: "Friend invite links: create, list or revoke <code>",
+  description: "Create, list or revoke friend invite links",
+  options: [
+    {
+      name: "action",
+      description: "What to do",
+      required: true,
+      choices: ["create", "list", "revoke"].map((name) => ({ name, value: name })),
+    },
+    { name: "code", description: "The invite to revoke" },
+  ],
   async execute(args, ctx) {
     const [action, code] = args.trim().split(/\s+/);
     try {
