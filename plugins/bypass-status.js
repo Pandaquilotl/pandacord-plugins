@@ -1,11 +1,11 @@
 // @description Still tells you about chosen people, channels and servers while you are on Do Not Disturb.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.1
+// @version 0.1.2
 // @author Inbestigator
 // @original-authors Inbestigator (761777382041714690)
 // @platform desktop
 // @tags notifications
-// @permissions gateway, discord
+// @permissions gateway discord
 // @ts-check
 
 /*

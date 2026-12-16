@@ -1,11 +1,11 @@
 // @description Lists the servers you share with someone, with their nickname, roles and join date there.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
+// @version 0.1.1
 // @author Z1xus
 // @original-authors Z1xus (377450600797044746)
 // @platform desktop
 // @tags profiles, servers
-// @permissions gateway, discord
+// @permissions gateway discord
 // @ts-check
 
 /*

@@ -1,11 +1,11 @@
 // @description Lists everyone who reacted to a message.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
+// @version 0.1.1
 // @author V, Kanna, newwares, paige, BioTomateDE
 // @original-authors V (343383572805058560), Kanna (317728561106518019), newwares (421405303951851520), paige (1375697625864601650), BioTomateDE (1383525574508679228)
 // @platform desktop
 // @tags chat, emojis
-// @permissions messages, discord
+// @permissions messages discord
 // @ts-check
 
 /*

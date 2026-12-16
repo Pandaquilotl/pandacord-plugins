@@ -1,11 +1,11 @@
 // @description Shows the embed of a link that was sent without one, only for you.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
+// @version 0.1.1
 // @author Suffocate
 // @original-authors Suffocate (772601756776923187)
 // @platform desktop
 // @tags chat
-// @permissions messages, discord
+// @permissions messages discord
 // @ts-check
 
 /*

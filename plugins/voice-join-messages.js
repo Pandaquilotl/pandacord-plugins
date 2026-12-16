@@ -1,11 +1,11 @@
 // @description Tells you when a friend goes into a voice channel.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.1
+// @version 0.1.2
 // @author Sqaaakoi, thororen
 // @original-authors Sqaaakoi (259558259491340288), thororen (848339671629299742)
 // @platform desktop
 // @tags voice, friends, notifications
-// @permissions gateway, discord
+// @permissions gateway discord
 // @ts-check
 
 /*

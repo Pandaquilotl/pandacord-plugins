@@ -1,11 +1,11 @@
 // @description Lists the DMs in which you have not answered yet, with /ghosted.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
+// @version 0.1.1
 // @author Vei, sadan, justjxke, i am me
 // @original-authors Vei (239414094799699968), sadan (521819891141967883), justjxke (852558183087472640), i am me (984392761929256980)
 // @platform desktop
 // @tags friends, commands
-// @permissions gateway, discord
+// @permissions gateway discord
 // @ts-check
 
 /*

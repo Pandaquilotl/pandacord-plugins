@@ -1,11 +1,11 @@
 // @description Shows what someone may do in a channel, and which roles allow it, with /permissions.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.1
+// @version 0.1.2
 // @author Nuckyz, V
 // @original-authors Nuckyz (235834946571337729), V (343383572805058560)
 // @platform desktop
 // @tags servers, commands
-// @permissions gateway, discord
+// @permissions gateway discord
 // @ts-check
 
 /*

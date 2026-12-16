@@ -6,6 +6,9 @@ the plugin a port follows, with their Discord user ids where known. The index li
 Pandacord checks before it installs the plugin. Attach external.json and the plugin files to a
 GitHub release, then Pandacord reads them from the latest release.
 
+`// @permissions` names are separated by spaces. Pandacord does not start a plugin with a name it
+does not know, commas included, so a line like that stops the script.
+
     python scripts/release.py
 """
 
@@ -17,6 +20,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CREDIT = re.compile(r"^(.+?)(?: \((\d{17,20})\))?$")
 HEADER = re.compile(r"^//\s*@([\w-]+)\s*(.*)$")
+PERMISSIONS = {
+    "gateway", "rewrite", "gateway-send", "discord", "discord-read", "discord-write", "http",
+    "messages", "hooks", "native",
+}
 
 index = []
 for path in sorted((ROOT / "plugins").iterdir()):
@@ -28,6 +35,9 @@ for path in sorted((ROOT / "plugins").iterdir()):
             found = HEADER.match(line)
             if found:
                 header.setdefault(found[1], found[2].strip())
+        unknown = [name for name in header.get("permissions", "").split() if name not in PERMISSIONS]
+        if unknown:
+            raise SystemExit(f"{path.name}: unknown @permissions {' '.join(unknown)} (separate names with spaces)")
     entry = {"name": path.stem, "description": header.get("description", "")}
     for key in ("version", "author", "platform", "warning"):
         if header.get(key):

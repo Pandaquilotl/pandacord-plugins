@@ -1,11 +1,11 @@
 // @description Turns @someone in your message into a mention of a random person who talked in the channel.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.1
+// @version 0.1.2
 // @author Joona
 // @original-authors Joona (297410829589020673)
 // @platform desktop
 // @tags chat, fun
-// @permissions messages, gateway, discord
+// @permissions messages gateway discord
 // @ts-check
 
 /*

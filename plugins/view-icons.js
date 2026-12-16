@@ -1,11 +1,11 @@
 // @description Opens avatars, banners and server icons in full size.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
+// @version 0.1.1
 // @author V, TheKodeToad, Nuckyz, verticalsync.
 // @original-authors V (343383572805058560), TheKodeToad (706152404072267788), Nuckyz (235834946571337729), verticalsync. (1207087393929171095)
 // @platform desktop
 // @tags media, profiles, servers
-// @permissions gateway, discord
+// @permissions gateway discord
 // @ts-check
 
 /*

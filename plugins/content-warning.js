@@ -1,11 +1,11 @@
 // @description Covers messages that contain words you choose. Click one to read it.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.2
+// @version 0.1.3
 // @author camila314
 // @original-authors camila314 (738592270617542716)
 // @platform desktop
 // @tags chat, privacy
-// @permissions gateway, discord
+// @permissions gateway discord
 // @ts-check
 
 /*

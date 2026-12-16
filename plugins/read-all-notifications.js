@@ -1,11 +1,11 @@
 // @description Adds a button under Home that marks every server as read.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
+// @version 0.1.1
 // @author kemo
 // @original-authors kemo (715746190813298788)
 // @platform desktop
 // @tags servers, notifications
-// @permissions gateway, discord
+// @permissions gateway discord
 // @ts-check
 
 /*

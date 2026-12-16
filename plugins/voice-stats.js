@@ -1,11 +1,11 @@
 // @description Counts how long you spent in voice with each person, shown with /voicestats.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.1
+// @version 0.1.2
 // @author Moowi
 // @original-authors Moowi (246128594756173824)
 // @platform desktop
 // @tags voice, friends, commands
-// @permissions gateway, discord
+// @permissions gateway discord
 // @ts-check
 
 /*

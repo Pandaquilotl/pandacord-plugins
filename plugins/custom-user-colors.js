@@ -1,11 +1,11 @@
 // @description Gives people a color you choose, for their name and messages.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
+// @version 0.1.1
 // @author mochie
 // @original-authors mochie (1043599230247374869)
 // @platform desktop
 // @tags appearance, chat
-// @permissions gateway, messages
+// @permissions gateway messages
 // @ts-check
 
 /*

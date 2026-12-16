@@ -1,11 +1,11 @@
 // @description Marks channels and DMs in which someone is typing.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.1
+// @version 0.1.2
 // @author Nuckyz, fawn, Sqaaakoi
 // @original-authors Nuckyz (235834946571337729), fawn (336678828233588736), Sqaaakoi (259558259491340288)
 // @platform desktop
 // @tags chat
-// @permissions gateway, discord
+// @permissions gateway discord
 // @ts-check
 
 /*
