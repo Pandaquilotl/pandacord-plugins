@@ -1,11 +1,11 @@
 // @description Mutes servers as you join them, and sets their other notification settings.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
+// @version 0.1.1
 // @author Glitchy, Nuckyz, carince, Mopi, GabiRP
 // @original-authors Glitchy (269567451199569920), Nuckyz (235834946571337729), carince (818323528755314698), Mopi (1022189106614243350), GabiRP (507955112027750401)
 // @platform desktop
 // @tags servers, notifications
-// @permissions gateway, discord
+// @permissions gateway discord
 // @ts-check
 
 /*

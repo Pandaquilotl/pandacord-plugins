@@ -1,10 +1,10 @@
 // @description Looks up the text of a message on the search engine you pick.
-// @version 0.1.0
+// @version 0.1.1
 // @author Moxxie, Ethan
 // @original-authors Moxxie (712653921692155965), Ethan (721717126523781240)
 // @platform desktop
 // @tags chat, search
-// @permissions messages, http
+// @permissions messages http
 // @ts-check
 
 /*

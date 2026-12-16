@@ -1,11 +1,11 @@
 // @description Copies a category with all of its channels and permissions.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
+// @version 0.1.1
 // @author lethied
 // @original-authors lethied (892246841016590386)
 // @platform desktop
 // @tags servers
-// @permissions gateway, discord
+// @permissions gateway discord
 // @ts-check
 
 /*

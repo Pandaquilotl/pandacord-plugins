@@ -1,11 +1,11 @@
 // @description Hides messages that contain words you choose.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.2
+// @version 0.1.3
 // @author catcraft, secp192k1
 // @original-authors catcraft (290162449213292546), secp192k1 (477497542205243392)
 // @platform desktop
 // @tags chat, privacy
-// @permissions gateway, discord
+// @permissions gateway discord
 // @ts-check
 
 /*

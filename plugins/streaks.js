@@ -1,11 +1,11 @@
 // @description Counts the days in a row you and a friend wrote each other, next to their name.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.1
+// @version 0.1.2
 // @author Moowi, thororen
 // @original-authors Moowi (246128594756173824), thororen (848339671629299742)
 // @platform desktop
 // @tags friends, fun
-// @permissions gateway, discord
+// @permissions gateway discord
 // @ts-check
 
 /*

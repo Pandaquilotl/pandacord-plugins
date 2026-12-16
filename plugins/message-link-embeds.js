@@ -1,11 +1,11 @@
 // @description Shows a preview of the linked message under messages that link to one.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.2
+// @version 0.1.3
 // @author sunnie, V, RyanCaoDev
 // @original-authors sunnie (406028027768733696), V (343383572805058560), RyanCaoDev (952235800110694471)
 // @platform desktop
 // @tags chat, links
-// @permissions gateway, discord
+// @permissions gateway discord
 // @ts-check
 
 /*

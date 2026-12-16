@@ -1,11 +1,11 @@
 // @description Hides stickers you block from new messages.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
+// @version 0.1.1
 // @author Samwich
 // @original-authors Samwich (976176454511509554)
 // @platform desktop
 // @tags chat, emojis
-// @permissions gateway, messages
+// @permissions gateway messages
 // @ts-check
 
 /*

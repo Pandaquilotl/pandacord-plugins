@@ -1,11 +1,11 @@
 // @description Shows how many members a server has, and how many are online, when you point at it.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
+// @version 0.1.1
 // @author V, Commandtechno, Apexo
 // @original-authors V (343383572805058560), Commandtechno (296776625432035328), Apexo (228548952687902720)
 // @platform desktop
 // @tags servers
-// @permissions gateway, discord
+// @permissions gateway discord
 // @ts-check
 
 /*

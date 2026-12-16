@@ -1,11 +1,11 @@
 // @description Stops calls from people you choose from ringing. The call stays there to join.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.1
+// @version 0.1.2
 // @author TheArmagan, thororen
 // @original-authors TheArmagan (707309693449535599), thororen (848339671629299742)
 // @platform desktop
 // @tags voice, privacy
-// @permissions gateway, discord
+// @permissions gateway discord
 // @ts-check
 
 /*

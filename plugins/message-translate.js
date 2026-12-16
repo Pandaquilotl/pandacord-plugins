@@ -1,11 +1,11 @@
 // @description Translates new messages by itself in the channels you turn it on for. Uses Google Translate.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.1
+// @version 0.1.2
 // @author creations
 // @original-authors creations (209830981060788225)
 // @platform desktop
 // @tags chat, text
-// @permissions gateway, http, discord
+// @permissions gateway http discord
 // @ts-check
 
 /*

@@ -1,11 +1,11 @@
 // @description Lists the accounts someone linked to their profile, with links to them.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
+// @version 0.1.1
 // @author TheKodeToad
 // @original-authors TheKodeToad (706152404072267788)
 // @platform desktop
 // @tags profiles
-// @permissions messages, discord, http
+// @permissions messages discord http
 // @ts-check
 
 /*

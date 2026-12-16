@@ -1,11 +1,11 @@
 // @description Lists who is watching your stream, above your name at the bottom left.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.1
+// @version 0.1.2
 // @author fres, thororen
 // @original-authors fres (843448897737064448), thororen (848339671629299742)
 // @platform desktop
 // @tags voice, streaming
-// @permissions gateway, discord
+// @permissions gateway discord
 // @ts-check
 
 /*

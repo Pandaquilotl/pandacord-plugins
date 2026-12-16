@@ -1,11 +1,11 @@
 // @description Adds GitHub Repos to the message menu, which lists the public repositories of the person who wrote it.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.1
+// @version 0.1.2
 // @author talhakf, Panniku, Benjii
 // @original-authors talhakf (1140716160560676976), Panniku (703634705152606318), Benjii (463702169443368970)
 // @platform desktop
 // @tags developer, tools
-// @permissions discord, http
+// @permissions discord http
 // @ts-check
 
 /*

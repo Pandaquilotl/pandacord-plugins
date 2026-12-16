@@ -1,11 +1,11 @@
 // @description Jumps to the very first or the newest message of a channel.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
+// @version 0.1.1
 // @author Samwich, thororen
 // @original-authors Samwich (976176454511509554), thororen (848339671629299742)
 // @platform desktop
 // @tags chat
-// @permissions gateway, discord
+// @permissions gateway discord
 // @ts-check
 
 /*

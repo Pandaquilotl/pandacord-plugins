@@ -1,11 +1,11 @@
 // @description Lists a server's channels that you cannot open, with their topics. Their messages stay hidden.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
+// @version 0.1.1
 // @author BigDuck, Average React Enjoyer, D3SOX, V, Nuckyz, Nickyux, rini
 // @original-authors BigDuck (1024588272623681609), Average React Enjoyer (1004904120056029256), D3SOX (201052085641281538), V (343383572805058560), Nuckyz (235834946571337729), Nickyux (427146305651998721), rini
 // @platform desktop
 // @tags servers
-// @permissions gateway, discord
+// @permissions gateway discord
 // @ts-check
 
 /*

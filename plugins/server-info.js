@@ -1,11 +1,11 @@
 // @description Shows a server's age, owner, members, boosts and more from its menu.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
+// @version 0.1.1
 // @author V, Nuckyz
 // @original-authors V (343383572805058560), Nuckyz (235834946571337729)
 // @platform desktop
 // @tags servers
-// @permissions gateway, discord
+// @permissions gateway discord
 // @ts-check
 
 /*

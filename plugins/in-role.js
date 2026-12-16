@@ -1,11 +1,11 @@
 // @description Lists who has a role with the /inrole command.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.0
+// @version 0.1.1
 // @author nin0dev
 // @original-authors nin0dev (1395533040914141235)
 // @platform desktop
 // @tags servers, commands
-// @permissions gateway, discord
+// @permissions gateway discord
 // @ts-check
 
 /*

@@ -1,11 +1,11 @@
 // @description Shows how long you have been in a voice call, above your account at the bottom left.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.2
+// @version 0.1.3
 // @author V
 // @original-authors V (343383572805058560)
 // @platform desktop
 // @tags voice
-// @permissions gateway, discord
+// @permissions gateway discord
 // @ts-check
 
 /*

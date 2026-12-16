@@ -1,11 +1,11 @@
 // @description Cancels a friend request you sent from the menu of the person.
 // @warning Experimental, not tested on live Discord yet.
-// @version 0.1.1
+// @version 0.1.2
 // @author omaw
 // @original-authors omaw (1155026301791514655)
 // @platform desktop
 // @tags friends
-// @permissions gateway, discord
+// @permissions gateway discord
 // @ts-check
 
 /*
