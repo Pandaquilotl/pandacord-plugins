@@ -1,5 +1,5 @@
 // @description Turns a time typed between backticks, like `18:30`, into a timestamp everyone sees in their own time zone.
-// @version 0.1.1
+// @version 0.1.2
 // @author V, GGTyler, Grzesiek11
 // @original-authors V (343383572805058560), GGTyler (143117463788191746), Grzesiek11 (368475654662127616)
 // @platform desktop
@@ -34,8 +34,8 @@ function stamp(match, hour, minute, half) {
   if (hours > 23 || minutes > 59) return match;
   const at = new Date();
   at.setHours(hours, minutes, 0, 0);
-  // A time already past means tomorrow's.
-  if (at.getTime() < Date.now()) at.setDate(at.getDate() + 1);
+  // A time already past means tomorrow's. The current minute is not past yet.
+  if (at.getTime() + 60_000 <= Date.now()) at.setDate(at.getDate() + 1);
   return `<t:${Math.round(at.getTime() / 1000)}:t>`;
 }
 

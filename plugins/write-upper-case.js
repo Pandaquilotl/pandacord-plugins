@@ -1,5 +1,5 @@
 // @description Starts your messages, and optionally every sentence, with a capital letter.
-// @version 0.1.2
+// @version 0.1.3
 // @author Samwich, krystalskullofficial
 // @original-authors Samwich (976176454511509554), krystalskullofficial (929208515883569182)
 // @platform desktop
@@ -43,15 +43,23 @@ const settings = phoenix.settings.define({
   },
 });
 
+/** The capital of `letter`, or `letter` when its capital is more than one letter, like the SS of ß.
+ * @param {string} letter
+ */
+function capital(letter) {
+  const upper = letter.toUpperCase();
+  return upper.length === letter.length ? upper : letter;
+}
+
 phoenix.messages.onSend((text) => {
   let first = true;
   const out = mapPlain(text, (plain) => {
-    let result = plain.replace(/^(\s*)([a-z])/, (_all, space, letter) => {
+    let result = plain.replace(/^(\s*)(\p{Ll})/u, (_all, space, letter) => {
       if (!first) return _all;
-      return space + letter.toUpperCase();
+      return space + capital(letter);
     });
     if (settings.sentences) {
-      result = result.replace(/([.!?]\s+)([a-z])/g, (_all, end, letter) => end + letter.toUpperCase());
+      result = result.replace(/([.!?]\s+)(\p{Ll})/gu, (_all, end, letter) => end + capital(letter));
     }
     first = false;
     return result;
