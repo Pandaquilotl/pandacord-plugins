@@ -141,7 +141,7 @@ Pandacord adds this repository for you. To add it by hand: Settings, Plugin Cata
 
 These came with Sunbird, the project Pandacord is based on. They are written in Rust, compiled without changes to
 what they do, and licensed EUPL-1.2 (see `LICENSE-EUPL`). Their source is in
-[Pandacord's `plugins` folder](https://github.com/xBandaku/pandacord/tree/adb6fb6f6426fd4b3baf259cdb44a8299d76f5d5/plugins),
+[Pandacord's `plugins` folder](https://github.com/xBandaku/pandacord/tree/ca9a817678b88c568c68f2d3f0309f7f1e56fb8d/plugins),
 at the version they were built from. `crates/plugin-pack` there builds them.
 
 | Plugin | By |
@@ -150,6 +150,7 @@ at the version they were built from. `crates/plugin-pack` there builds them.
 | always-super | Vimjoyer |
 | bigger-stream-preview | amaanq |
 | blur-nsfw | toxin.zero |
+| collapse-channels | mynameistito |
 | ctrl-enter-send | Sunbird |
 | double-click-voice-channel | BitokuSH |
 | emoji-spam | vimjoyer |
@@ -170,10 +171,15 @@ at the version they were built from. `crates/plugin-pack` there builds them.
 | notification-volume | verstummter |
 | questify | Glitxh, based on Equicord's Questify by Etorix |
 | quick-delete | UX-ZERO, amaanq |
+| quick-mention | kemo, Zergiv2 |
+| read-all | acasamit, toxin.zero |
 | send-and-forget | amaanq |
 | session-notifier | andruhan123YT, based on Vencord's BetterSessions by amia |
 | spoiler-mode | cmdr-chara |
+| stream-codec-selector | xx8008 |
+| taptap | mantikafasi |
 | valid-user | yuax |
+| voice-indicator | Renan Giuliasse, amaanq |
 
 Plugins marked experimental in the catalog change what Discord sends or receives, and were only tested against
 a mock of the plugin API.

@@ -31,6 +31,7 @@ WASM_TAGS = {
     "always-super": "reactions",
     "bigger-stream-preview": "voice, media",
     "blur-nsfw": "media, privacy",
+    "collapse-channels": "appearance, shortcuts",
     "ctrl-enter-send": "chat",
     "double-click-voice-channel": "voice",
     "emoji-spam": "reactions, fun",
@@ -51,10 +52,15 @@ WASM_TAGS = {
     "notification-volume": "notifications",
     "questify": "notifications",
     "quick-delete": "chat",
+    "quick-mention": "chat",
+    "read-all": "servers, notifications",
     "send-and-forget": "chat",
     "session-notifier": "notifications, privacy",
     "spoiler-mode": "media, privacy",
+    "stream-codec-selector": "voice, media",
+    "taptap": "chat, shortcuts",
     "valid-user": "chat",
+    "voice-indicator": "voice, friends",
 }
 
 

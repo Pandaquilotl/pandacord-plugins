@@ -392,6 +392,21 @@
     "sha256": "2e064fe9b65c5298bb4c6b109f3900682f2c0ca359599c2f1d0d110f99a18faf"
   },
   {
+    "name": "collapse-channels",
+    "description": "Collapses the channel list to the server rail and brings it back, from a header button or a shortcut",
+    "version": "0.2.1",
+    "author": "mynameistito",
+    "platform": [
+      "desktop"
+    ],
+    "tags": [
+      "appearance",
+      "shortcuts"
+    ],
+    "format": "wasm",
+    "sha256": "74d72af1fd0f90b9ea7cb84dbf36b1294365dc5038bbbf452da619a8c97369df"
+  },
+  {
     "name": "collapsible-ui",
     "description": "Hides the channel list with a button or Alt+B, for more room to read.",
     "version": "0.1.0",
@@ -940,7 +955,7 @@
   {
     "name": "game-activity-toggle",
     "description": "Adds a game activity button next to Mute button (Desktop)",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "author": "yeongaori",
     "platform": [
       "desktop"
@@ -950,7 +965,7 @@
       "privacy"
     ],
     "format": "wasm",
-    "sha256": "157a83856ffe67e632a51b322793aba8086e205f11133aa502cc309c22db5b6b"
+    "sha256": "5368334b5234dbd5a6273fbab456fce76376db8e327c6250dfaf928f73388824"
   },
   {
     "name": "ghosted",
@@ -2105,25 +2120,36 @@
   },
   {
     "name": "questify",
-    "description": "Notifies you of new and finished quests, and hides the ones you don't want",
-    "version": "0.1.0",
+    "description": "Sorts, filters, recolors and announces quests, and hides their promotions",
+    "version": "0.3.0",
     "author": "Glitxh, based on Equicord's Questify by Etorix",
     "tags": [
       "notifications"
     ],
     "format": "wasm",
-    "sha256": "4af1159b3bd549f62adc4b2a9f3b9023a7cf78c0e0ab91d37cae6ddc13d52f92"
+    "sha256": "c8da6adfd0d1a751fb93ed612747e4248d88f975f086e31ba9f3a47b6ad359c7"
   },
   {
     "name": "quick-delete",
     "description": "Adds a message action that deletes your message without asking to confirm",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "author": "UX-ZERO, amaanq",
     "tags": [
       "chat"
     ],
     "format": "wasm",
-    "sha256": "1a5f71fdff719ad665e2e668a67cd3028260dd5098ea7451fd2163ce18f1d8fe"
+    "sha256": "cfd809fb9bd5ad3ae96cad91910bdd4ff0b15c5b9fe98739f7ac5c1e4d6fde9e"
+  },
+  {
+    "name": "quick-mention",
+    "description": "Adds Quick Mention to the message menu",
+    "version": "1.0.0",
+    "author": "kemo, Zergiv2",
+    "tags": [
+      "chat"
+    ],
+    "format": "wasm",
+    "sha256": "3834e39879f24e263b18758bb56fa82b6291c738e683113027b540b013bc87a2"
   },
   {
     "name": "quick-theme-switcher",
@@ -2164,6 +2190,21 @@
     ],
     "format": "js",
     "sha256": "3ff1147ca5423da596fcb0c9f3376beb3cc43640b7cb6475a32e9b481d44595a"
+  },
+  {
+    "name": "read-all",
+    "description": "Adds a button under Home in the server list that marks every server as read (Desktop)",
+    "version": "1.3.0",
+    "author": "acasamit, toxin.zero",
+    "platform": [
+      "desktop"
+    ],
+    "tags": [
+      "servers",
+      "notifications"
+    ],
+    "format": "wasm",
+    "sha256": "1acbfa28f717c84f178c4a5fc4264542f455a4d1d250f93d0d0a17b32d882c52"
   },
   {
     "name": "relationship-notifier",
@@ -2848,6 +2889,21 @@
     "sha256": "174364f52811232cefb33c93dddbdfd0a70c140db4425d39f1e113e31c8c1aab"
   },
   {
+    "name": "stream-codec-selector",
+    "description": "Choose preferred video and audio codecs and a fallback video codec for streams",
+    "version": "1.1.2",
+    "author": "xx8008",
+    "platform": [
+      "desktop"
+    ],
+    "tags": [
+      "voice",
+      "media"
+    ],
+    "format": "wasm",
+    "sha256": "b7f254f1b4363b9f277e21e92149f2aa6294267035b8eff3a21d4f4830780969"
+  },
+  {
     "name": "talk-in-reverse",
     "description": "Sends your messages backwards. Off until you turn it on.",
     "version": "0.1.2",
@@ -2865,6 +2921,18 @@
     ],
     "format": "js",
     "sha256": "cf749d4ec13e33b92603bee13c65cf5821f6bdb1656d5304adc34c7d417c0b39"
+  },
+  {
+    "name": "taptap",
+    "description": "Double-tap a message to reply, or your own to edit",
+    "version": "1.2.0",
+    "author": "mantikafasi",
+    "tags": [
+      "chat",
+      "shortcuts"
+    ],
+    "format": "wasm",
+    "sha256": "325155c9325ca4d3685618ac663e224a1f6607e40f0de3e09d1c60ab60fb2541"
   },
   {
     "name": "text-replace",
@@ -3238,6 +3306,18 @@
     ],
     "format": "js",
     "sha256": "523483c53d58f930722e9fd59f59fdb7d680a8c4123efc487c4d20310a0f0ec5"
+  },
+  {
+    "name": "voice-indicator",
+    "description": "Shows a speaker icon next to the name of anyone in a voice channel you can see",
+    "version": "0.1.0",
+    "author": "Renan Giuliasse, amaanq",
+    "tags": [
+      "voice",
+      "friends"
+    ],
+    "format": "wasm",
+    "sha256": "3d7a4bb26f5fe63c13369cc777e9bec0444afd20943e0e7ee2dd806550707ed0"
   },
   {
     "name": "voice-join-messages",
