@@ -28,7 +28,6 @@ Pandacord adds this repository for you. To add it by hand: Settings, Plugin Cata
 | content-warning | Equicord ContentWarning |
 | copy-user-mention | Equicord CopyUserMention |
 | copy-user-urls | Vencord CopyUserURLs |
-| custom-commands | Vencord CustomCommands |
 | declutter | Equicord Declutter |
 | disable-call-idle | Vencord DisableCallIdle |
 | friendship-ranks | Equicord FriendshipRanks |
@@ -89,7 +88,6 @@ Pandacord adds this repository for you. To add it by hand: Settings, Plugin Cata
 | view-icons | Vencord ViewIcons |
 | show-connections | Vencord ShowConnections |
 | review-db | Vencord ReviewDB |
-| friend-invites | Vencord FriendInvites |
 | pending-friend-request | Equicord PendingFriendRequest |
 | in-role | Equicord InRole |
 | permissions-viewer | Vencord PermissionsViewer |
@@ -100,7 +98,6 @@ Pandacord adds this repository for you. To add it by hand: Settings, Plugin Cata
 | streaks | Equicord Streaks |
 | platform-indicators | Vencord PlatformIndicators |
 | ghosted | Equicord Ghosted |
-| read-all-notifications | Vencord ReadAllNotificationsButton |
 | spotify-crack | Vencord SpotifyCrack |
 | font-loader | Equicord FontLoader |
 | client-theme | Vencord ClientTheme |
@@ -123,7 +120,6 @@ Pandacord adds this repository for you. To add it by hand: Settings, Plugin Cata
 | ping-notifications | Equicord PingNotifications |
 | bypass-status | Equicord BypassStatus |
 | new-guild-settings | Vencord NewGuildSettings |
-| user-voice-show | Vencord UserVoiceShow |
 | voice-stats | Equicord VoiceStats |
 | wait-for-slot | Equicord WaitForSlot |
 | whos-watching | Equicord WhosWatching |
