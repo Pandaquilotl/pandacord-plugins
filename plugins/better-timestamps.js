@@ -1,5 +1,5 @@
 // @description Turns times like `18:30`, @time 15:00 UTC+2 or @time 24m in your messages into timestamps everyone sees in their own time zone.
-// @version 0.1.0
+// @version 0.1.1
 // @author V, GGTyler, Grzesiek11, creations
 // @original-authors V (343383572805058560), GGTyler (143117463788191746), Grzesiek11 (368475654662127616), creations (209830981060788225)
 // @platform desktop
@@ -43,7 +43,7 @@ const settings = phoenix.settings.define({
 const SECONDS = { s: 1, m: 60, h: 3600, d: 86_400, w: 604_800 };
 const UNIT = "(?:seconds?|secs?|s|minutes?|mins?|m|hours?|hrs?|h|days?|d|weeks?|wks?|w)";
 const SPAN = `(-?)((?:\\d+(?:\\.\\d+)?\\s*${UNIT}(?![a-z])\\s*)+)`;
-const ZONE = "(?:utc|gmt)(?:\\s*([+-])(\\d{1,2})(?::?([0-5]\\d))?(?!\\d))?";
+const ZONE = "(?:utc|gmt)(?:\\s*([+-])(\\d{1,2})(?::?(\\d{2}))?(?!\\d))?";
 const CLOCK = "(\\d{1,2}):([0-5]\\d)(?:\\s*(am|pm)(?![a-z]))?";
 /** @param {string} pattern */
 const mention = (pattern) => new RegExp(`(?<!\\w)@time\\s+${pattern}`, "gi");
@@ -68,7 +68,12 @@ function next(hours, minutes, offset) {
   if (offset === undefined) {
     const day = new Date(now);
     day.setHours(hours, minutes, 0, 0);
-    if (day.getTime() + 60_000 <= now) day.setDate(day.getDate() + 1);
+    if (day.getTime() + 60_000 <= now) {
+      // Setting today's time may have shifted it across a daylight-saving gap.
+      day.setTime(now);
+      day.setDate(day.getDate() + 1);
+      day.setHours(hours, minutes, 0, 0);
+    }
     return `<t:${Math.round(day.getTime() / 1000)}:t>`;
   }
   const there = new Date(now + offset);
@@ -78,12 +83,17 @@ function next(hours, minutes, offset) {
 }
 
 /** @param {string | undefined} sign @param {string | undefined} ahead @param {string | undefined} rest */
-const offsetOf = (sign, ahead, rest) => (sign === "-" ? -1 : 1) * (Number(ahead ?? 0) * 60 + Number(rest ?? 0)) * 60_000;
+function offsetOf(sign, ahead, rest) {
+  const hours = Number(ahead ?? 0);
+  const minutes = Number(rest ?? 0);
+  if (hours > 23 || minutes > 59) return null;
+  return (sign === "-" ? -1 : 1) * (hours * 60 + minutes) * 60_000;
+}
 
-/** @param {string} match @param {string} hour @param {string} minute @param {string | undefined} half @param {number} [offset] */
+/** @param {string} match @param {string} hour @param {string} minute @param {string | undefined} half @param {number | null} [offset] */
 function clock(match, hour, minute, half, offset) {
   const hours = hour24(hour, minute, half);
-  return hours === undefined ? match : next(hours, Number(minute), offset);
+  return hours === undefined || offset === null ? match : next(hours, Number(minute), offset);
 }
 
 /** @param {string} _match @param {string} sign @param {string} span */
@@ -103,11 +113,10 @@ phoenix.messages.onSend((text) => {
   }
   if (settings.mentions) {
     out = out
-      .replace(mention(`${CLOCK}\\s*${ZONE}`), (match, hour, minute, half, sign, ahead, rest) =>
-        clock(match, hour, minute, half, offsetOf(sign, ahead, rest)))
+      .replace(mention(`${CLOCK}(?:\\s*(${ZONE}))?`), (match, hour, minute, half, zone, sign, ahead, rest) =>
+        clock(match, hour, minute, half, zone ? offsetOf(sign, ahead, rest) : undefined))
       .replace(mention(`${ZONE}\\s+${CLOCK}`), (match, sign, ahead, rest, hour, minute, half) =>
         clock(match, hour, minute, half, offsetOf(sign, ahead, rest)))
-      .replace(mention(CLOCK), (match, hour, minute, half) => clock(match, hour, minute, half))
       .replace(mention(SPAN), fromSpan);
   }
   return out === text ? undefined : out;
