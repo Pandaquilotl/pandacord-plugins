@@ -196,12 +196,25 @@
     "sha256": "d0af6500cba9c7201c1b624deb36ac5b15f232c9f3bd2457a851fc293824ae2f"
   },
   {
-    "name": "better-time-mention",
-    "description": "Turns \"@time 24m\" or \"@time 15:00 UTC+2\" in your messages into a timestamp.",
+    "name": "better-timestamps",
+    "description": "Turns times like `18:30`, @time 15:00 UTC+2 or @time 24m in your messages into timestamps everyone sees in their own time zone.",
     "version": "0.1.0",
-    "author": "creations",
+    "author": "V, GGTyler, Grzesiek11, creations",
     "platform": "desktop",
+    "warning": "Experimental, not tested on live Discord yet.",
     "original_authors": [
+      {
+        "name": "V",
+        "id": "343383572805058560"
+      },
+      {
+        "name": "GGTyler",
+        "id": "143117463788191746"
+      },
+      {
+        "name": "Grzesiek11",
+        "id": "368475654662127616"
+      },
       {
         "name": "creations",
         "id": "209830981060788225"
@@ -212,7 +225,7 @@
       "time"
     ],
     "format": "js",
-    "sha256": "538205648d4113ef6a8785d45597e3475abe29db5e289c856e30b2e189276e40"
+    "sha256": "c3a575bb64a6caff3bc572b2b83e007d1159f77bc3f49bfdb9d71cc49cca15d5"
   },
   {
     "name": "bigger-stream-preview",
@@ -2346,33 +2359,6 @@
     ],
     "format": "wasm",
     "sha256": "b7d4291d494fe5aa46c7cc449ef324c767d9451f1b8cdec412a2e320108b29b6"
-  },
-  {
-    "name": "send-timestamps",
-    "description": "Turns a time typed between backticks, like `18:30`, into a timestamp everyone sees in their own time zone.",
-    "version": "0.1.2",
-    "author": "V, GGTyler, Grzesiek11",
-    "platform": "desktop",
-    "original_authors": [
-      {
-        "name": "V",
-        "id": "343383572805058560"
-      },
-      {
-        "name": "GGTyler",
-        "id": "143117463788191746"
-      },
-      {
-        "name": "Grzesiek11",
-        "id": "368475654662127616"
-      }
-    ],
-    "tags": [
-      "chat",
-      "time"
-    ],
-    "format": "js",
-    "sha256": "6259b0c8709a0b51e9bdf6952cfb5fe2b7c60611fda90ed4747afcfd72325cce"
   },
   {
     "name": "server-info",
