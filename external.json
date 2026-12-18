@@ -198,7 +198,7 @@
   {
     "name": "better-timestamps",
     "description": "Turns times like `18:30`, @time 15:00 UTC+2 or @time 24m in your messages into timestamps everyone sees in their own time zone.",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "author": "V, GGTyler, Grzesiek11, creations",
     "platform": "desktop",
     "original_authors": [
@@ -224,7 +224,7 @@
       "time"
     ],
     "format": "js",
-    "sha256": "eba7f0cc81263a6ea679a61177bb70d70f2b2c275f37504c6153d07edc265eef"
+    "sha256": "9a549afd4ea648424aa835c49ef39f0adbb440ffbe9ed6c19bd011ecc7728b02"
   },
   {
     "name": "bigger-stream-preview",

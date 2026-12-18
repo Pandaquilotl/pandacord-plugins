@@ -1,5 +1,5 @@
 // @description Turns times like `18:30`, @time 15:00 UTC+2 or @time 24m in your messages into timestamps everyone sees in their own time zone.
-// @version 0.1.0
+// @version 0.1.1
 // @author V, GGTyler, Grzesiek11, creations
 // @original-authors V (343383572805058560), GGTyler (143117463788191746), Grzesiek11 (368475654662127616), creations (209830981060788225)
 // @platform desktop
@@ -68,7 +68,12 @@ function next(hours, minutes, offset) {
   if (offset === undefined) {
     const day = new Date(now);
     day.setHours(hours, minutes, 0, 0);
-    if (day.getTime() + 60_000 <= now) day.setDate(day.getDate() + 1);
+    if (day.getTime() + 60_000 <= now) {
+      // Setting today's time may have shifted it across a daylight-saving gap.
+      day.setTime(now);
+      day.setDate(day.getDate() + 1);
+      day.setHours(hours, minutes, 0, 0);
+    }
     return `<t:${Math.round(day.getTime() / 1000)}:t>`;
   }
   const there = new Date(now + offset);
