@@ -3,7 +3,6 @@
 // @author V, GGTyler, Grzesiek11, creations
 // @original-authors V (343383572805058560), GGTyler (143117463788191746), Grzesiek11 (368475654662127616), creations (209830981060788225)
 // @platform desktop
-// @warning Experimental, not tested on live Discord yet.
 // @tags chat, time
 // @permissions messages
 // @ts-check

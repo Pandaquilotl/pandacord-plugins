@@ -201,7 +201,6 @@
     "version": "0.1.0",
     "author": "V, GGTyler, Grzesiek11, creations",
     "platform": "desktop",
-    "warning": "Experimental, not tested on live Discord yet.",
     "original_authors": [
       {
         "name": "V",
@@ -225,7 +224,7 @@
       "time"
     ],
     "format": "js",
-    "sha256": "c3a575bb64a6caff3bc572b2b83e007d1159f77bc3f49bfdb9d71cc49cca15d5"
+    "sha256": "eba7f0cc81263a6ea679a61177bb70d70f2b2c275f37504c6153d07edc265eef"
   },
   {
     "name": "bigger-stream-preview",
