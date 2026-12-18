@@ -46,7 +46,7 @@ Pandacord adds this repository for you. To add it by hand: Settings, Plugin Cata
 | relationship-notifier | Vencord RelationshipNotifier |
 | repeat-messages | Equicord RepeatMessages |
 | scheduled-messages | Equicord ScheduledMessages |
-| send-timestamps | Vencord SendTimestamps |
+| better-timestamps | Vencord SendTimestamps and Equicord BetterTimeMention |
 | silence-users | Equicord SilenceUsers |
 | silent-message-toggle | Vencord SilentMessageToggle |
 | silent-typing | Vencord SilentTyping |
@@ -112,7 +112,6 @@ Pandacord adds this repository for you. To add it by hand: Settings, Plugin Cata
 | no-blocked-messages | Vencord NoBlockedMessages |
 | message-translate | Equicord MessageTranslate |
 | replace-google-search | Vencord ReplaceGoogleSearch |
-| better-time-mention | Equicord BetterTimeMention |
 | spotify-share-commands | Vencord SpotifyShareCommands |
 | ignore-calls | Equicord IgnoreCalls |
 | ping-notifications | Equicord PingNotifications |
