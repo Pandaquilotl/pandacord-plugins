@@ -5,7 +5,7 @@ plugins, so they are licensed GPL-3.0-or-later (see `LICENSE`), except the compi
 that follows what the original does, not a copy of its code.
 
 Pandacord adds this repository for you. To add it by hand: Settings, Plugin Catalog, **+ Repository**, then
-`xBandaku/pandacord-plugins`.
+`Pandaquilotl/pandacord-plugins`.
 
 | Plugin | Port of |
 | --- | --- |
@@ -141,7 +141,7 @@ Pandacord adds this repository for you. To add it by hand: Settings, Plugin Cata
 
 These came with Sunbird, the project Pandacord is based on. They are written in Rust, compiled without changes to
 what they do, and licensed EUPL-1.2 (see `LICENSE-EUPL`). Their source is in
-[Pandacord's `plugins` folder](https://github.com/xBandaku/pandacord/tree/ca9a817678b88c568c68f2d3f0309f7f1e56fb8d/plugins),
+[Pandacord's `plugins` folder](https://github.com/Pandaquilotl/pandacord/tree/ca9a817678b88c568c68f2d3f0309f7f1e56fb8d/plugins),
 at the version they were built from. `crates/plugin-pack` there builds them.
 
 | Plugin | By |
