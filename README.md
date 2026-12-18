@@ -34,7 +34,6 @@ Pandacord adds this repository for you. To add it by hand: Settings, Plugin Cata
 | github-repos | Equicord GitHubRepos |
 | hide-messages | Equicord HideMessages |
 | ingtoninator | Equicord Ingtoninator |
-| message-click-actions | Vencord MessageClickActions |
 | message-colors | Equicord MessageColors |
 | message-latency | Vencord MessageLatency |
 | message-link-embeds | Vencord MessageLinkEmbeds |
@@ -102,7 +101,6 @@ Pandacord adds this repository for you. To add it by hand: Settings, Plugin Cata
 | font-loader | Equicord FontLoader |
 | client-theme | Vencord ClientTheme |
 | quick-theme-switcher | Equicord QuickThemeSwitcher |
-| collapsible-ui | Equicord CollapsibleUI |
 | better-folders | Vencord BetterFolders |
 | server-list-indicators | Vencord ServerListIndicators |
 | better-poll-details | Equicord BetterPollDetails |
